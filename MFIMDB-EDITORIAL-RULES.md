@@ -198,3 +198,7 @@ When new recovered diary material appears, insert The Diary of Maude Flanders im
 
 ### Episode-specific sponsor credits — latest override
 Sponsor plaques list only sponsors explicitly credited or introduced as sponsors in the current episode. Never roll over previous credits automatically; a passing reference does not qualify. Recurring sponsors must be independently supported by that episode's source. If none, use the existing no-sponsor convention. Preserve the approved gold plaque design. Audit Episodes 1–9 against their own transcripts before removing or adding credits.
+
+
+### Episode 9 source audit checkpoint
+Inspected supplied auto-caption text, including opening sponsor credits, Whacking Day, Osaka flu, Marge in Chains surveillance, failed fundraiser and season-four review. Expanded Maude narrative and replaced duplicated diary Mauditorium bullets. Existing five sponsor names supported by opening credits. Removed stale Janice and Flawed Manders cards provisionally based on recent narrative and caption review; broader retrospective roster audit still pending. Full named transcript, essay expansion, detailed source reconciliation and live visual QA remain outstanding.
