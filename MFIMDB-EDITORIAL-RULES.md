@@ -202,3 +202,7 @@ Sponsor plaques list only sponsors explicitly credited or introduced as sponsors
 
 ### Episode 9 source audit checkpoint
 Inspected supplied auto-caption text, including opening sponsor credits, Whacking Day, Osaka flu, Marge in Chains surveillance, failed fundraiser and season-four review. Expanded Maude narrative and replaced duplicated diary Mauditorium bullets. Existing five sponsor names supported by opening credits. Removed stale Janice and Flawed Manders cards provisionally based on recent narrative and caption review; broader retrospective roster audit still pending. Full named transcript, essay expansion, detailed source reconciliation and live visual QA remain outstanding.
+
+
+### Episode 9 transcript checkpoint
+Full recovered caption text inserted into the episode page, with basic name corrections and paragraph grouping. Repository readback verified. This is provisional, not Bible-approved: contextual speaker attribution, sentence punctuation, timestamp checkpoints, audio reconciliation and live QA remain outstanding.
