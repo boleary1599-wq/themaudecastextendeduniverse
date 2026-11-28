@@ -206,3 +206,7 @@ Inspected supplied auto-caption text, including opening sponsor credits, Whackin
 
 ### Episode 9 transcript checkpoint
 Full recovered caption text inserted into the episode page, with basic name corrections and paragraph grouping. Repository readback verified. This is provisional, not Bible-approved: contextual speaker attribution, sentence punctuation, timestamp checkpoints, audio reconciliation and live QA remain outstanding.
+
+
+### Episode 9 transcript copyedit checkpoint
+Applied recurring-name corrections and paragraph-end punctuation to all 132 provisional transcript paragraphs; repository readback verified. This is a limited copyedit, not a completed contextual punctuation or speaker attribution pass. Do not fabricate speaker changes or timestamps. Full named-turn editing and timed source reconciliation remain required.
