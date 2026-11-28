@@ -245,3 +245,7 @@ Consult MFIMDB-CANON-DICTIONARY.md and original Season 1 notes before each trans
 
 ### Canon retrofit checkpoint — 29 November 2026
 Implemented on main and fetched back for verification: Episodes 1–9 each contain one The Canon Question panel after the transcript and before footer, with working internal anchor markup in episode navigation; analysis lengths 195–219 words. Episodes 7–9 contain four individually expanded diary entries (241, 248, 235, 252 words) with individual Canon Commentary (63, 67, 51, 64 words). Purple panels and pale-blue canon accents implemented; existing essays and transcript content not edited in this retrofit. Analysis grounded in existing episode archive descriptions and available transcript evidence, not a fresh independent video audit. Live deployment and browser/mobile visual QA remain unverified; Episode 9 transcript QA remains separate and outstanding.
+
+
+### Transcript framing — 29 November 2026
+All episode pages must frame the complete Full Transcript panel with a 2px solid orange (#f47c24) border, retaining existing panel spacing, content and controls. Retrofitted Episodes 1–9 and verified repository markup; live visual QA pending.
