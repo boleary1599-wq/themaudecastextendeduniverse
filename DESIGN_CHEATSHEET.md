@@ -149,3 +149,7 @@ Museum character cards exclusively track Museum-world people; Spectral Speculati
 
 ### Unified character descriptions — latest override
 Use one compact cumulative description per character, naturally incorporating current episode developments into established history. No Previously / This episode labels or separate entries within cards. Retain dynamic selection of up to ten per universe based on current and preceding four episodes, strict universe separation and existing compact styling. Episode 9 updated and repository verified; live visual QA pending.
+
+
+### Character inactivity and flexible roster size — latest override
+A character may drop out of the visible tracker after three consecutive episodes without a mention (including the current episode). Do not retain inactive characters merely to fill eight or ten boxes. No minimum card count; maximum ten per universe remains. Preserve their cumulative history in the underlying registry and restore it when they become relevant again. Maintain separate universes, approximately 30 words of readable prose where supported, and existing compact styling. This supersedes any requirement to fill the roster or retain characters solely because they appeared in the preceding four episodes. Episode-by-episode source audit required before retrospective removals.
