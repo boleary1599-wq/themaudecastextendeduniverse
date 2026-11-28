@@ -119,3 +119,7 @@ Supersedes the eight-character cap and static roster: select up to ten individua
 
 ### Separate universe casts — 28 November 2026
 Museum character cards exclusively track Museum-world people; Spectral Speculations cards exclusively track Maude-world characters. Discussing a Maude-world character in Museum research does not make them Museum cast. Marilyn Goodman belongs only to Maude's world. Apply the rolling up-to-ten selection separately, with compact Previously / This episode entries; omit empty entries rather than fabricate. Episode 9 implementation committed and page readback verified (seven Museum and ten Maude cards; existing CSS unchanged). Full source relevance audit and rendered height verification remain pending.
+
+
+### Unified character descriptions — latest override
+Use one compact cumulative description per character, naturally incorporating current episode developments into established history. No Previously / This episode labels or separate entries within cards. Retain dynamic selection of up to ten per universe based on current and preceding four episodes, strict universe separation and existing compact styling. Episode 9 updated and repository verified; live visual QA pending.
