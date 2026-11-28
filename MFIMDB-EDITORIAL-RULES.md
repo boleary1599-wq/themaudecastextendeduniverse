@@ -178,3 +178,7 @@ Museum character cards exclusively track Museum-world people; Spectral Speculati
 
 ### Unified character descriptions — latest override
 Use one compact cumulative description per character, naturally incorporating current episode developments into established history. No Previously / This episode labels or separate entries within cards. Retain dynamic selection of up to ten per universe based on current and preceding four episodes, strict universe separation and existing compact styling. Episode 9 updated and repository verified; live visual QA pending.
+
+
+### Readable miniature character stories
+Write compact cumulative cards as coherent prose, normally one or two short sentences, not keyword inventories. Connect consequential earlier events, relationships and current developments where supported; prioritize narrative clarity over maximum fact density. Episode 9's 17 cards rewritten and repository verified; full historical reconciliation and visual QA still pending.
