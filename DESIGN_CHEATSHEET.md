@@ -161,3 +161,7 @@ When new recovered diary material appears, insert The Diary of Maude Flanders im
 
 ### Episode-specific sponsor credits — latest override
 Sponsor plaques list only sponsors explicitly credited or introduced as sponsors in the current episode. Never roll over previous credits automatically; a passing reference does not qualify. Recurring sponsors must be independently supported by that episode's source. If none, use the existing no-sponsor convention. Preserve the approved gold plaque design. Audit Episodes 1–9 against their own transcripts before removing or adding credits.
+
+
+### Transcript framing — 29 November 2026
+All episode pages must frame the complete Full Transcript panel with a 2px solid orange (#f47c24) border, retaining existing panel spacing, content and controls. Retrofitted Episodes 1–9 and verified repository markup; live visual QA pending.
