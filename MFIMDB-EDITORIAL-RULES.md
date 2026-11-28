@@ -164,3 +164,5 @@ Character cards in both Museum Story and Spectral Speculations must be cumulativ
 
 ### Compact cumulative cards — size override
 Preserve Episode 8's compact card dimensions, typography and two-column layout. The cumulative biography requirement does not authorize larger boxes, smaller fonts, clipping or overflow. Condense wording to fit the existing visual footprint; prioritize major events, recurring gags, relationships and unresolved threads. Preserve omitted detail in the exhaustive underlying ledger. This overrides the preceding permission for descriptions to grow visually.
+
+Episode 9 compact cumulative cards applied to both universes: eight named characters each, prior events restored, CSS unchanged, repository readback verified. Full source reconciliation and visual height check remain pending.
