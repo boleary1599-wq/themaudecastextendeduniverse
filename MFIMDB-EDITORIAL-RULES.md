@@ -214,3 +214,9 @@ Applied recurring-name corrections and paragraph-end punctuation to all 132 prov
 
 ### Episode 9 essay approval
 Published The Surveillance of Maude, 863 words in eight paragraphs, after editorial approval. Qualified the peephole installation and Married… with Children claims. Repository readback verified. Essay meets editorial Bible standard; transcript attribution, punctuation, timestamps and live rendering remain outstanding.
+
+
+### Episode 9 navigation and transcript integrity checkpoint — 29 November 2026
+- Commit `7ab4577ef670073e875a19be25113568062b11b9` adds the previously missing `#maude-diary` navigation link and removes a visible editorial-process disclaimer from `episode-009.html`. Repository readback verified both changes and retained the embedded approximately 11,597-word transcript and approved essay. This is a targeted page fix, **not** transcript publication approval.
+- Existing 132 paragraphs still lack context-verified named speaker handovers and source-grounded clickable timestamps. The recovered `ep9-clean.txt` is an untimed approximately 11,603-word caption derivative; do not fabricate per-paragraph speakers or positions. The original `Maudecast_EP09.en.vtt` timed file must be obtained/archived for reliable checkpoints and source reconciliation.
+- Full sentence-level punctuation, contextual attribution, speaker-turn merging, specific Statman John voice identification, full three-episode character inactivity audit, sponsor review, responsive rendering and live transcript/player QA remain open. The user-approved 863-word essay must be preserved verbatim.
