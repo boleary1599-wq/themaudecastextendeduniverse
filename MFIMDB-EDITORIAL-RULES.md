@@ -186,3 +186,7 @@ Write compact cumulative cards as coherent prose, normally one or two short sent
 
 ### Character card length
 Aim for approximately 30 words per character, not a minimum or quota. Use fewer where established history is limited. Never pad or invent; retain readable cumulative prose and compact styling. Episode 9 major cards refined; repository verified, full source and rendered height audits pending.
+
+
+### Character inactivity and flexible roster size — latest override
+A character may drop out of the visible tracker after three consecutive episodes without a mention (including the current episode). Do not retain inactive characters merely to fill eight or ten boxes. No minimum card count; maximum ten per universe remains. Preserve their cumulative history in the underlying registry and restore it when they become relevant again. Maintain separate universes, approximately 30 words of readable prose where supported, and existing compact styling. This supersedes any requirement to fill the roster or retain characters solely because they appeared in the preceding four episodes. Episode-by-episode source audit required before retrospective removals.
