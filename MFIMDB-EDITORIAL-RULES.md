@@ -182,3 +182,7 @@ Use one compact cumulative description per character, naturally incorporating cu
 
 ### Readable miniature character stories
 Write compact cumulative cards as coherent prose, normally one or two short sentences, not keyword inventories. Connect consequential earlier events, relationships and current developments where supported; prioritize narrative clarity over maximum fact density. Episode 9's 17 cards rewritten and repository verified; full historical reconciliation and visual QA still pending.
+
+
+### Character card length
+Aim for approximately 30 words per character, not a minimum or quota. Use fewer where established history is limited. Never pad or invent; retain readable cumulative prose and compact styling. Episode 9 major cards refined; repository verified, full source and rendered height audits pending.
