@@ -194,3 +194,7 @@ A character may drop out of the visible tracker after three consecutive episodes
 
 ### Dedicated diary panel — latest override
 When new recovered diary material appears, insert The Diary of Maude Flanders immediately after Spectral Speculations and before Literary Essay. Use 50–100 words of episode-specific prose, retaining dates, page numbers, revelations and uncertainties. Treat the diary as speculative Maudecast mythology; no invented entries or empty panels. Keep diary-specific detail out of the Mauditorium featured discoveries where duplicated. Purple panel with gold border and heading. Retrofitted Episodes 7–9 using existing published episode narratives; repository verified, source/audio and live visual QA pending.
+
+
+### Episode-specific sponsor credits — latest override
+Sponsor plaques list only sponsors explicitly credited or introduced as sponsors in the current episode. Never roll over previous credits automatically; a passing reference does not qualify. Recurring sponsors must be independently supported by that episode's source. If none, use the existing no-sponsor convention. Preserve the approved gold plaque design. Audit Episodes 1–9 against their own transcripts before removing or adding credits.
