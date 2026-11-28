@@ -210,3 +210,7 @@ Full recovered caption text inserted into the episode page, with basic name corr
 
 ### Episode 9 transcript copyedit checkpoint
 Applied recurring-name corrections and paragraph-end punctuation to all 132 provisional transcript paragraphs; repository readback verified. This is a limited copyedit, not a completed contextual punctuation or speaker attribution pass. Do not fabricate speaker changes or timestamps. Full named-turn editing and timed source reconciliation remain required.
+
+
+### Episode 9 essay approval
+Published The Surveillance of Maude, 863 words in eight paragraphs, after editorial approval. Qualified the peephole installation and Married… with Children claims. Repository readback verified. Essay meets editorial Bible standard; transcript attribution, punctuation, timestamps and live rendering remain outstanding.
