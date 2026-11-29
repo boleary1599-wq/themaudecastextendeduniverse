@@ -277,3 +277,7 @@ Created season-01-review.html and linked from inside.html. Repository readback v
 
 ### Season Review presentation refinement
 User requested a prose-led illustrated annual rather than a list-heavy data report. Consolidate all numerical ratings, discovery rankings, score tables and league tables into one Uncle Statman John's Statistical Review section, with his portrait introducing the data. Nine tables now grouped in collapsible subsections; repository readback and navigation anchors verified. Preserve the separate narrative and awards features. Existing archive artwork of Statman John located but portrait not yet embedded; live visual QA pending.
+
+
+### Approved Statman John portrait
+User approved the floating-head illustration based on the original T-shirt reference: orange-red shaggy hair, teal glasses with pink spirals, grey moustache, yellow face, slightly realistic puppet texture and BOOOOOYS! speech bubble. Embedded at the start of the Season One statistical review, maximum width 520px. Git blob readback verified against the approved PNG bytes; live rendering pending. Approved PNG also archived in Google Drive as Statman John approved portrait.png.
