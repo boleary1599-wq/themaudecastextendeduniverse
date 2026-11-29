@@ -297,3 +297,7 @@ First ten minutes deduplicated into 303 timestamped fragments (transcripts/Maude
 
 ### S2 E1 Stage 2 — second editorial chunk
 00:02:00–00:04:00 provisional speaker edit banked at transcripts/Maudecast_S02E01.batch01b.edited.md. Contextual attribution and punctuation pass completed; unresolved district name, grandsons' names, restaurant term and censored caption retained as internal flags. Audio and source-note reconciliation pending. Next 04:00–06:00; carry forward unfinished sentence. No publication approval.
+
+
+### S2 E1 Stage 2 — third editorial chunk
+04:00–06:00 provisional named-speaker edit banked at transcripts/Maudecast_S02E01.batch01c.edited.md. Retain disputed STAMP account as a claim, not established fact; Nathan paraphrases the letter, not a verified verbatim document. Unclear words and prior episode reference flagged internally; audio reconciliation pending. Next 06:00–08:00, continuing unfinished sentence. No publication approval.
