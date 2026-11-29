@@ -173,3 +173,7 @@ User approved the current Episode 9 layout (episode-009.html, content SHA 0a0fe9
 
 ### Shared ribbon navigation — 29 November 2026
 User approved a compact version of the main interior pale-blue cartoon ribbon for episode and season review navigation. Shared `mf-ribbon-nav.js` reuses the exact SVG scroll paths from inside.html, with season and episode selectors and Previous / Museum / Next links; only catalogued pages are listed. Episodes 1–9 script references committed and readback verified. Existing page content retained. Season 1 review is linked in the catalogue but its HTML returned empty through the connector (including base64), so integration on that page remains outstanding; do not overwrite it. Live browser rendering and interaction tests outstanding. Future seasons extend the shared catalogue.
+
+
+## Approved episode navigation — 2026-11-29
+Supersedes earlier blue/shared-script ribbon design. Compact orange scroll (#ffa43b face, #df852e ends), black cartoon lettering using museum font stack, S. 1 and Ep. N selectors with no visible arrows or boxes. No Previous/Museum/Next links in ribbon. Static HTML below video before section navigation and again before footer. Episodes 1–9 repository readback verified; browser interaction and season review page remain unchecked. Episode 9 visual approved by user.
