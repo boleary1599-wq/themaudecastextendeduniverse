@@ -293,3 +293,7 @@ Maude's Inner Child, official video https://www.youtube.com/watch?v=cnk4K0WXJIA 
 
 ### S2 E1 Stage 2 checkpoint
 First ten minutes deduplicated into 303 timestamped fragments (transcripts/Maudecast_S02E01.batch01.working.json). Opening 00:00–02:00 provisional named-speaker edit banked at transcripts/Maudecast_S02E01.batch01a.edited.md. Theme tune and unclear phrases require source-note/audio reconciliation; speaker assignments contextual, not audio verified. Continue at 02:00, preserving the sentence across the boundary. No publication approval.
+
+
+### S2 E1 Stage 2 — second editorial chunk
+00:02:00–00:04:00 provisional speaker edit banked at transcripts/Maudecast_S02E01.batch01b.edited.md. Contextual attribution and punctuation pass completed; unresolved district name, grandsons' names, restaurant term and censored caption retained as internal flags. Audio and source-note reconciliation pending. Next 04:00–06:00; carry forward unfinished sentence. No publication approval.
