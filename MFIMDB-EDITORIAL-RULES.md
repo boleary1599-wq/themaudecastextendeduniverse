@@ -289,3 +289,7 @@ Do not attempt all episode production steps in a single pass. Work in bounded, r
 
 ### S2 E1 source checkpoint — 30 November 2026
 Maude's Inner Child, official video https://www.youtube.com/watch?v=cnk4K0WXJIA (55:12 per channel screenshot). User supplied original auto-caption VTT, archived unchanged at transcripts/Maudecast_S02E01.en.vtt, 498489 bytes, 3227 cues, final cue 00:55:07.839. Git blob SHA d46e781e47c1ad8625ff5f8928db36da428ebc3c matches local original. Stage 1 complete; next stage deduplicate and review first chronological transcript batch. No editorial or page approval yet. Stu Cast is a separate inter-season special; archive broadcast numbering 11, main series tenth episode, public S2 E1.
+
+
+### S2 E1 Stage 2 checkpoint
+First ten minutes deduplicated into 303 timestamped fragments (transcripts/Maudecast_S02E01.batch01.working.json). Opening 00:00–02:00 provisional named-speaker edit banked at transcripts/Maudecast_S02E01.batch01a.edited.md. Theme tune and unclear phrases require source-note/audio reconciliation; speaker assignments contextual, not audio verified. Continue at 02:00, preserving the sentence across the boundary. No publication approval.
