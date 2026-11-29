@@ -181,3 +181,6 @@ Supersedes earlier blue/shared-script ribbon design. Compact orange scroll (#ffa
 
 ## Final approved episode heading — 2026-11-29
 Supersedes below-video placement in preceding navigation rule. Episode 9 is the user-approved reference. Replace the episode kicker with the compact orange S. N / Ep. N selector ribbon, horizontally centered and straddling orange header/dark purple boundary. Center episode title and introductory In which… sentence; retain left-aligned reading sections and bottom ribbon. Retrofit episodes 1–9. Repository readback verified; live interaction and responsive alignment across all pages remain untested.
+
+
+Season review navigation (2026-11-29): approved orange S. 1 / Review selector ribbon centered across the review header panel's upper border and repeated at the bottom. All existing review content and embedded artwork retained. Full blob readback verified; live visual alignment and interaction pending.
