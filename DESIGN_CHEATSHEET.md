@@ -177,3 +177,7 @@ User approved a compact version of the main interior pale-blue cartoon ribbon fo
 
 ## Approved episode navigation — 2026-11-29
 Supersedes earlier blue/shared-script ribbon design. Compact orange scroll (#ffa43b face, #df852e ends), black cartoon lettering using museum font stack, S. 1 and Ep. N selectors with no visible arrows or boxes. No Previous/Museum/Next links in ribbon. Static HTML below video before section navigation and again before footer. Episodes 1–9 repository readback verified; browser interaction and season review page remain unchecked. Episode 9 visual approved by user.
+
+
+## Final approved episode heading — 2026-11-29
+Supersedes below-video placement in preceding navigation rule. Episode 9 is the user-approved reference. Replace the episode kicker with the compact orange S. N / Ep. N selector ribbon, horizontally centered and straddling orange header/dark purple boundary. Center episode title and introductory In which… sentence; retain left-aligned reading sections and bottom ribbon. Retrofit episodes 1–9. Repository readback verified; live interaction and responsive alignment across all pages remain untested.
