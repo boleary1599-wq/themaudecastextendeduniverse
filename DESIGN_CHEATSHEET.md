@@ -165,3 +165,7 @@ Sponsor plaques list only sponsors explicitly credited or introduced as sponsors
 
 ### Transcript framing — 29 November 2026
 All episode pages must frame the complete Full Transcript panel with a 2px solid orange (#f47c24) border, retaining existing panel spacing, content and controls. Retrofitted Episodes 1–9 and verified repository markup; live visual QA pending.
+
+
+### Approved visual master — Episode 9, 29 November 2026
+User approved the current Episode 9 layout (episode-009.html, content SHA 0a0fe9a685bc14da57428a079518e388d9bd22b2) as the visual template for subsequent episodes, superseding Episode 8 as visual reference. Preserve the existing header, video, section navigation, Museum Story, Spectral Speculations, diary when present (individual expanded entries and Canon Commentary), Literary Essay, Mauditorium, Sponsors, Full Transcript (2px orange border), The Canon Question (pale-blue border), and footer in that order. Preserve the purple/cream/gold/orange palette and existing responsive layout. Visual approval does not certify transcript attribution, punctuation, source accuracy or live/mobile QA; those remain separate checks. Do not copy Episode 9 content into future episodes.
