@@ -309,3 +309,7 @@ First ten minutes deduplicated into 303 timestamped fragments (transcripts/Maude
 
 ### S2 E1 Stage 2 — fifth editorial chunk
 08:00–10:00 provisional named-speaker edit banked at transcripts/Maudecast_S02E01.batch01e.edited.md. Flanders lexicon, Morrissey tangent and Mauditorium entry 112 preserved. Three uncertain phrases flagged; audio attribution unchecked. All five opening chunks now banked as working drafts. Next: combined 00:00–10:00 review, including boundaries, source coverage and outstanding flags, before advancing. No publication approval.
+
+
+### S2 E1 — opening batch consolidation checkpoint
+All five provisional edits consolidated at transcripts/Maudecast_S02E01.batch01.consolidated.md. Four internal chunk boundaries repaired; 303-fragment source retained separately. Repository readback verified. This is a working consolidation, not a full word-by-word or audio-verified edition; theme lyrics, uncertain names and phrases, contextual speaker assignments and source coverage still require review. Final sentence continues into 10:00–20:00. Preserve all flags and originals. No publication approval.
