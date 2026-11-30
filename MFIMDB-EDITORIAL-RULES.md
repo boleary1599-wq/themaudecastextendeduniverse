@@ -305,3 +305,7 @@ First ten minutes deduplicated into 303 timestamped fragments (transcripts/Maude
 
 ### S2 E1 Stage 2 — fourth editorial chunk
 06:00–08:00 provisional named-speaker edit banked at transcripts/Maudecast_S02E01.batch01d.edited.md. Flandball, Maudecasting Corporation, Cerebus and Jacques Derrida restored using dictionary; corporate name and sponsor-list connector remain uncertain. Sponsor list is spoken material, not yet approved sponsor plaque. Speaker attribution contextual, audio unchecked. Next 08:00–10:00, then review all five chunks together. No publication approval.
+
+
+### S2 E1 Stage 2 — fifth editorial chunk
+08:00–10:00 provisional named-speaker edit banked at transcripts/Maudecast_S02E01.batch01e.edited.md. Flanders lexicon, Morrissey tangent and Mauditorium entry 112 preserved. Three uncertain phrases flagged; audio attribution unchecked. All five opening chunks now banked as working drafts. Next: combined 00:00–10:00 review, including boundaries, source coverage and outstanding flags, before advancing. No publication approval.
