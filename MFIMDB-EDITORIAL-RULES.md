@@ -317,3 +317,7 @@ All five provisional edits consolidated at transcripts/Maudecast_S02E01.batch01.
 
 ### S2 E1 — second source batch
 10:00–20:00 incremental timed caption lines extracted to transcripts/Maudecast_S02E01.batch02.working.json and verified by readback (276 fragments). Extraction is provisional; reconcile gaps and overlaps with archived VTT. Opening batch's 19 flags and audio/source coverage review remain outstanding. Next edit 10:00–12:00, carrying forward the unfinished Mauditorium sentence.
+
+
+### Batch-size revision — user approved
+Default editorial working batch is now approximately ten minutes, not two. Split internally only where complexity or tool limits require it; do not require user approval for each internal subdivision. Review source coverage, attribution, sentence boundaries and uncertainty flags at the ten-minute checkpoint. Preserve original captions and verify repository writes. This supersedes the earlier two-minute operational subdivision, not the staged production or quality rules. Next: edit 10:00–20:00 as one working batch; opening uncertainties remain outstanding.
