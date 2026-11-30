@@ -313,3 +313,7 @@ First ten minutes deduplicated into 303 timestamped fragments (transcripts/Maude
 
 ### S2 E1 — opening batch consolidation checkpoint
 All five provisional edits consolidated at transcripts/Maudecast_S02E01.batch01.consolidated.md. Four internal chunk boundaries repaired; 303-fragment source retained separately. Repository readback verified. This is a working consolidation, not a full word-by-word or audio-verified edition; theme lyrics, uncertain names and phrases, contextual speaker assignments and source coverage still require review. Final sentence continues into 10:00–20:00. Preserve all flags and originals. No publication approval.
+
+
+### S2 E1 — second source batch
+10:00–20:00 incremental timed caption lines extracted to transcripts/Maudecast_S02E01.batch02.working.json and verified by readback (276 fragments). Extraction is provisional; reconcile gaps and overlaps with archived VTT. Opening batch's 19 flags and audio/source coverage review remain outstanding. Next edit 10:00–12:00, carrying forward the unfinished Mauditorium sentence.
