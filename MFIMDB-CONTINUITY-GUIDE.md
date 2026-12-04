@@ -254,3 +254,7 @@ S9 archive https://drive.google.com/file/d/1MhXZ_rs4RciEgCkZOrIL1OM1_jvzCkSW/vie
 
 ## Micro-batch 16 — Jeff clones and S12 mansion (4 December 2026)
 S9 roster names Jeff Clone 1 cleaner and Jeff Clone 2 killer of Space Jesus, becoming Jeff SpaceApple JesusTwo. S12 Extras https://drive.google.com/file/d/1pbJ3ICcP6SA4VDjkqZt-QPCLLgZ3Y87S/view names Haychul Rurd and Dame Bette Gaiveses/Gaievese, possessed by Bea Arthur. Four records updated. Independent status recount before batch 54/65; after batch expected 58/65. Clone III not inferred from unnumbered clones. Remaining Jash Fashanstoke, Mystery Picture Alien, Clone III, 2612626, 1561414, K.T. Knowles-Borter, Tomas Lambert. Next locate S10–11 and variant search, then visual evidence for alien. Live deployment unverified; roster/script evidence not performed canon.
+
+
+## Micro-batch 17 — S10 script variant recovery (5 December 2026)
+S10 main archive https://drive.google.com/file/d/1Cvj6-GcJduN6jG6SMThRFGHStk5ywwpM/view explicitly names bank manager Jash Fashtanstoke and Sketch 12 Jeff SpaceAppleChaos JesusThree (JSACJ3). Two records updated; later occupations remain register claims. S11 exact-name screen negative. Remaining Mystery Picture Alien, 2612626, 1561414, K.T. Knowles-Borter, Tomas Lambert. Next S10 companion, Appendix A and S12 variant search; alien requires visual source. Live deployment unverified. Running tally 60/65.
