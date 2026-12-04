@@ -216,9 +216,9 @@ Source audit complete; the pre-audit Pages build succeeded, and the sitemap corr
 - New page: `characters.html`, linked from the Characters ribbon on `inside.html`.
 - Searchable, client-side index with free-text search and universe filters; responsive two-column cards on desktop and one column on narrow screens.
 - Reuses the orange Maudecast field, pale-blue ribbon artwork, black outlines, hand-lettered headings and hair-logo return link.
-- 25 initial records are separated into Maudecast Museum and Maude's world. Cards expose relationships, evidence notes, aliases/uncertainties and links to indexed episode pages.
+- 24 initial character records are separated into Maudecast Museum and Maude's world. Flawed Manders is treated as a rival operation, not a person, and is excluded. Cards expose relationships, evidence notes, aliases/uncertainties and links to indexed episode pages.
 - `sitemap.xml` includes the new Characters page.
-- The initial database is explicitly scoped to current Episode 1–9 continuity cards and the retained historical Bible evidence; it is not represented as a complete 12-season archive extraction.
+- The initial database is explicitly scoped to existing Episode 1–9 page files and the retained historical Bible evidence; Episode 6 remains provisional/unpublished. It is not represented as a complete 12-season archive extraction.
 - Stable record IDs and evidence limitations are documented in `MFIMDB-CONTINUITY-GUIDE.md`.
 
 **QA still required:** verify the latest Pages workflow, then test live search, universe filtering, episode links, keyboard operation, mobile card layout and visual alignment against the approved ribbon mock-up. Do not mark the page fully approved until those checks pass.
