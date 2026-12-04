@@ -162,3 +162,16 @@ The same Episode 28 text also contains “the Belgian O'Leary” in a separate b
 **Candidate count unchanged:** 19 of 65 imported S12-register candidates have S1–S3 primary archive anchors; 46 remain unanchored in this pass. This batch improves variant evidence but does not reduce the unanchored candidate count.
 
 **Next exact checkpoint:** inspect the Episode 28 surrounding section and audio for CG.Chuff / Crang identity and “the Belgian O'Leary”; then resume candidate-name matching across S1–S3 with broader spelling and OCR variants.
+
+### Correction and identity investigation — CG.Chuff / the Belgian O'Leary (4 December 2026)
+
+A full heading-boundary pass across the Season 3 source establishes the exact episode locations and corrects the previous micro-batch 4 note:
+
+- **CG.Chuff** occurs in Season 3 Episode 28 (archive heading “Episode 28(26) S3Ep7”). The episode gives the explicit description “Legitimate Poet & nony Gravy drinker”; a repeated sponsor/character list calls CG.Chuff the “Wigan poet laureate”. The same episode includes CG.Chuff in its banned-listener list. This is not merely an anonymous banned-listener reference.
+- **Crang Graf Chuff** occurs in Season 3 Episodes 26 and 27 (archive headings “Episode 26 or 24 S3Ep5” and “Episode 27 or 25 (or 6 to 4) S3Ep6”) in the banned-listener lists.
+- Season 2 Episode 18/19 archive material identifies **Crang Chad Chuff** as the official MF poet and includes an interview/poet text with “gravy drinker” material. Season 3 Episode 28's initials, poet role and gravy-drinker description make it **probable** that CG.Chuff is the abbreviated form of Crang Graf/Chad Chuff. However, no source explicitly expands “CG” or states that the names are identical. The public record now marks the link as probable, not confirmed.
+- **The Belgian O'Leary** appears in Season 3 Episodes 26 and 27, not Episode 28. It appears in the banned-listener lists alongside “the woman from the north of Wigan who's slow to warm up to things”. No evidence currently establishes whether “the Belgian O'Leary” is a person, alias, running gag or reference to an existing character. It remains an unresolved archive mention, not a character card.
+
+The earlier micro-batch 4 statement locating “the Belgian O'Leary” in Episode 28 was incorrect; this entry supersedes it. No new candidate is counted as anchored by this identity investigation. Candidate tally remains **19/65 anchored; 46 unanchored**.
+
+Next: audio-level check of S2 poet interview and S3 E26–E28 references if audio files are available; otherwise continue archive candidate reconciliation while preserving the probable identity and unresolved Belgian reference.
