@@ -258,3 +258,7 @@ Prior Pages run 47360918421 completed success. S3 TOC confirms EP22–32; later 
 
 ## Micro-batch 20 — death and resurrection continuity (5 December 2026)
 Prior deployment 47361689263 success. S9 death roster and S8/S9 robot-body rosters cross-referenced against nine records: Jagger, Don Zebra, Barker, Roboticore, Tobybuster, Space Jesus, Arthur, Shookvlogs and Isabella. Ejection/explosion sequence unresolved; original Jeff distinguished from Clone 2; Natalie incarnations kept distinct; robotic mechanism not inferred. S9 source https://drive.google.com/file/d/1MhXZ_rs4RciEgCkZOrIL1OM1_jvzCkSW/view. 60/65 coverage unchanged. Latest deployment/browser QA pending. Next consolidate remaining roster fates and public evidence presentation.
+
+
+## 5 December 2026 — user-directed priority pivot
+Freeze encyclopedia extraction at 91 records, 60/65 imported candidates anchored or provisional; five register-only. No further exhaustive audit unless needed for publication. Prioritize newcomer viewing, books and original comedy showcase. Inside page now leads with three direct routes (Comedy Annex, Bookshop, official YouTube channel) and short introductory copy, retaining approved orange ribbons and existing museum links. Homepage retains wig entrance with discreet direct access links. Next improve showcase presentation and verify live mobile/desktop, book cover and purchase links. No claim of traffic or sales uplift. Source changes verified by readback; deployment pending.
