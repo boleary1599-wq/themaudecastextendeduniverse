@@ -1,0 +1,80 @@
+# Character Extraction Ledger
+**Checkpoint: 4 December 2026**
+
+## Purpose and authority
+
+This ledger records the archive-wide extraction of Maudecast characters for the public MFIMDb Characters index. The objective is to identify every named person, creature, collective, alias and significant one-off entity across the **14 core archive volumes covering Seasons 1–12**, then reconcile appearances, relationships, aliases, status and contradictions against primary episode material.
+
+Authority order:
+1. Original season archive / episode notes and transcripts.
+2. Contemporaneous season character registers and episode continuity notes.
+3. Cumulative "Then and Now" character list, used as a discovery and status cross-check only.
+4. Later summaries, chatbot-expanded prose and spin-off pitches, clearly labelled as development material rather than performed canon.
+
+Do not merge characters solely because their names resemble one another. Keep Maude-world/Springfield characters distinct from the Maudecast's own fictional universe. Keep collective entities distinct from individual members. Do not convert a proposed spin-off, AI-expanded draft or uncertain transcript mention into performed continuity.
+
+## Core 14-volume inventory
+
+The 14 logical volumes are arranged as follows. Season 10 has two separately labelled parts inside the combined cleaned PDF. Season 12 Volume 3 is a separate supplementary comics/artwork/spin-offs collection and is outside this 14-volume core count.
+
+| Logical volume | Primary source used for first text pass | Drive ID | First-pass status |
+|---|---|---|---|
+| S1 | [Maudecast_Season_01_Archive.pdf](https://drive.google.com/file/d/1WsxGBRjvGII5Akn12iLi3MW6ol-dY8yT/view) | 1WsxGBRjvGII5Akn12iLi3MW6ol-dY8yT | Full text retrieved; 9-episode structure and early cast material identified |
+| S2 | [Maudecast_Season_02_Archive.pdf](https://drive.google.com/file/d/1lz19lckGjtU8FkXkKNIqcXu35KiU3MTj/view) | 1lz19lckGjtU8FkXkKNIqcXu35KiU3MTj | Full text retrieved; episodes 11–20, Maude diary/family material and Museum developments identified |
+| S3 | [Maudecast_Season_03_Archive.pdf](https://drive.google.com/file/d/165gr4Ej9qv69POGziwP6TVNqr4QGzHgz/view) | 165gr4Ej9qv69POGziwP6TVNqr4QGzHgz | Full text retrieved; episodes 22–32, Hobgoblins, Museum rebuild and wider-world cast material identified |
+| S4 | [Maudecast_Season_04_Archive.pdf](https://drive.google.com/file/d/1rk41jlexjBbRYbcgCTa4vlSbd6S7fW5W/view) | 1rk41jlexjBbRYbcgCTa4vlSbd6S7fW5W | Full text retrieved; 11-episode structure and altverse/Goodman-family/spin-off material identified |
+| S5 | [Maudecast_Season_05_Final.pdf](https://drive.google.com/file/d/1njsJk6Af4pr1RZtWan0ROV3lnf-URL88/view) | 1njsJk6Af4pr1RZtWan0ROV3lnf-URL88 | Full text retrieved; 9-episode structure, cold opens and Goodman/related character developments identified |
+| S6 | [Maudecast_Season_06_Verified.pdf](https://drive.google.com/file/d/1fiC1jLLDvykS-oDvsxHcph9mRf2hpP9l/view) | 1fiC1jLLDvykS-oDvsxHcph9mRf2hpP9l | Full text retrieved; episode blocks, BarbCast and horror/cold material identified |
+| S7 | [Maudecast_Season_07_Archive_Edition_Revised.pdf](https://drive.google.com/file/d/1vMGWI3xNTB1Nrcm18SLCeZ_dXbVeyyEP/view) | 1vMGWI3xNTB1Nrcm18SLCeZ_dXbVeyyEP | Full text retrieved; revised edition screened; original retained and not to be discarded before comparison |
+| S8 | [Maudecast_Season_08_Checked.pdf](https://drive.google.com/file/d/1eTQH4p1Pi30o69GgTE31QgdRFe3VAjxe/view) | 1eTQH4p1Pi30o69GgTE31QgdRFe3VAjxe | Full text retrieved; checked edition screened; separate end-S8 character register located |
+| S9 | [Maudecast_Season_09_Checked.pdf](https://drive.google.com/file/d/1Ie3Xe_TRLis6c-MdBFOzpIaPBZu6a3j2/view) | 1Ie3Xe_TRLis6c-MdBFOzpIaPBZu6a3j2 | Full text retrieved; eight main episode blocks, Xenakis/WWP/Salt Circle and Manyverse/intermission material identified |
+| S10-I | [Maudecast_Season_10_Cleaned.pdf](https://drive.google.com/file/d/1lS21q8tlzmJyTHwIPA38EFXrJJtQbeSq/view) — Part I: Main Archive | 1lS21q8tlzmJyTHwIPA38EFXrJJtQbeSq | Full text retrieved; eight-episode spine identified |
+| S10-II | Same PDF — Part II: Companion / Ideas & Working Notes | 1lS21q8tlzmJyTHwIPA38EFXrJJtQbeSq | Full text retrieved; companion material separated from episode events and chatbot expansions |
+| S11 | [Maudecast_Season_11_Complete_Book_Edition.pdf](https://drive.google.com/file/d/1swPAIQG9uEcjz9uy5TDyPGBgn-cmUBwg/view) | 1swPAIQG9uEcjz9uy5TDyPGBgn-cmUBwg | Full text retrieved; 15-episode/finale structure and embedded character registers located |
+| S12-I | [Maudecast_Season_12_Volume_1_Cleaned.pdf](https://drive.google.com/file/d/1MdkpSBWOXdtoMlOIqFF1EzWOEDILT4Za/view) | 1MdkpSBWOXdtoMlOIqFF1EzWOEDILT4Za | Full text retrieved; main archive, character list and cold/series material identified |
+| S12-II | [S12_Volume_2_Deduplicated.pdf](https://drive.google.com/file/d/1BsQBfSX48C-kU3c9NxMa00KH_pRoi9mi/view) | 1BsQBfSX48C-kU3c9NxMa00KH_pRoi9mi | Full text retrieved; extras and later character/continuity material identified; compare against original Archive and Extras because the checked edition is known to omit sampled text |
+
+### Separate supplementary source — not part of the 14-volume count
+
+[Maudecast Season 12 Volume 3 — Comics, Artwork and Spinoffs](https://drive.google.com/file/d/1Y472HlkUmT1V5uq8snzp3oFms8Xh5_pf/view) (ID 1Y472HlkUmT1V5uq8snzp3oFms8Xh5_pf). Full text retrieved. Keep this as a separate supplement: comic/spin-off characters must not automatically be folded into the performed episode cast.
+
+## Supporting character registers located
+
+- **Maude Cast Characters** — legacy large roster with categories and a character sheet labelled as of S9 E6. It contains many spelling variants, status contradictions and several distinct universes.
+- **00 A ALL MAUDECAST Characters up to end S8** — concise realm/group register through Season 8.
+- **00 B start of s10 Maude Cast Information Database** — realm/location register and live/dead/MIA snapshot at the start of S10. It explicitly separates Earth/Worsley Mesnes, Sundaland, WWP, EWR, Space, Manyversal Jails, MIA and the graveyard.
+- **Full Then and Now Maude Character List** — cumulative S12 status register. Text extraction found 490 THEN/NOW blocks collapsing to 80 normalized name entries, with repeated entries and variant spellings. It is a discovery/status source, not the final authority for first appearance or performed status.
+
+## Initial cumulative-register reconciliation
+
+The public index previously contained 24 records. The first 70 normalized entries in the S12 THEN/NOW register were compared against those records. Five were already represented (Brendan, Nathan, Stamp, Statman John and Judge Roswell); 65 additional register candidates have now been added, bringing the working index to **89 records**.
+
+The 65 new entries are visibly marked **S12 register candidate — primary-source audit pending**. Their earliest episode is deliberately left unassigned, and the source card links back to the cumulative register. They are not being presented as fully verified canon. The remaining register variants and aliases are not yet reconciled.
+
+Newly indexed candidates:
+- Jacques Derrida; Rod Hobgoblin; Todd Hobgoblin; Governor Maxtone-Graham; H. Robo; Dave; Battery; Animate Carbon Todd; Diane Sharpey-Sharpeye; Josh Finance Homicide Jr.; Crang Chad Chuff; Erggun Johnstone; Envelope Jenkins; Jash Fashanstoke; James Martin.
+- Flimsy Rosewater; Commander Darren Spider; Baroness Berry the Vale of Catmose; Queer Folk Mice; Kurt Vonnegut; Drake Scaramouche; John Poop 17; Captain Shookblogs; Debbie 78; Vulcan Hyperbole; Professor Darren Scaramouche Jr.; Isabella Rossellini; Anton Weegibo; Kerry Derrida; Commander Barker.
+- Rex Woofington; Soiichi Inu Wanwan-Hobgoblin; Jeff Apple; Michael Jagger; Jessica Owls; Arthur Foreman; Gareth Second-Foreman; Don Zebra; Claude Dauphin; Michael Foucault; Guy Debord; Artie Rimbaud; Pierre Boudoir; Flimflam; Natalie Balloon Roboticore.
+- Victor MaxDuke; Michael TobyBuster; Space Joe Pesci; Sharon Flimflam; Mystery Picture Alien; Space Jesus; Jeff Apple Clones I–III; 2612626; 1561414; Beef Skellington; alternate Natalie Balloon Manticore; Niall Balloon Manticore; Parnce Umbleece; Haychul Rurd; Dame Bette Gaiveise; K.T. Knowles-Borter; Tomas Lambert; Yellow Weasal.
+
+## Important identity and continuity cautions
+
+- Rod Hobgoblin and Todd Hobgoblin are not Rod and Todd Flanders.
+- Pierre Boudoir and Pierre Derrida are separate until the primary sources prove otherwise.
+- Michael Foucault / Mickey Foucault / Michel Foucault, Guy Debord / Guy Debored, Artie Rimbaud / Artie Rambo and Pierre Boudoir / Pierre Boodoir / Pierre Bourdeux are variants requiring source-by-source reconciliation, not automatic merges.
+- Natalie Balloon Manticore and Natalie Balloon Roboticore may be alternate versions, a transformed character or separate characters; preserve distinctions until the source establishes the relation.
+- Flimsy Rosewater and Lawrence Nightingale appear together in a truncated cumulative entry. The S10 register lists them separately as children of Anton; individual first appearances and aliases still need checking.
+- The two numerical entities 2612626 and 1561414 are described as separate entities covering characters from other television shows; keep them out of the core cast until their role is clarified.
+- The cumulative list contains contradictory fates and locations for Statman John, Jeff Apple, Dave, Battery, H. Robo and others. Do not resolve these from the cumulative register alone.
+- Flawed Manders is a rival operation/podcast, not a confirmed individual character; it is excluded from the character count.
+- Season 10 Part II and the S12 Volume 3 supplement contain development material, chatbot expansions, comics and spin-off concepts. These require a development/provenance flag and must not be treated as performed episode continuity.
+
+## Extraction status
+
+**Completed:** all 14 logical core volumes have been retrieved as readable text and received an initial structural/candidate scan; the three cumulative registers have been located; 65 additional S12 register candidates have been added to the working public index with explicit provisional labels.
+
+**Not yet complete:** exhaustive named-entity extraction from every page; episode/page-level first-appearance attribution; alias resolution; character relationship graph; source cross-check of all status/death/location claims; distinction between performed transcript, rough notes, spin-off pitch and chatbot expansion; visual/browser QA of the expanded public index.
+
+## Next exact checkpoint
+
+Start the primary-source audit with Seasons 1–3. For each candidate, capture: canonical display name; exact source spelling; season/episode and page or timestamp; role/relationships stated in source; first and last confirmed appearances; status at season end; source class (performed transcript, episode notes, register, pitch or generated expansion); contradictions/aliases. Then reconcile against the legacy and S8/S10/S12 registers. Do not promote provisional entries to verified status until a primary source is cited.
