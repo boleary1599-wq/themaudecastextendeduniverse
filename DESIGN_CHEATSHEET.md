@@ -246,3 +246,7 @@ The working Characters index now has 91 records. Two provisional S3 Maude backst
 
 ### Deployment and roster verification — 4 December 2026
 The expanded Characters page commit `73dfd9f47c4cdb29359f9678064f72240e51bfc6` passed GitHub Pages workflow run `47343834451` (build, deploy and report-build-status all successful). Repository readback confirms 91 unique stable IDs, 65 S12-register candidates with `first:null` and explicit provisional status, plus two S3 backstory candidates. Search, universe filters, source-register links and empty-episode handling are present in source. Browser interaction, visual/responsive QA and audio/page-level verification remain outstanding.
+
+
+## S1–S3 primary archive audit — 4 December 2026
+The public index now has 18 of 65 imported cumulative-register candidates anchored to S1–S3 primary archive material, with global episode links and source-PDF links. The updated records distinguish archive mentions from performed appearances and preserve unresolved aliases (Rod/Roc; Debbie 78/Hotpants Hooligan; Anton Weegibo/Weegiebo/Weegibag; Captain Shookblogs/Shookvlogs; Diane Sharpeye/Sharpey-Sharpeye; Erggun/Urgun/Hourgun Scuurp). Jacques Derrida is explicitly a quotation/reference, not a confirmed performed character. 47 candidates remain unanchored in this pass. Keep first-appearance labels as archive mentions, not screen appearances. Next: reconcile remaining 47 and broader S1–S3 episode cast lists before S4–S5.
