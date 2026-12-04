@@ -11,3 +11,6 @@ MFP-004/005: constrained scroll text to 330 SVG units; added 180x270 linked Kind
 
 
 MFP-006: User approved bookshop layout and Christmas campaign. Target 10 sales by Christmas, zero ad spend. Added seasonal promotional copy to bookshop. Social announcement drafted, not posted. Next: publish to owned channels and reviewer outreach; verify KDP sales.
+
+
+MFP-007 — Publisher identity: Maudecast YouTube is reserved for ZAZZ; do not use it or OUTPOD for book promotion. Miserable Fortune Press is a separate public-facing imprint, with museum bookshop as sales hub. Tagline: Publishers of books nobody asked for. Focus on absurdist fiction and satirical comedy. Zero paid promotion. Dedicated publisher accounts and Amazon Author Central not yet established.
