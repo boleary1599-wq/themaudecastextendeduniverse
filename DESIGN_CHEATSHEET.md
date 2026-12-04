@@ -238,3 +238,7 @@ The final Characters-index source and Bible checkpoint commit `97ebe5fee13addd97
 - `CHARACTER-EXTRACTION-LEDGER.md` inventories the 14 logical core volumes, separate S12 Volume 3 supplement, supporting character registers, source-quality cautions and next audit checkpoint.
 
 **QA and provenance gate:** confirm the latest Pages deployment; test free-text search, universe filters, empty episode-reference handling, register-source links, keyboard access and mobile layout. The 65 provisional entries must remain visibly provisional until primary episode sources are reconciled. Next data pass: Seasons 1–3 with episode/page-level provenance.
+
+
+## Season 1–3 audit micro-batch 1 — 4 December 2026
+The working Characters index now has 91 records. Two provisional S3 Maude backstory candidates (Ruth and Ralph Tonks) were added with source links; Janis Hooublah is now the canonical display spelling based on repeated S1–S3 archive notes, with Hublar/Hubler variants unresolved. Marilyn Goodman and Helen Lovejoy have S1 as their earliest indexed archive mention. These records are clearly marked provisional where based on development notes rather than verified audio. Search/filter/source-link handling is retained.
