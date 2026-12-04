@@ -131,3 +131,25 @@ A character may drop out of the visible tracker after three consecutive episodes
 
 ### Dedicated diary panel — latest override
 When new recovered diary material appears, insert The Diary of Maude Flanders immediately after Spectral Speculations and before Literary Essay. Use 50–100 words of episode-specific prose, retaining dates, page numbers, revelations and uncertainties. Treat the diary as speculative Maudecast mythology; no invented entries or empty panels. Keep diary-specific detail out of the Mauditorium featured discoveries where duplicated. Purple panel with gold border and heading. Retrofitted Episodes 7–9 using existing published episode narratives; repository verified, source/audio and live visual QA pending.
+
+
+## Characters index — initial public database checkpoint (4 December 2026)
+
+A new public, searchable index is being introduced at `characters.html`. It currently contains 25 stable character records compiled from the existing Episode 1–9 continuity cards and the retained historical evidence in this Bible. The two universes are separate:
+
+- **Maudecast Museum:** Brendan, Nathan, Nami, Michael Baker, the brothers' unnamed Mother, Flawed Manders, Pablo JC, Stamp, the unnamed Grandfather, Kieran, Statman John, Yves Kwame, Vivacious and Judge Roswell.
+- **Maude's world:** Maude Flanders, Ned Flanders, Rod Flanders, Todd Flanders, Janice, Homer Simpson, Marge Simpson, Marilyn Goodman, Helen Lovejoy, Francis Goodman and Sideshow Bob.
+
+Each record includes a stable ID, name, role, concise cumulative description, earliest indexed episode, episode links, relationships, source notes and uncertainty/status notes. Search covers names, aliases, descriptions, relationships and episode numbers. The page explicitly explains that earliest indexed appearance is not necessarily a character's first appearance in original Simpsons canon.
+
+### Evidence and caution
+- The database is a **first public index**, not an exhaustive extraction of all 12 seasons or 14 archive volumes. It uses the currently published Episode 1–9 pages and the historical continuity evidence available in this Bible.
+- It does not claim that every person mentioned in every transcript has been captured. Complete transcript-level second lore passes, original-audio verification and archive-volume reconciliation remain outstanding.
+- Janice's surname Hubler remains provisional. The Grandfather is unnamed and the brothers' Mother is unnamed. Flawed Manders' creator identity is unresolved. Vivacious's identity and paid-sponsor status are unconfirmed.
+- The Museum's inheritance/Flandball origin stories and Stamp's roller-coaster duration contain disputes; preserve those contradictions rather than choosing a convenient version.
+- Maude-world biography must distinguish verified Simpsons canon from MFIMDb invented mythology, recollection, interpretation and unresolved claims. The Sideshow Bob diary scenario is speculative, not a new canonical encounter.
+- Michael Baker is an artist/contributor, not established Museum staff or a confirmed paid sponsor. Flawed Manders is a rival operation, not an individual character identity confirmed by the available source.
+- Character entries may be retained in the master index even when they are not in the active episode cast. The separate episode tracker continues to obey the rolling relevance and three-episode inactivity rules.
+
+### Publication / QA gate
+The page has been committed to the repository; the interior menu and sitemap have been updated to link to it. Confirm the GitHub Pages deployment for the latest commit, then inspect search/filter behaviour, all episode links, keyboard accessibility and desktop/mobile rendering. Do not call the page complete until live visual and functional QA passes. Future work should expand the registry from the original archive sources, reconcile stable IDs and aliases, and add cross-linked storylines only when evidence supports them.
