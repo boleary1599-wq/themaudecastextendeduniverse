@@ -226,3 +226,15 @@ Source audit complete; the pre-audit Pages build succeeded, and the sitemap corr
 
 ### Initial deployment verification — 4 December 2026
 The final Characters-index source and Bible checkpoint commit `97ebe5fee13addd973711d892e02843b21527755` passed the GitHub Pages build/deployment workflow: run `47339701652`, conclusion `success`, completed 13:02:04 UTC. Repository readback confirms 24 unique character IDs, active search input and universe filter controls, the Characters link in `inside.html`, and the sitemap entry. Static source checks pass. Actual browser interaction, deployed visual inspection and responsive QA remain outstanding because the live page could not be rendered in the available inspection environment.
+
+
+
+## Archive-wide Characters index expansion — 4 December 2026
+
+- Public `characters.html` expanded from 24 to 89 working records: the original 24 plus 65 candidates extracted from the S12 cumulative THEN/NOW register after five overlaps were matched.
+- The 65 new records are labelled `S12 register candidate — primary-source audit pending`. Their first appearance is intentionally not assigned; each links to the source register. This prevents a cumulative status list from being mistaken for episode-level evidence.
+- The first group is now labelled Maudecast Universe to cover the Museum, WWP, Salt Circle, Space Heaven and Manyverse, not just Museum employees. Maude's world remains a separate universe/filter.
+- Search includes the new candidates' names, register summaries, aliases (where supplied), relationships and evidence notes.
+- `CHARACTER-EXTRACTION-LEDGER.md` inventories the 14 logical core volumes, separate S12 Volume 3 supplement, supporting character registers, source-quality cautions and next audit checkpoint.
+
+**QA and provenance gate:** confirm the latest Pages deployment; test free-text search, universe filters, empty episode-reference handling, register-source links, keyboard access and mobile layout. The 65 provisional entries must remain visibly provisional until primary episode sources are reconciled. Next data pass: Seasons 1–3 with episode/page-level provenance.
