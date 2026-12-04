@@ -8,3 +8,6 @@ Owner requested existing museum visual language, not separate publisher styling.
 
 
 MFP-004/005: constrained scroll text to 330 SVG units; added 180x270 linked Kindle cover image slots using Amazon ASIN image URLs. External image delivery and live visual layout remain unverified; local original artwork preferred if URLs fail.
+
+
+MFP-006: User approved bookshop layout and Christmas campaign. Target 10 sales by Christmas, zero ad spend. Added seasonal promotional copy to bookshop. Social announcement drafted, not posted. Next: publish to owned channels and reviewer outreach; verify KDP sales.
