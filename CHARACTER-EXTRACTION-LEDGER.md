@@ -198,3 +198,7 @@ A spelling-variant pass across the complete S1–S3 archive text located two add
 **Candidate tally:** 21/65 imported S12-register candidates now have S1–S3 primary archive anchors or explicitly provisional name matches; 44 remain unanchored. Within the 21, distinguish confirmed spelling/source references from probable identity matches: Rex Woofington and Isabella Rossellini remain provisional.
 
 **Next checkpoint:** continue targeted variant searches for the remaining 44 candidates, especially one-name forms, voice-credit aliases and archive misspellings. Then inspect complete episode cast/continuity sections and audio where available. Do not promote a candidate's S12 biography into early canon merely because a similar name appears.
+
+
+## S1–S3 audit micro-batch 6 — 4 December 2026
+Envelope Jenkins: probable match to Envelope in S3 E22–28. E22–23 associate Envelope with Stamp and Statman in Twitch/Magic the Gathering notes; E24–28 include buyout material; E28 explicitly identifies Stamp as cousin to Envelope. Surname Jenkins and later biography remain unconfirmed by S3. No Envelope hits in S1/S2 extracted text. Jash, Flimsy, Fideen and Twenny exact word searches in S3 yielded no hits. Tally 22/65 anchored or provisionally matched; 43 outstanding. Continue remaining aliases. Archive notes are not proof of performed dialogue.
