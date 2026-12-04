@@ -154,3 +154,17 @@ Each record includes a stable ID, name, role, concise cumulative description, ea
 
 ### Publication / QA gate
 The page has been committed to the repository; the interior menu and sitemap have been updated to link to it. The public roster has been corrected to exclude Flawed Manders as a non-person entity and now contains 24 character records. Confirm the GitHub Pages deployment for the latest commit, then inspect search/filter behaviour, all episode links, keyboard accessibility and desktop/mobile rendering. Do not call the page complete until live visual and functional QA passes. Future work should expand the registry from the original archive sources, reconcile stable IDs and aliases, and add cross-linked storylines only when evidence supports them.
+
+
+
+## Archive-wide character extraction checkpoint — 4 December 2026
+
+A dedicated extraction ledger has been created at `CHARACTER-EXTRACTION-LEDGER.md`. It inventories the 14 logical core volumes across Seasons 1–12, records the separate S12 Volume 3 supplement, identifies the legacy/S8/S10/S12 character registers, and sets the source hierarchy and extraction fields. All 14 logical volumes have been retrieved as readable text and received an initial structural/candidate scan; this is not yet an exhaustive page-by-page extraction.
+
+The public index has expanded from 24 to **89 working records**. Sixty-five new candidates were imported from the S12 cumulative THEN/NOW register after five overlaps were matched to existing records. All 65 new entries are explicitly marked `S12 register candidate — primary-source audit pending`; no first episode is assigned without primary evidence. The new cards link back to the cumulative register. Do not treat these entries as verified performed canon until their episode/volume sources are reconciled.
+
+Core source map: S1–S8 (eight volumes), S9 (one), S10 Part I Main Archive and Part II Companion (two logical volumes inside the combined cleaned PDF), S11 (one), and S12 Volumes 1–2 (two). S12 Volume 3 — Comics, Artwork and Spinoffs — is retained as a separate supplement, not counted in the 14 core volumes. S10 Part II, S12 Volume 3 and chatbot-expanded passages require development/provenance flags; they are not automatically performed continuity.
+
+Identity cautions: Rod/Todd Hobgoblin are distinct from Rod/Todd Flanders; Pierre Boudoir is not Pierre Derrida; Foucault, Debord, Rimbaud and Boudoir spellings need source-level reconciliation; Natalie Manticore/Roboticore distinctions remain open; Flimsy/Lawrence appear in a truncated paired register entry; 2612626/1561414 are external-character coverage entities. Preserve contradictory fates and locations rather than harmonising them.
+
+**Next:** primary-source audit Seasons 1–3, capturing exact source spelling, episode/page/timestamp, role/relationships, first/last confirmed appearance, season-end status, source class and contradictions. Then continue sequentially through S4–S12. Promote provisional entries only after a primary-source citation is attached.
