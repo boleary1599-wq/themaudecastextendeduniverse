@@ -197,7 +197,7 @@ Repository audit performed against the current `main` source and the latest GitH
 - The museum entrance links the wig hotspot back to the orange homepage and the door hotspot to `inside.html`; fallback text exists if the museum artwork fails to load.
 - The interior links to Episodes, Museum, Bookshop and Comedy Annex. Characters, Theme Park, Database and Lore are explicitly marked Coming soon and are not falsely presented as working destinations.
 - Bookshop contains two titles and four Amazon edition links, with cover image slots and the site's orange/cyan scroll visual language.
-- The sitemap has now been updated to include `bookshop.html` and `showcase.html`; repository readback confirms both URLs are present. Deployment of this sitemap change is pending its Pages workflow.
+- The sitemap has now been updated to include `bookshop.html` and `showcase.html`; repository readback confirms both URLs are present. The Pages workflow for the final audit commit (`dfe2deeb543d9c6cee072b76a61e8e5876c016d1`) completed successfully (run `47338635450`, conclusion `success`, 12:55:09 UTC).
 
 ### Audit findings / next actions
 1. **Public visual QA remains open.** The Pages workflow succeeded, but the live Pages URLs could not be independently rendered in this audit environment. Do not equate a successful build with a verified visual inspection. Check desktop and narrow mobile rendering, including the museum artwork, banner text, cover thumbnails and scroll labels.
@@ -208,4 +208,4 @@ Repository audit performed against the current `main` source and the latest GitH
 6. **Visual consistency:** current source uses burnt-orange variants (`#d94700`, `#ff7900`) and generic system fallback typefaces. Compare the deployed result against the approved mock-up and exact original Maudecast artwork before adjusting colours or typography; do not make speculative cosmetic changes.
 
 ### Status
-Source audit complete; the pre-audit Pages build succeeded, and the sitemap correction is committed and read back from `main`. The new Pages workflow is pending. Website is **not yet at full Bible standard** because live responsive/visual QA, remote cover validation and the next real archive destinations remain outstanding. Next execution step: verify the new deployment, then perform live asset/link checks and a visual desktop/mobile pass before changing layout.
+Source audit complete; the pre-audit Pages build succeeded, and the sitemap correction is committed and read back from `main`. The final Pages workflow completed successfully (run `47338635450`, conclusion `success`). Website is **not yet at full Bible standard** because live responsive/visual QA, remote cover validation and the next real archive destinations remain outstanding. Next execution step: verify the new deployment, then perform live asset/link checks and a visual desktop/mobile pass before changing layout.
