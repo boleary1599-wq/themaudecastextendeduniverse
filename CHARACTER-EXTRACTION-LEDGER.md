@@ -175,3 +175,6 @@ A full heading-boundary pass across the Season 3 source establishes the exact ep
 The earlier micro-batch 4 statement locating “the Belgian O'Leary” in Episode 28 was incorrect; this entry supersedes it. No new candidate is counted as anchored by this identity investigation. Candidate tally remains **19/65 anchored; 46 unanchored**.
 
 Next: audio-level check of S2 poet interview and S3 E26–E28 references if audio files are available; otherwise continue archive candidate reconciliation while preserving the probable identity and unresolved Belgian reference.
+
+
+**Database episode-reference correction (4 December 2026):** The Crang Chad Chuff public record's episode list now includes Episodes 26 and 27 as archive mentions of the Crang Graf Chuff variant, in addition to its earlier poet/interview evidence and the Episode 28 CG.Chuff material. These are mention references, not proof of performed appearances. The exact source headings and distinction are documented above.
