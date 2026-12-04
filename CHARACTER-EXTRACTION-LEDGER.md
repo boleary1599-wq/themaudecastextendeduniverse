@@ -139,3 +139,16 @@ The public index has been updated with primary archive links, global episode ref
 ### Next exact checkpoint
 
 Continue the S1–S3 audit with the 47 unanchored candidates and the broader episode cast lists, including one-name references. Then inspect the season-end character registers and map confirmed first/last appearances, relationships and source class. Do not move the audit forward to S4–S5 until the S1–S3 candidate reconciliation is complete.
+
+
+### Seasons 1–3 primary archive audit — micro-batch 3 (4 December 2026)
+
+A further S3 Episode 28 pass confirms a primary-source mention for **Josh at Finance Homicide** in the run-in notes. The public record for Josh Finance Homicide Jr. now carries Episode 28 as an archive anchor, while explicitly flagging the expanded-name identity as provisional: the S3 wording does not itself establish “Jr.” or verify the later cumulative-register biography and fate.
+
+The same S3 material confirms the phrasing **“Debbie 78 (the Hotpants Hooligan)”** in the banned-listener list, followed by run-in references to Debbie 78 and Hotpants Hooligan. The public Debbie 78 record retains Hotpants Hooligan as an alias but now records that the archive itself supplies this parenthetical identification. This is stronger than mere co-occurrence, although audio confirmation remains desirable.
+
+The S3 Episode 28 material also explicitly lists **Random Darkwave Hackersz** as a collective/group label. It is not being added as an individual character. “Captain Shookvlogs” remains the S3 archive spelling against the S12 register’s “Captain Shookblogs”; “John Poop 17” and “Vulcan Hyperbole” remain separately indexed banned-listener references. The episode’s other variants and OCR/transcription errors remain open for review.
+
+**Candidate count:** 19 of the 65 imported S12-register candidates now have S1–S3 primary archive anchors; 46 remain unanchored in this pass. This is an evidence count, not a claim that the remaining candidates do not appear in S1–S3.
+
+**Next exact checkpoint:** continue the remaining 46 candidate checks against S1–S3, then reconcile full episode cast lists and season-end registers before moving to S4–S5.
