@@ -226,3 +226,7 @@ Primary archive https://drive.google.com/file/d/1rk41jlexjBbRYbcgCTa4vlSbd6S7fW5
 
 ## Micro-batch 9 — S4 construction, school and Jagger (4 December 2026)
 S4 archive https://drive.google.com/file/d/1rk41jlexjBbRYbcgCTa4vlSbd6S7fW5W/view: Arthur Alexander Monkey (E6–8) and Arthur Monkey (E7–11), probable Arthur Foreman; Claude Dauphin (E8,9,11), exact name; Professor Darren Scaramouche (E9 supplementary, E11 cast notes), Junior suffix unverified; Mick Jagger (E6–9,11), probable Michael Jagger. Gareth Second-Foreman not anchored: Banana 2nd foreman (E7–9) is not sufficient to equate identities. Four records updated, global episode numbers remain unset pending mapping. Running tally 30/65, 35 outstanding, not independently recounted. Next S4 philosophers (Foucault, Debord, Rimbaud, Boudoir), then S5. No claims of performed appearances or later fates.
+
+
+## Micro-batch 10 — S4 philosophers (4 December 2026)
+S4 E9–11 archive names Derrida's entourage: Michel (Mickey Fookall) Foucault, Guy the Guy Debord, Arthur Rimbeau/Artie Rambo, Pierre Bourdieu/Bourdie. Four register records updated with aliases, primary source and character evidence; Boudoir equivalence provisional. Kerry Katona also named in same group; Kerry Derrida identity not yet established. E11 cast notes explicitly say Arthur (Foreman) and Banana (Second Foreman), strengthening Arthur and leaving Gareth unresolved. Running tally 34/65, 31 outstanding, not independently recounted. Global episode numbering and performed appearances unverified. Next Kerry and S5 archive.
