@@ -184,3 +184,28 @@ Supersedes below-video placement in preceding navigation rule. Episode 9 is the 
 
 
 Season review navigation (2026-11-29): approved orange S. 1 / Review selector ribbon centered across the review header panel's upper border and repeated at the bottom. All existing review content and embedded artwork retained. Full blob readback verified; live visual alignment and interaction pending.
+
+
+## Website audit checkpoint — 4 December 2026
+
+Repository audit performed against the current `main` source and the latest GitHub Pages deployment.
+
+### Verified
+- Latest site commit at audit start: `80d3b263167077b9bb9c73e5a0ce8a19eec4f79f` (4 Dec 2026 12:47 UTC).
+- GitHub Pages build/deployment for that commit completed successfully (run `47337513330`, conclusion `success`, 12:47:47 UTC).
+- Root, museum entrance, interior menu, bookshop, Comedy Annex, episode pages 001–009, season 01 review, sitemap and design/continuity/editorial source files are present in the repository.
+- The museum entrance links the wig hotspot back to the orange homepage and the door hotspot to `inside.html`; fallback text exists if the museum artwork fails to load.
+- The interior links to Episodes, Museum, Bookshop and Comedy Annex. Characters, Theme Park, Database and Lore are explicitly marked Coming soon and are not falsely presented as working destinations.
+- Bookshop contains two titles and four Amazon edition links, with cover image slots and the site's orange/cyan scroll visual language.
+- The sitemap currently lists homepage, museum, interior, episode pages 001–009 and season review. It does not yet list bookshop or Comedy Annex.
+
+### Audit findings / next actions
+1. **Public visual QA remains open.** The Pages workflow succeeded, but the live Pages URLs could not be independently rendered in this audit environment. Do not equate a successful build with a verified visual inspection. Check desktop and narrow mobile rendering, including the museum artwork, banner text, cover thumbnails and scroll labels.
+2. **Sitemap omission:** add `bookshop.html` and `showcase.html` to `sitemap.xml`; then verify the deployed sitemap.
+3. **Bookshop:** confirm both cover images actually load in the live page and visually match the correct editions; verify each of the four Amazon destinations and marketplace-specific price/availability. Current source URLs and links are present, but remote image delivery and live destinations have not been independently checked.
+4. **Episode archive:** only pages 001–009 exist at repository root. Do not create placeholder links for later episodes. Add new episode pages only after their own publication gates are met.
+5. **Navigation:** retain the current Coming soon treatment for Characters, Theme Park, Database and Lore until real pages exist. The next meaningful development is to populate these from the cumulative continuity/canon records, not to turn them into empty shells.
+6. **Visual consistency:** current source uses burnt-orange variants (`#d94700`, `#ff7900`) and generic system fallback typefaces. Compare the deployed result against the approved mock-up and exact original Maudecast artwork before adjusting colours or typography; do not make speculative cosmetic changes.
+
+### Status
+Source audit complete; current Pages build verified successful. Website is **not yet at full Bible standard** because live responsive/visual QA, remote cover validation, sitemap completeness and the next real archive destinations remain outstanding. Next execution step: update sitemap, then perform live asset/link checks and a visual desktop/mobile pass before changing layout.
