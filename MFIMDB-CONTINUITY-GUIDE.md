@@ -25,18 +25,18 @@ The following episode records are retained from the earlier Bible. They are prov
 | CHAR-TODD | Todd Flanders | Simpsons character | Identified as one of Maude and Ned's sons |
 | CHAR-MARGE | Marge Simpson | Simpsons character | Discussed as a possible contrast or mirror to Maude |
 | CHAR-HOMER | Homer Simpson | Simpsons character | Mentioned in an uncertain anecdote |
-| CHAR-JANICE-HUBLER | Janice Hubler | Podcast-created speculative character | Childhood friend at whose house young Maude secretly watches TV; name/spelling provisional pending audio check |
+| CHAR-JANICE-HUBLER | Janis Hooublah | Podcast-created speculative character | Maude's childhood television friend; S1–S3 archive spelling is Janis Hooublah; Hublar/Hubler remain unverified variants |
 
 ## Episode 1 — initial plot ledger
 | ID | Plot thread | Classification | Status |
 | --- | --- | --- | --- |
 | PLOT-MAUDE-DEATH | Maude's death and later appearances | Simpsons event discussed by hosts | Ongoing historical reference |
-| PLOT-MAUDE-CHILDHOOD-TV | Young Maude secretly watching TV at Janice's house | Podcast-created speculation | Open; may recur |
+| PLOT-MAUDE-CHILDHOOD-TV | Young Maude secretly watching TV at Janis Hooublah's house | Podcast-created speculation | Open; may recur |
 | PLOT-FLANDERS-STRICTNESS | Did Maude's upbringing shape household rules? | Podcast hypothesis | Open |
 | PLOT-WORLD-WITHOUT-MAUDE | Imagined posthumous reactions to news | Podcast speculative recurring segment | Introduced |
 | PLOT-MAUDE-FIRST-APPEARANCE | Proposed review of Maude's first appearance | Planned episode discussion | Pending at end of Episode 1 |
 
-**Caution:** The above baseline records what Episode 1's transcript supports. It does not constitute independent verification of Simpsons canon, and the provisional name Janice Hubler must be checked against audio before treating its spelling as certain.
+**Caution:** The above baseline records what Episode 1's transcript supports. It does not constitute independent verification of Simpsons canon, and the later Hublar/Hubler variants remain unverified; the repeated S1–S3 archive spelling is Janis Hooublah.
 
 ## Two parallel continuity universes
 Maintain separate character and plot ledgers for (A) the Maudecast Museum universe, including Brendan, Nathan, Stamp and other staff as they appear, and (B) Maude's universe, including Simpsons canon and Spectral Speculations. Tag every record with its universe; cross-link only when the episode supports a connection. Stamp is a prospective tracked character, not an Episode 1 appearance unless evidenced. The Mauditorium is a separate cumulative factual register, not a place to canonise speculation. Sponsor records track real or fictional advertisements and their continuity implications where supported.
