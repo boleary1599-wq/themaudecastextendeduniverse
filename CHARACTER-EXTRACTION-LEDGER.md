@@ -94,3 +94,48 @@ The 65 imported records have been normalised for public display: special-guest v
 
 ### Deployment verification — 4 December 2026
 The expanded `characters.html` page (commit `73dfd9f47c4cdb29359f9678064f72240e51bfc6`) passed GitHub Pages workflow run `47343834451`; build, deploy and status-report jobs all succeeded. Repository source checks confirm 91 unique IDs, 65 provisional S12-register entries with no invented first-episode assignments, and two provisional S3 backstory candidates. Browser interaction and responsive visual QA remain outstanding.
+
+
+
+## Seasons 1–3 primary archive audit — micro-batch 2 (4 December 2026)
+
+### 18 candidate records now anchored to S1–S3 source material
+
+The public index has been updated with primary archive links, global episode references, revised role/relationship notes, explicit source-quality caveats and a distinction between an archive mention and a performed character appearance.
+
+| Character / entity | Earliest indexed archive mention | Additional S1–S3 evidence | Key relationship / issue |
+|---|---:|---|---|
+| Jacques Derrida | S1 Ep5 | S1 Ep9; S2 Ep11 sponsor quote | Philosophical quotation/reference, not proof of a performed character |
+| Crang Chad Chuff | S2 Ep18 | S2 Ep19; S3 Eps22–23 | Official MF poet / contributor; S3 variant “Crang Graf Chuff” |
+| Erggun Johnstone | S2 Ep14 | S2 Ep18; S3 Eps22–23 | “Urgun” and “Hourgun Scuurp” variants; identity unresolved |
+| Battery | S2 Ep19 | S3 Ep28 | Travels with Anton in S2; appears with H. Robo and Dave in S3 |
+| Anton Weegibo | S2 Ep19 | S3 Ep28 | S3 variant “Anton Weegiebo”; later Weegibag identity unresolved |
+| Rod Hobgoblin | S3 Ep22 | S3 Eps23 and 28 | Brother of Todd; S3 Ep28 transcript has “Roc” variant |
+| Todd Hobgoblin | S3 Ep22 | S3 Eps23 and 28 | Brother of Rod; works with Rod and Animate Carbon Todd |
+| James Martin | S3 Ep22 | S3 Ep23 | Curry Annexe / corpse reference; full biography not established |
+| H. Robo | S3 Ep24 | S3 Eps25 and 28 | Detective; accompanied by calculator Dave and Battery |
+| Animate Carbon Todd | S3 Ep24 | S3 Ep28 | Described as pet / “Orange stained tango man”; appears with the Hobgoblins |
+| Dave | S3 Ep25 | S3 Ep28 | Calculator and Hobo Robo's sidekick; appears with Battery |
+| Vulcan Hyperbole | S3 Ep26 | S3 Eps27–28 | Banned-listener/hacker-group reference |
+| Debbie 78 | S3 Ep26 | S3 Ep28 | Appears beside Hotpants Hooligan; alias status unconfirmed |
+| John Poop 17 | S3 Ep28 | — | Banned-listener/hacker-group reference |
+| Captain Shookblogs | S3 Ep28 | — | Archive spelling “Captain Shookvlogs”; cumulative register spelling differs |
+| Diane Sharpey-Sharpeye | S3 Ep28 | — | Archive spelling “Diane Sharpeye”; catacombs/occult liaison passage |
+| Jeff Apple | S3 Ep28 | — | Early ancestor / Worsley Mesnes reference; later billionaire/Museum history not established here |
+| Flimflam | S3 Ep28 | — | Listed with Rex in MFIMDB 5 crew notes; later ghost/sibling identity unresolved |
+
+**47 of the 65 imported S12-register candidates remain without a reliable S1–S3 primary-source anchor in this pass.** This means “not yet located”, not proof of absence. Continue checking spelling variants, single-name references, OCR/transcription errors and the remaining season notes before assigning a later first appearance.
+
+### Source interpretation rules reinforced
+
+- The global episode number is retained in the public episode links. Do not confuse the global episode number with an inconsistent season-episode label in the archive text.
+- An archive note, outline or script fragment is not automatically proof of recorded/performed dialogue.
+- Similar names and spellings remain separate until the primary sources establish identity.
+- The S12 cumulative register remains a discovery/status source, not an authority for S1–S3 first appearances.
+- For Jacques Derrida, distinguish a quoted philosopher/reference from a performed character.
+- For the Hobgoblins, “Roc” is recorded as a transcription variant, not silently made canonical.
+- For Debbie 78 / Hotpants Hooligan, Anton Weegibo / Weegiebo / Weegibag, Captain Shookblogs / Shookvlogs, Diane Sharpeye / Sharpey-Sharpeye and Erggun / Urgun / Hourgun Scuurp, retain variant spellings and unresolved identity status.
+
+### Next exact checkpoint
+
+Continue the S1–S3 audit with the 47 unanchored candidates and the broader episode cast lists, including one-name references. Then inspect the season-end character registers and map confirmed first/last appearances, relationships and source class. Do not move the audit forward to S4–S5 until the S1–S3 candidate reconciliation is complete.
