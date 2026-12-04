@@ -209,3 +209,16 @@ Repository audit performed against the current `main` source and the latest GitH
 
 ### Status
 Source audit complete; the pre-audit Pages build succeeded, and the sitemap correction is committed and read back from `main`. The final Pages workflow completed successfully (run `47338635450`, conclusion `success`). Website is **not yet at full Bible standard** because live responsive/visual QA, remote cover validation and the next real archive destinations remain outstanding. Next execution step: verify the new deployment, then perform live asset/link checks and a visual desktop/mobile pass before changing layout.
+
+
+## Characters index — implementation checkpoint (4 December 2026)
+
+- New page: `characters.html`, linked from the Characters ribbon on `inside.html`.
+- Searchable, client-side index with free-text search and universe filters; responsive two-column cards on desktop and one column on narrow screens.
+- Reuses the orange Maudecast field, pale-blue ribbon artwork, black outlines, hand-lettered headings and hair-logo return link.
+- 25 initial records are separated into Maudecast Museum and Maude's world. Cards expose relationships, evidence notes, aliases/uncertainties and links to indexed episode pages.
+- `sitemap.xml` includes the new Characters page.
+- The initial database is explicitly scoped to current Episode 1–9 continuity cards and the retained historical Bible evidence; it is not represented as a complete 12-season archive extraction.
+- Stable record IDs and evidence limitations are documented in `MFIMDB-CONTINUITY-GUIDE.md`.
+
+**QA still required:** verify the latest Pages workflow, then test live search, universe filtering, episode links, keyboard operation, mobile card layout and visual alignment against the approved ribbon mock-up. Do not mark the page fully approved until those checks pass.
