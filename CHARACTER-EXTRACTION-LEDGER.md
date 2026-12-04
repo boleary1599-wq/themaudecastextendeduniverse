@@ -83,3 +83,7 @@ Start the primary-source audit with Seasons 1–3. For each candidate, capture: 
 ## Season 1–3 primary-source audit — micro-batch 1
 
 The first micro-batch confirms the primary archive spelling **Janis Hooublah** (Seasons 1–3), not the later unverified Hubler/Hublar variants. Marilyn Goodman and Helen Lovejoy are both mentioned in the Season 1 archive, so their earliest indexed archive mention is Season 1. Season 3 backstory notes introduce two provisional candidates: Ruth (Maude's childhood friend, described as tomboy/black sheep) and Ralph Tonks (Maude's first boyfriend, later an exterminator; later dated Sarah Wiggum according to the note). Ruth and Ralph have been added to the public index with S3 source links and explicit provisional status. Original audio confirmation and exact episode/page anchoring remain outstanding.
+
+
+### Public index update — 4 December 2026
+The index now contains 91 records after adding Ruth and Ralph Tonks from S3 Maude backstory notes. Janis Hooublah replaces the previous Janice/Hubler display form based on S1–S3 source spelling. Marilyn Goodman and Helen Lovejoy are now marked as having S1 earliest archive mentions. Ruth and Ralph remain provisional; source audio/page anchoring is outstanding.
