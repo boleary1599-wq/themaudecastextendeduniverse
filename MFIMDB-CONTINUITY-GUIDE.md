@@ -179,3 +179,7 @@ Identity cautions: Rod/Todd Hobgoblin are distinct from Rod/Todd Flanders; Pierr
 - **Ralph Tonks** appears in a Season 3 Maude backstory note as Maude's first boyfriend, a teenage rat-catcher who later becomes an exterminator; the note says he later dates Sarah Wiggum. Added as a provisional S3 backstory candidate.
 
 These additions are sourced to archive notes, not yet verified against original audio. They remain labelled as backstory candidates. The website's field label now reads **Earliest indexed archive mention**, which is more accurate than implying every mention is an on-screen appearance.
+
+
+### Public index update — Season 1–3 audit micro-batch 1 (4 December 2026)
+The working public index now contains **91 records**: the 24 initial continuity records, 65 S12 cumulative-register candidates, and two provisional Maude backstory candidates from Season 3 (Ruth and Ralph Tonks). The Janice/Hubler entry has been corrected to **Janis Hooublah**, matching the repeated S1–S3 archive spelling; Hublar/Hubler remain unverified variants. Marilyn Goodman and Helen Lovejoy now carry Season 1 as their earliest indexed archive mention. All new S3 candidates remain explicitly provisional pending original-audio and episode/page verification.
