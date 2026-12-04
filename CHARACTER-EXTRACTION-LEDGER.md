@@ -178,3 +178,23 @@ Next: audio-level check of S2 poet interview and S3 E26–E28 references if audi
 
 
 **Database episode-reference correction (4 December 2026):** The Crang Chad Chuff public record's episode list now includes Episodes 26 and 27 as archive mentions of the Crang Graf Chuff variant, in addition to its earlier poet/interview evidence and the Episode 28 CG.Chuff material. These are mention references, not proof of performed appearances. The exact source headings and distinction are documented above.
+
+### Seasons 1–3 primary archive audit — micro-batch 5 (4 December 2026)
+
+A spelling-variant pass across the complete S1–S3 archive text located two additional candidate matches. Both remain explicitly provisional where the source spelling differs from the cumulative-register name.
+
+**Rex Woofington — probable S3 match**
+- S3 Episode 26 and Episode 27 use **Captain Rex Woofman** in the dog-run space-station notes.
+- S3 Episode 28 repeats Captain Rex Woofman and also uses **Captain Rex Woofinton** in the same dog-space-station / Houndhoundperteeners material.
+- The cumulative register's Rex Woofington is described as a Space Dog team member. The shared Captain Rex / Woof- name and Space Dog context make this a probable identity match, but the archive does not explicitly reconcile Woofman, Woofinton and Woofington. The public record now lists Episodes 26–28 and retains both spellings as provisional variants.
+
+**Isabella Rossellini — provisional S3 name match**
+- S3 Episode 28 contains **“Isabella rossilina has vouch the milk annex - interview her?”**
+- The same episode's Ross Dibny Incorporated buyout notes use **“Isabella Rossini”**, followed by references to Madonna's *Erotica*, David Lynch's *Blue Velvet* and *Goosebumps: Escape from Horrorland*.
+- These are likely attempts at the name Isabella Rossellini, and may correspond to the cumulative register's investor, but the archive does not explicitly identify the person as the later register's key investor. The public record now records Episode 28 and both spellings with the identity link marked provisional.
+
+**Non-match / caution:** S1 contains generic occurrences of “Berry”, but no evidence for the full Baroness Berry The Vale Of Catmose name or Salt Circle role. This is not an anchor. Exact candidate-name searches found no reliable S1/S2 match for the other still-unanchored names in this micro-batch; absence from this text pass is not proof of absence from the complete recordings or supplementary notes.
+
+**Candidate tally:** 21/65 imported S12-register candidates now have S1–S3 primary archive anchors or explicitly provisional name matches; 44 remain unanchored. Within the 21, distinguish confirmed spelling/source references from probable identity matches: Rex Woofington and Isabella Rossellini remain provisional.
+
+**Next checkpoint:** continue targeted variant searches for the remaining 44 candidates, especially one-name forms, voice-credit aliases and archive misspellings. Then inspect complete episode cast/continuity sections and audio where available. Do not promote a candidate's S12 biography into early canon merely because a similar name appears.
