@@ -250,3 +250,7 @@ S10 main archive https://drive.google.com/file/d/1Cvj6-GcJduN6jG6SMThRFGHStk5yww
 
 ## Micro-batch 18 — negative search and index QA (5 December 2026)
 S10 Cleaned (1lS21q8tlzmJyTHwIPA38EFXrJJtQbeSq), S12 compact (1MdkpSBWOXdtoMlOIqFF1EzWOEDILT4Za) and S12 artwork/spinoffs (1Y472HlkUmT1V5uq8snzp3oFms8Xh5_pf) extracted text screened for final five exact names and numeric/name variants, no reliable matches. Companion title not independently resolved; S10 Cleaned screened instead. Retain five register-only candidates, 60/65 anchored or provisional. Corrected stale public coverage note and exact episode wording; episode links restricted to published pages where tree verified. Visual alien audit and live deployment pending. Next QA chronology and source provenance.
+
+
+## Micro-batch 19 — chronology and deployment QA (5 December 2026)
+Prior Pages run 47360918421 completed success. S3 TOC confirms EP22–32; later heading boundaries not recoverable from extracted text, so CG.Chuff later exact EP28 claim removed and Envelope cousin attribution generalized. Isabella and Rex S3 source links restored; their early EP28 variant occurrences verified within first EP28 section, later repeats left unassigned. Ruth/Ralph erroneous season-as-episode 3 removed; S3 archive links added. Six records amended; 60/65 coverage unchanged. New deployment and browser QA pending. Further S3 exact page mapping and Jagger fate reconciliation remain.
