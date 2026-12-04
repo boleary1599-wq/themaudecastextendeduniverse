@@ -168,3 +168,14 @@ Core source map: S1–S8 (eight volumes), S9 (one), S10 Part I Main Archive and 
 Identity cautions: Rod/Todd Hobgoblin are distinct from Rod/Todd Flanders; Pierre Boudoir is not Pierre Derrida; Foucault, Debord, Rimbaud and Boudoir spellings need source-level reconciliation; Natalie Manticore/Roboticore distinctions remain open; Flimsy/Lawrence appear in a truncated paired register entry; 2612626/1561414 are external-character coverage entities. Preserve contradictory fates and locations rather than harmonising them.
 
 **Next:** primary-source audit Seasons 1–3, capturing exact source spelling, episode/page/timestamp, role/relationships, first/last confirmed appearance, season-end status, source class and contradictions. Then continue sequentially through S4–S12. Promote provisional entries only after a primary-source citation is attached.
+
+
+### Primary-source audit — Seasons 1–3, first micro-batch (4 December 2026)
+
+- **Janis Hooublah** is the spelling repeatedly present in the Season 1, 2 and 3 Maude backstory notes, described as Maude's childhood/television friend and later one of her best friends. The previous public display name `Janice` / `Janice Hubler` has been corrected to **Janis Hooublah**; `Janis Hublar` and `Janice Hubler` remain unverified variants, not canonical spellings.
+- **Marilyn Goodman** is named in Season 1 as part of the Maude birth/backstory material, with further family-history development in Seasons 2–3. Earliest indexed archive mention is therefore Season 1.
+- **Helen Lovejoy** is already named in the Season 1 archive material; her earliest indexed archive mention has been moved from Season 3 to Season 1. This is an archive mention, not a claim that she is physically present in every listed episode.
+- **Ruth** appears in a Season 3 Maude backstory note as a childhood best friend alongside Janis, described as a tomboy/black sheep. No surname or full biography is established. Added as a provisional S3 backstory candidate.
+- **Ralph Tonks** appears in a Season 3 Maude backstory note as Maude's first boyfriend, a teenage rat-catcher who later becomes an exterminator; the note says he later dates Sarah Wiggum. Added as a provisional S3 backstory candidate.
+
+These additions are sourced to archive notes, not yet verified against original audio. They remain labelled as backstory candidates. The website's field label now reads **Earliest indexed archive mention**, which is more accurate than implying every mention is an on-screen appearance.
