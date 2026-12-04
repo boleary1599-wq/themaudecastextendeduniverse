@@ -183,3 +183,7 @@ These additions are sourced to archive notes, not yet verified against original 
 
 ### Public index update — Season 1–3 audit micro-batch 1 (4 December 2026)
 The working public index now contains **91 records**: the 24 initial continuity records, 65 S12 cumulative-register candidates, and two provisional Maude backstory candidates from Season 3 (Ruth and Ralph Tonks). The Janice/Hubler entry has been corrected to **Janis Hooublah**, matching the repeated S1–S3 archive spelling; Hublar/Hubler remain unverified variants. Marilyn Goodman and Helen Lovejoy now carry Season 1 as their earliest indexed archive mention. All new S3 candidates remain explicitly provisional pending original-audio and episode/page verification.
+
+
+### Deployment and roster verification — 4 December 2026
+The expanded Characters page commit `73dfd9f47c4cdb29359f9678064f72240e51bfc6` passed GitHub Pages workflow run `47343834451` (build, deploy and report-build-status all successful). Repository readback confirms 91 unique stable IDs, 65 S12-register candidates with `first:null` and explicit provisional status, plus two S3 backstory candidates. Search, universe filters, source-register links and empty-episode handling are present in source. Browser interaction, visual/responsive QA and audio/page-level verification remain outstanding.
