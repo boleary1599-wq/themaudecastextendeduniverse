@@ -321,3 +321,7 @@ All five provisional edits consolidated at transcripts/Maudecast_S02E01.batch01.
 
 ### Batch-size revision — user approved
 Default editorial working batch is now approximately ten minutes, not two. Split internally only where complexity or tool limits require it; do not require user approval for each internal subdivision. Review source coverage, attribution, sentence boundaries and uncertainty flags at the ten-minute checkpoint. Preserve original captions and verify repository writes. This supersedes the earlier two-minute operational subdivision, not the staged production or quality rules. Next: edit 10:00–20:00 as one working batch; opening uncertainties remain outstanding.
+
+
+## 5 December 2026 — user-directed priority pivot
+Freeze encyclopedia extraction at 91 records, 60/65 imported candidates anchored or provisional; five register-only. No further exhaustive audit unless needed for publication. Prioritize newcomer viewing, books and original comedy showcase. Inside page now leads with three direct routes (Comedy Annex, Bookshop, official YouTube channel) and short introductory copy, retaining approved orange ribbons and existing museum links. Homepage retains wig entrance with discreet direct access links. Next improve showcase presentation and verify live mobile/desktop, book cover and purchase links. No claim of traffic or sales uplift. Source changes verified by readback; deployment pending.
