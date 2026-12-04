@@ -17,3 +17,7 @@ MFP-007 — Publisher identity: Maudecast YouTube is reserved for ZAZZ; do not u
 
 
 MFP-008 — Patreon funding contingent on ZAZZ verification and actual revenue. Author Central awaits login. Jeff Apple reviewer outreach, no attachments or paid commitments: [{"to":"reviews@necessaryfiction.com","result":{"id":"1a24118318a5e7ff","threadId":"1a24118318a5e7ff","labelIds":["SENT"]}},{"to":"raincityreads@gmail.com","result":{"id":"1a2411839f64c93b","threadId":"1a2411839f64c93b","labelIds":["SENT"]}},{"to":"foldedpagesdistillery@gmail.com","result":{"id":"1a241183e9376b58","threadId":"1a241183e9376b58","labelIds":["SENT"]}},{"to":"laura@laurasbooksandblogs.com","result":{"id":"1a2411844544850e","threadId":"1a2411844544850e","labelIds":["SENT"]}}]
+
+
+## MFP-009 — Reviewer pipeline update (4 December 2026)
+Five email enquiries have been sent and labelled Maudecast: Necessary Fiction, Rain City Reads, Folded Pages Distillery, Laura's Books and Blogs, and The Reading Bud. Gmail search confirms these five sent messages and no replies are present in the Maudecast-labelled results as of this check. Owner reports submitting H. Robo to Literary Titan's free review form; this is owner-confirmed, not independently receipt-verified. No Literary Titan confirmation email found in Gmail search. No review copy sent, no paid service used, no advertising spend. Next: await acknowledgements; verify Literary Titan submission status if a confirmation arrives; respond to reviewer requests individually.
