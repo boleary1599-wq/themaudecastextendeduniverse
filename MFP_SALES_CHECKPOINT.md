@@ -45,3 +45,9 @@ Submitted Jeff Apple: The Price of Everything to submissions@independentbookrevi
 
 ## MFP-015 — Genre-flexible indie reviewer outreach (4 December 2026)
 Gmail inbox checked: no replies or acknowledgements found in the Maudecast-labelled reviewer outreach threads at time of check. Sent a personalised Jeff Apple enquiry to Girl Who Reads (donna@girl-who-reads.com). Current published policy welcomes indie, small, large and self-published books; accepts print, ebook and audiobook; fiction categories include 'Others will be considered'; publishers/authors may pitch by email and reviewers make final acceptance decisions. Email described book as absurdist comic satire, linked Amazon Kindle edition, offered ebook in preferred format only if interested, and made no guarantee of coverage. Gmail confirmed send and Maudecast label. No attachment or payment. Source: https://www.girl-who-reads.com/p/review-policy.html .
+
+
+## MFP-016 — Indie reviewer pitch (4 December 2026)
+Sent Jeff Apple pitch to Kriti at Armed with A Book (kriti@armedwithabook.com). Their current policy welcomes indie/self-published titles published within the last six months, asks for a tailored email and specifically says not to attach a full digital copy initially; they receive 500+ requests annually and only feature a small number. Email includes concise premise, publication date, Kindle link, offer of EPUB only if interested; no attachment. Gmail confirmed send and Maudecast label. No fee. Source: https://armedwithabook.com/contact/ .
+
+Campaign update: 13 review emails sent and tagged Maudecast; 1 Literary Titan form submitted by owner. Of the 13 emails, one (Independent Book Review) included complete manuscript PDF and cover at its stated request requirements; others are initial enquiries/offers, no review files sent unless requested. Inbox check on MFP-015 found no replies in reviewer label; continue monitoring.
