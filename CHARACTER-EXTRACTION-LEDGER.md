@@ -87,3 +87,7 @@ The first micro-batch confirms the primary archive spelling **Janis Hooublah** (
 
 ### Public index update — 4 December 2026
 The index now contains 91 records after adding Ruth and Ralph Tonks from S3 Maude backstory notes. Janis Hooublah replaces the previous Janice/Hubler display form based on S1–S3 source spelling. Marilyn Goodman and Helen Lovejoy are now marked as having S1 earliest archive mentions. Ruth and Ralph remain provisional; source audio/page anchoring is outstanding.
+
+
+### Register-name normalisation — 4 December 2026
+The 65 imported records have been normalised for public display: special-guest voice credits are no longer embedded in character names and are retained as searchable voice-credit aliases; `Battery`, `Erggun Johnstone`, `2612626` and `1561414` have been separated from their `aka` strings into preferred names plus aliases. The roster retains source spellings such as `Yellow Weasal` while adding `Yellow Weasel` as a variant. These changes are display normalisation only; they do not settle identity or canon questions.
