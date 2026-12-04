@@ -25,3 +25,7 @@ Five email enquiries have been sent and labelled Maudecast: Necessary Fiction, R
 
 ## MFP-010 — Comedy reviewer outreach (4 December 2026)
 BookSirens reviewer directory surfaced comedy-focused prospects. Sent personalised Jeff Apple review enquiry to Asiana Circus (info@asianacircus.com), based on directory listing for comedy fiction, indie/small publishers, free reviews and multiple cross-post destinations. Gmail confirmed send; message tagged Maudecast. No copy attached; offered digital copy if interested. Other directory prospects require policy/contact verification before outreach. The Lily Cafe was excluded: its current policy says closed/mostly closed and explicitly excludes satire. No payment or ad spend.
+
+
+## MFP-011 — Speculative fiction review outreach (4 December 2026)
+Sent tailored H. Robo review enquiry to Strange Horizons at reviews@strangehorizons.com, following its published review-copy policy. Email subject uses required REQUEST FOR REVIEW format; includes concise book description, author, publisher, 451-page length, Kindle link and offer to provide an electronic review copy on request. Gmail confirmed send; tagged Maudecast. No file attached and no paid service used. Strange Horizons states it cannot guarantee placement and will contact if interested. Next: await response; only send review copy if requested.
