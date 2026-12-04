@@ -29,3 +29,7 @@ BookSirens reviewer directory surfaced comedy-focused prospects. Sent personalis
 
 ## MFP-011 — Speculative fiction review outreach (4 December 2026)
 Sent tailored H. Robo review enquiry to Strange Horizons at reviews@strangehorizons.com, following its published review-copy policy. Email subject uses required REQUEST FOR REVIEW format; includes concise book description, author, publisher, 451-page length, Kindle link and offer to provide an electronic review copy on request. Gmail confirmed send; tagged Maudecast. No file attached and no paid service used. Strange Horizons states it cannot guarantee placement and will contact if interested. Next: await response; only send review copy if requested.
+
+
+## MFP-012 — Independent literary review outreach (4 December 2026)
+Sent a tailored Jeff Apple book-consideration email to Heavy Feather Review editor Jason Teal (heavyfeatherreview@gmail.com). Their current Books to Review page, last updated 1 December 2026, explicitly invites authors/publishers to email about books not already listed and covers fiction, nonfiction, comics, chapbooks and mixed genres. Email identifies book as absurdist satire, includes Kindle listing and offers electronic review copy only if requested. Gmail confirmed send; tagged Maudecast. No attachment, payment or guarantee implied. Other research: Tales from Absurdia currently closed; not contacted. Next: await responses; prioritise reviewers whose current policies match the specific title and do not pay for reviews.
