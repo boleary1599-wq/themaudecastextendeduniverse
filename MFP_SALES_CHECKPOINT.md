@@ -89,3 +89,7 @@ Decision: pause new cold reviewer outreach while existing contacts have time to 
 
 ## MFP-024 — Organic bookshop SEO (4 December 2026)
 Instagram parked: no account created or connected. Updated bookshop.html with descriptive title, meta description, canonical URL, Open Graph title/description/type/URL and reader-facing blurbs for both books. Commit 8ec3a5edc4dd822a13d68d474d1c432392e99662. Readback verified description, canonical, both blurbs and all four ASINs. Existing styling preserved. Live deployment, external cover delivery, indexing and sales impact not verified. Next: verify live page and cover assets, then investigate free search indexing. No paid spend or ZAZZ crossover.
+
+
+## MFP-025 — Search indexing readiness (4 December 2026)
+Existing sitemap verified to contain bookshop URL. Added Schema.org CollectionPage/ItemList with two Book entities; readback JSON parsed successfully. Public site search returned no results and web retrieval failed; indexing and deployment remain unconfirmed. Google Search Console property ownership and sitemap submission require authenticated access; no submission claimed. No robots.txt added because project-subdirectory robots files do not govern the host root. No spend.
