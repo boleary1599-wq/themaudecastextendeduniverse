@@ -254,3 +254,7 @@ The public index now has 18 of 65 imported cumulative-register candidates anchor
 
 ## 5 December 2026 — user-directed priority pivot
 Freeze encyclopedia extraction at 91 records, 60/65 imported candidates anchored or provisional; five register-only. No further exhaustive audit unless needed for publication. Prioritize newcomer viewing, books and original comedy showcase. Inside page now leads with three direct routes (Comedy Annex, Bookshop, official YouTube channel) and short introductory copy, retaining approved orange ribbons and existing museum links. Homepage retains wig entrance with discreet direct access links. Next improve showcase presentation and verify live mobile/desktop, book cover and purchase links. No claim of traffic or sales uplift. Source changes verified by readback; deployment pending.
+
+
+## 5 December 2026 — Comedy Annex showcase
+Rebuilt showcase.html in approved orange/cyan ribbon visual language; six existing Episode 100 excerpt links and time ranges preserved; clear newcomer introduction, collaborator LinkedIn and YouTube routes, responsive card layout. Source readback verified at 554831d1866489bb8b3e805789e164ae2593c108. Previous navigation deployment 47364029065 succeeded. Excerpts are timestamped links, not standalone clips; playback continues. No new showreel asset, visual browser QA or playback verification. Next prioritize actual playable standalone showreel and book cover verification rather than lore extraction.
