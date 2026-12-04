@@ -222,3 +222,7 @@ Source audit complete; the pre-audit Pages build succeeded, and the sitemap corr
 - Stable record IDs and evidence limitations are documented in `MFIMDB-CONTINUITY-GUIDE.md`.
 
 **QA still required:** verify the latest Pages workflow, then test live search, universe filtering, episode links, keyboard operation, mobile card layout and visual alignment against the approved ribbon mock-up. Do not mark the page fully approved until those checks pass.
+
+
+### Initial deployment verification — 4 December 2026
+The final Characters-index source and Bible checkpoint commit `97ebe5fee13addd973711d892e02843b21527755` passed the GitHub Pages build/deployment workflow: run `47339701652`, conclusion `success`, completed 13:02:04 UTC. Repository readback confirms 24 unique character IDs, active search input and universe filter controls, the Characters link in `inside.html`, and the sitemap entry. Static source checks pass. Actual browser interaction, deployed visual inspection and responsive QA remain outstanding because the live page could not be rendered in the available inspection environment.
