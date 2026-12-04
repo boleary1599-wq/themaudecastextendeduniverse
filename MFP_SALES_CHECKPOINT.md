@@ -5,3 +5,6 @@ KDP dashboard supplied by owner confirms two titles, four live editions. Museum 
 
 ## MFP-003 — Visual correction
 Owner requested existing museum visual language, not separate publisher styling. Reused exact interior SVG scroll symbol, orange background, existing wig asset and site typography. Source readback confirms wig, scroll and all four ASINs. Covers, blurbs and live visual check outstanding.
+
+
+MFP-004/005: constrained scroll text to 330 SVG units; added 180x270 linked Kindle cover image slots using Amazon ASIN image URLs. External image delivery and live visual layout remain unverified; local original artwork preferred if URLs fail.
