@@ -40,10 +40,9 @@ The 14 logical volumes are arranged as follows. Season 10 has two separately lab
 
 ## Supporting character registers located
 
-- **Maude Cast Characters** — legacy large roster with categories and a character sheet labelled as of S9 E6. It contains many spelling variants, status contradictions and several distinct universes.
-- **00 A ALL MAUDECAST Characters up to end S8** — concise realm/group register through Season 8.
-- **00 B start of s10 Maude Cast Information Database** — realm/location register and live/dead/MIA snapshot at the start of S10. It explicitly separates Earth/Worsley Mesnes, Sundaland, WWP, EWR, Space, Manyversal Jails, MIA and the graveyard.
-- **Full Then and Now Maude Character List** — cumulative S12 status register. Text extraction found 490 THEN/NOW blocks collapsing to 80 normalized name entries, with repeated entries and variant spellings. It is a discovery/status source, not the final authority for first appearance or performed status.
+- **00 A ALL MAUDECAST Characters up to end S8** — [legacy register](https://docs.google.com/document/d/1w4b8hbIs-3qU52pDSebtIqYJ4xYGTJuNCuH6QuuBovs/edit), concise realm/group register through Season 8.
+- **00 B start of s10 Maude Cast Information Database** — [realm/location register](https://docs.google.com/document/d/1w3DDP_jCsatudz6VEd9iTKmIbw-dfhz29WMVCaXQHXE/edit) and live/dead/MIA snapshot at the start of S10. It explicitly separates Earth/Worsley Mesnes, Sundaland, WWP, EWR, Space, Manyversal Jails, MIA and the graveyard.
+- **Full Then and Now Maude Character List** — [cumulative S12 status register](https://docs.google.com/document/d/1MvsqUFMHy51TSrioSJG_rY2TpvVb8TtlXT4x-UwnGcI/edit). Text extraction found 490 THEN/NOW blocks collapsing to 80 normalized name entries, with repeated entries and variant spellings. It is a discovery/status source, not the final authority for first appearance or performed status.
 
 ## Initial cumulative-register reconciliation
 
