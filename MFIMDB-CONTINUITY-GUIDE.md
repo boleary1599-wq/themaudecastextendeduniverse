@@ -214,3 +214,7 @@ Two further S3 candidate matches are now recorded with explicit uncertainty. **R
 
 ## S1–S3 audit micro-batch 6 — 4 December 2026
 Envelope Jenkins: probable match to Envelope in S3 E22–28. E22–23 associate Envelope with Stamp and Statman in Twitch/Magic the Gathering notes; E24–28 include buyout material; E28 explicitly identifies Stamp as cousin to Envelope. Surname Jenkins and later biography remain unconfirmed by S3. No Envelope hits in S1/S2 extracted text. Jash, Flimsy, Fideen and Twenny exact word searches in S3 yielded no hits. Tally 22/65 anchored or provisionally matched; 43 outstanding. Continue remaining aliases. Archive notes are not proof of performed dialogue.
+
+
+## Micro-batch 7 — contextual negative search (4 December 2026)
+S3 full extracted text checked for banker, teeth, governor, Laika, Wanwan, foreman, dolphin, zebra and salt circle, targeting Jash Fashanstoke, Governor Maxtone-Graham, Space Dog candidates, construction workers and Salt Circle candidates. Only teeth returned hits (7), in unrelated Simpsons scene notes; no reliable character anchors from this pass. No public character edits. Tally carried forward 22/65 matched, 43 outstanding (not independently recounted). Stop repeating S3 searches for these terms; next consult S4–S5 archive map and search later volumes, preserving unknown early appearances. Audio not checked.
