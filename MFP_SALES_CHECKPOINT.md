@@ -21,3 +21,7 @@ MFP-008 — Patreon funding contingent on ZAZZ verification and actual revenue. 
 
 ## MFP-009 — Reviewer pipeline update (4 December 2026)
 Five email enquiries have been sent and labelled Maudecast: Necessary Fiction, Rain City Reads, Folded Pages Distillery, Laura's Books and Blogs, and The Reading Bud. Gmail search confirms these five sent messages and no replies are present in the Maudecast-labelled results as of this check. Owner reports submitting H. Robo to Literary Titan's free review form; this is owner-confirmed, not independently receipt-verified. No Literary Titan confirmation email found in Gmail search. No review copy sent, no paid service used, no advertising spend. Next: await acknowledgements; verify Literary Titan submission status if a confirmation arrives; respond to reviewer requests individually.
+
+
+## MFP-010 — Comedy reviewer outreach (4 December 2026)
+BookSirens reviewer directory surfaced comedy-focused prospects. Sent personalised Jeff Apple review enquiry to Asiana Circus (info@asianacircus.com), based on directory listing for comedy fiction, indie/small publishers, free reviews and multiple cross-post destinations. Gmail confirmed send; message tagged Maudecast. No copy attached; offered digital copy if interested. Other directory prospects require policy/contact verification before outreach. The Lily Cafe was excluded: its current policy says closed/mostly closed and explicitly excludes satire. No payment or ad spend.
