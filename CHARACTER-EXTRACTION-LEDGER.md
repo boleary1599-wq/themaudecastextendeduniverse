@@ -91,3 +91,7 @@ The index now contains 91 records after adding Ruth and Ralph Tonks from S3 Maud
 
 ### Register-name normalisation — 4 December 2026
 The 65 imported records have been normalised for public display: special-guest voice credits are no longer embedded in character names and are retained as searchable voice-credit aliases; `Battery`, `Erggun Johnstone`, `2612626` and `1561414` have been separated from their `aka` strings into preferred names plus aliases. The roster retains source spellings such as `Yellow Weasal` while adding `Yellow Weasel` as a variant. These changes are display normalisation only; they do not settle identity or canon questions.
+
+
+### Deployment verification — 4 December 2026
+The expanded `characters.html` page (commit `73dfd9f47c4cdb29359f9678064f72240e51bfc6`) passed GitHub Pages workflow run `47343834451`; build, deploy and status-report jobs all succeeded. Repository source checks confirm 91 unique IDs, 65 provisional S12-register entries with no invented first-episode assignments, and two provisional S3 backstory candidates. Browser interaction and responsive visual QA remain outstanding.
