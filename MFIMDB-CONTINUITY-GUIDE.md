@@ -266,3 +266,7 @@ S10 Cleaned (1lS21q8tlzmJyTHwIPA38EFXrJJtQbeSq), S12 compact (1MdkpSBWOXdtoMlOIq
 
 ## Micro-batch 19 — chronology and deployment QA (5 December 2026)
 Prior Pages run 47360918421 completed success. S3 TOC confirms EP22–32; later heading boundaries not recoverable from extracted text, so CG.Chuff later exact EP28 claim removed and Envelope cousin attribution generalized. Isabella and Rex S3 source links restored; their early EP28 variant occurrences verified within first EP28 section, later repeats left unassigned. Ruth/Ralph erroneous season-as-episode 3 removed; S3 archive links added. Six records amended; 60/65 coverage unchanged. New deployment and browser QA pending. Further S3 exact page mapping and Jagger fate reconciliation remain.
+
+
+## Micro-batch 20 — death and resurrection continuity (5 December 2026)
+Prior deployment 47361689263 success. S9 death roster and S8/S9 robot-body rosters cross-referenced against nine records: Jagger, Don Zebra, Barker, Roboticore, Tobybuster, Space Jesus, Arthur, Shookvlogs and Isabella. Ejection/explosion sequence unresolved; original Jeff distinguished from Clone 2; Natalie incarnations kept distinct; robotic mechanism not inferred. S9 source https://drive.google.com/file/d/1MhXZ_rs4RciEgCkZOrIL1OM1_jvzCkSW/view. 60/65 coverage unchanged. Latest deployment/browser QA pending. Next consolidate remaining roster fates and public evidence presentation.
