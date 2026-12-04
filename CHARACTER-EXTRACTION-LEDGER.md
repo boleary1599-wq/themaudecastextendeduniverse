@@ -152,3 +152,13 @@ The S3 Episode 28 material also explicitly lists **Random Darkwave Hackersz** as
 **Candidate count:** 19 of the 65 imported S12-register candidates now have S1–S3 primary archive anchors; 46 remain unanchored in this pass. This is an evidence count, not a claim that the remaining candidates do not appear in S1–S3.
 
 **Next exact checkpoint:** continue the remaining 46 candidate checks against S1–S3, then reconcile full episode cast lists and season-end registers before moving to S4–S5.
+
+### Seasons 1–3 primary archive audit — micro-batch 4 (4 December 2026)
+
+A focused name-variant pass found **CG.Chuff** in the Season 3 Episode 28 banned-listener list. The existing Crang Chad Chuff / Crang Graf Chuff record now includes “CG.Chuff” as a *possible abbreviated form*, adds Episode 28 as an evidence reference, and explicitly leaves the identity link unresolved. This is not counted as a newly anchored imported candidate because the Crang poet record was already anchored through S2 Episodes 18–19 and S3 Episodes 22–23. Do not merge the banned-listener reference with the poet identity without audio or stronger textual evidence.
+
+The same Episode 28 text also contains “the Belgian O'Leary” in a separate banned-listener passage. No existing candidate record currently establishes that phrase as an independent named character or alias. Retain it as an unresolved archive mention, not a new character record, pending exact episode-context and audio review.
+
+**Candidate count unchanged:** 19 of 65 imported S12-register candidates have S1–S3 primary archive anchors; 46 remain unanchored in this pass. This batch improves variant evidence but does not reduce the unanchored candidate count.
+
+**Next exact checkpoint:** inspect the Episode 28 surrounding section and audio for CG.Chuff / Crang identity and “the Belgian O'Leary”; then resume candidate-name matching across S1–S3 with broader spelling and OCR variants.
