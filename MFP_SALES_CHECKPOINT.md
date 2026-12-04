@@ -14,3 +14,6 @@ MFP-006: User approved bookshop layout and Christmas campaign. Target 10 sales b
 
 
 MFP-007 — Publisher identity: Maudecast YouTube is reserved for ZAZZ; do not use it or OUTPOD for book promotion. Miserable Fortune Press is a separate public-facing imprint, with museum bookshop as sales hub. Tagline: Publishers of books nobody asked for. Focus on absurdist fiction and satirical comedy. Zero paid promotion. Dedicated publisher accounts and Amazon Author Central not yet established.
+
+
+MFP-008 — Patreon funding contingent on ZAZZ verification and actual revenue. Author Central awaits login. Jeff Apple reviewer outreach, no attachments or paid commitments: [{"to":"reviews@necessaryfiction.com","result":{"id":"1a24118318a5e7ff","threadId":"1a24118318a5e7ff","labelIds":["SENT"]}},{"to":"raincityreads@gmail.com","result":{"id":"1a2411839f64c93b","threadId":"1a2411839f64c93b","labelIds":["SENT"]}},{"to":"foldedpagesdistillery@gmail.com","result":{"id":"1a241183e9376b58","threadId":"1a241183e9376b58","labelIds":["SENT"]}},{"to":"laura@laurasbooksandblogs.com","result":{"id":"1a2411844544850e","threadId":"1a2411844544850e","labelIds":["SENT"]}}]
