@@ -246,3 +246,7 @@ S9 roster names Jeff Clone 1 cleaner and Jeff Clone 2 killer of Space Jesus, bec
 
 ## Micro-batch 17 — S10 script variant recovery (5 December 2026)
 S10 main archive https://drive.google.com/file/d/1Cvj6-GcJduN6jG6SMThRFGHStk5ywwpM/view explicitly names bank manager Jash Fashtanstoke and Sketch 12 Jeff SpaceAppleChaos JesusThree (JSACJ3). Two records updated; later occupations remain register claims. S11 exact-name screen negative. Remaining Mystery Picture Alien, 2612626, 1561414, K.T. Knowles-Borter, Tomas Lambert. Next S10 companion, Appendix A and S12 variant search; alien requires visual source. Live deployment unverified. Running tally 60/65.
+
+
+## Micro-batch 18 — negative search and index QA (5 December 2026)
+S10 Cleaned (1lS21q8tlzmJyTHwIPA38EFXrJJtQbeSq), S12 compact (1MdkpSBWOXdtoMlOIqFF1EzWOEDILT4Za) and S12 artwork/spinoffs (1Y472HlkUmT1V5uq8snzp3oFms8Xh5_pf) extracted text screened for final five exact names and numeric/name variants, no reliable matches. Companion title not independently resolved; S10 Cleaned screened instead. Retain five register-only candidates, 60/65 anchored or provisional. Corrected stale public coverage note and exact episode wording; episode links restricted to published pages where tree verified. Visual alien audit and live deployment pending. Next QA chronology and source provenance.
