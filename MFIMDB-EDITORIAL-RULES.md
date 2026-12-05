@@ -419,3 +419,6 @@ curl -fL "https://raw.githubusercontent.com/boleary1599-wq/themaudecastextendedu
 python3 normalize_maudecast.py Maudecast_S02E02.en.vtt
 ```
 This corrected Mac command is proposed until user confirms execution. Existing script remains provisional for semantic deduplication. Distinguish repo paths, chat paths and Mac paths explicitly.
+
+### Mac normalization — TESTED twice, 5 December 2026
+User terminal confirms corrected curl/download and python3 commands succeeded twice from ~/Downloads. Both runs returned 2985 cues, 1492 segments, 25 empty cues, final end 00:49:03.839 and SHA256 c787e767db52a8836c6b890d887edd9fb51daf86f1aced2f72c96dbf2ee98344, matching prior chat benchmark. Python 3.15.2 per terminal error path. Script transfer 1448 bytes. Total normalization runtime on Mac unmeasured. Outputs ~/Downloads/Maudecast_S02E02.en.normalized.json and .txt. Acquisition and technical mapping reproducible; semantic overlap safeguard and speaker attribution still outstanding. Do not ask user to rerun successful commands. Next use existing uploaded source/derivatives, repair overlap handling and archive, then attribution. No lore until transcript gate.
