@@ -425,3 +425,6 @@ User terminal confirms corrected curl/download and python3 commands succeeded tw
 
 ### S02E02 audio acquisition — tested 5 December 2026
 Mac terminal confirms `yt-dlp -x --audio-format mp3 -o "Maudecast_S02E02.%(ext)s" "https://www.youtube.com/watch?v=C8p_5xaIp6Q"` succeeded from ~/Downloads. Format 251, 49.46 MiB WebM transfer in six seconds, converted to Maudecast_S02E02.mp3; intermediate WebM removed by yt-dlp. Repeat run correctly reused existing MP3. Total runtime, MP3 checksum and duration not yet independently verified. Next: obtain MP3 for diarization; no speaker attribution claimed yet.
+
+### S02E02 diarization initialization — blocked
+Uploaded MP3 verified with ffprobe: 2949.072 seconds, 32509821 bytes. Raw VTT and normalized TXT/JSON present. Pyannote.audio installed; Pipeline.from_pretrained('pyannote/speaker-diarization-3.1') attempted but failed fetching config.yaml from Hugging Face due to DNS/network failure. No cached model established. No diarization or named attribution verified. Next test locally accessible pretrained model or Mac-based diarization; avoid repeating acquisition. Five-minute target remains unverified.
