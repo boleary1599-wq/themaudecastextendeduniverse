@@ -361,3 +361,46 @@ Process whole episode where context capacity allows; otherwise split internally 
 ### 5. Checkpoint and timing
 Record source path/hash, derivative path/hash, commands and tool versions actually used, elapsed acquisition/processing/QA times, cue coverage, named-turn count, unresolved flags, commit and live verification status. If a method fails, record failure and fallback. Update this runbook with exact tested commands rather than inferred success.
 Current S2E1: raw VTT already archived and verified; next repair deduplication coverage, then five editorial passes. No lore yet. Historical workflow recovered from prior conversations; terminal acquisition commands above are reference/proposed, not newly executed.
+
+## Mandatory interpretation safeguards — highest-priority operational rules
+Read this section and the latest checkpoint before taking action. Older checkpoints are historical evidence, not instructions to restart. This section supersedes conflicting operational guidance; editorial quality gates remain in force.
+### Failure-mode register
+| Likely assistant failure | Mandatory prevention and acceptance test |
+|---|---|
+| Reads Index but not actual Bible | Fetch current editorial rules, continuity guide, canon dictionary and design cheatsheet. Identify latest checkpoint and applicable rules before writing. |
+| Confuses season episode with archive number | Store public season/episode, archive number, video ID and path separately. S2E1 = archive 011; Stu Cast is interseason special. Never infer numbering from filename alone. |
+| Asks user to supply existing transcript | Search repository and prior checkpoint first. For S2E1 fetch transcripts/Maudecast_S02E01.en.vtt. Ask only if source genuinely inaccessible and all available recovery methods fail. |
+| Re-downloads source | Compare existing source identity, duration, checksum and coverage. Reuse verified source. Never overwrite raw archive. |
+| Treats suggested command as tested | Mark each command PROPOSED, HISTORICAL or TESTED. TESTED requires actual execution, exit status, output inspection and elapsed time. |
+| Confuses acquisition with finished transcript | Track RAW, NORMALIZED, ATTRIBUTED, EDITED, QA-PASSED, INSTALLED, LIVE-VERIFIED separately. Never use 'complete' without naming the stage. |
+| Treats five minutes as deadline to skip checks | Five minutes is a performance target, not a quality waiver. Measure each stage; investigate bottlenecks. |
+| Drops plain captions | Parse every timed block, including plain text, inline timestamps, songs, final cues. Maintain source-cue mapping even for duplicates. Every cue must map to retained text or documented non-dialogue/duplicate disposition. |
+| Removes genuine repetition | Deduplicate only temporally overlapping rolling captions with matching text. Preserve intentional repetitions, repeated jokes and lyrics. |
+| Invents missing words | Keep original wording unless supported correction exists; uncertainty recorded internally with source timestamp. Never reconstruct from expected lore alone. |
+| Assigns speakers by alternating names | Identify handovers from context/audio. Use named best contextual attribution only where supported; flag uncertainty internally. Never alternate mechanically or equate caption boundary with speaker boundary. |
+| Claims audio listened to when only text available | Record evidence modality for each review. Caption-only is not audio verification. |
+| Punctuates every caption independently | Join across cues before sentence editing. Inspect questions, interruptions, incomplete thoughts and mixed-speaker cues. |
+| Loses Maudey spellings | Fetch canon dictionary before edit. Apply context-specific corrections, not indiscriminate replacement. |
+| Reverts to two-minute user approvals | Whole-episode processing by default. Internal chunks only for actual capacity limits; carry boundary context and reconcile. User checkpoints at completed meaningful stages, not arbitrary minutes. |
+| Produces lore before transcript | Hard gate: no Museum Story, Spectral Speculations, essay, diary, sponsor or Mauditorium drafting until finished transcript passes and is installed. Blank shell allowed only as explicitly requested. |
+| Copies old episode facts into template | Reuse CSS/layout only. Replace title, video, season, numbering and all episode-specific text. Verify every anchor and remove stale claims. |
+| Confuses placeholder page with publication | Mark shell as in preparation; no claim of finished exhibit. |
+| Claims GitHub commit proves live deployment | Read back repository file, then independently check live URL/rendering if possible. If unavailable, say repository verified, live unverified. |
+| Claims Bible updated without write | Commit update and fetch same file again. Confirm new checkpoint text exists. |
+| Ends with plan instead of execution | If user authorizes action and tools permit, execute immediately. If blocked, try supported fallback; record exact blocker. Do not present intended work as completed. |
+| Loses progress across chats | Every meaningful checkpoint records artifact paths, hashes/commits, stage status, unresolved defects, exact next action and superseded instructions. |
+### Required preflight and handoff record
+Before executing, resolve: episode identity; raw source path/hash; current derivative path/hash; latest successful stage; unresolved defects; next authorized action; relevant tool access. Do not make user repeat known information.
+After execution, record: actual command/tool and arguments (excluding secrets), input/output paths, tool/model version where known, elapsed time where measured, counts, coverage test, error/uncertainty log, commit, readback result, live status and next exact action. Unknown measurements must be marked unmeasured, never estimated as observed.
+### Transcript gate checklist (all required; unresolved checks must be reported)
+- [ ] Raw source identity and full cue inventory verified.
+- [ ] All cues accounted for; duplicate dispositions auditable; opening/closing checked.
+- [ ] Named speaker turns throughout, contextual handovers, adjacent same-speaker turns merged.
+- [ ] Punctuation, paragraphs, wording and canonical vocabulary reviewed throughout.
+- [ ] Uncertainty ledger retained; evidence modality accurately recorded.
+- [ ] Playback checkpoints approximately 5–10 minutes apart and source-grounded.
+- [ ] Reading edition installed in correct episode page and repository readback verified.
+- [ ] Live rendering and playback tested where accessible; otherwise explicitly outstanding.
+Do not mark a gate passed merely because a script ran or a file exists. Do not silently waive a requirement. If user explicitly authorizes a provisional release, label it provisional and retain outstanding checks.
+### Current restart instruction
+S2E1 raw acquisition is already complete. Do not reacquire, do not write lore, do not restart the template. Repair the incomplete whole-episode extraction against all 3227 raw cues, verify coverage, then proceed to attribution/editing and installation. Existing 1472-fragment derivative is provisional and known incomplete. Historical five-minute end-to-end benchmark remains unverified. The next assistant must execute the next stage rather than merely repeat this instruction.
