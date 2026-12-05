@@ -337,3 +337,27 @@ Original VTT readback matches recorded SHA d46e781e47c1ad8625ff5f8928db36da428eb
 
 ### S2E1 template checkpoint — 5 December
 Created episode-011.html from approved Episode 8 CSS and navigation, with correct video and explicit editorial placeholders; repository readback verified. Whole-episode working extraction has 1472 fragments, coverage and named reading edition pending. Template only, not a completed exhibit. Live deployment and archive navigation integration pending.
+
+## Operational transcript runbook — 5 December 2026
+This supersedes the two/ten-minute batch defaults for routine processing. Transcript is the first production gate; do not draft lore or essays before it passes. A blank page shell is not editorial production. Target 2–5 minutes for acquisition/automated processing, not a verified guarantee for editorial QA.
+### 1. Inventory and acquisition
+- Identify video ID, public season/episode, archive number, duration, actual participants. Check repository transcripts before any download. Reuse existing complete timed source; never ask user to paste it again.
+- Preferred when available: original English YouTube VTT. Proposed reproducible terminal command (not yet tested in this environment):
+  `yt-dlp --skip-download --write-auto-subs --sub-langs en --sub-format vtt -o "Maudecast_S02E01.%(ext)s" "https://www.youtube.com/watch?v=cnk4K0WXJIA"`
+- Fallback when captions unavailable: obtain audio using yt-dlp and ffmpeg, then Whisper. Historical Mac command used `"$HOME/Library/Python/3.9/bin/whisper" AUDIO --model tiny.en --language English --output_format all --output_dir "$HOME/Downloads"`. Earlier small model was slow. Exact fastest historical executable remains unconfirmed. Recover local shell history using `history 10000 | grep -Ei 'whisper|transcrib|mlx|ffmpeg' | tail -40`. Do not assert benchmark until timed. Whisper alone does not identify speakers.
+- Archive original VTT or TXT/SRT/JSON untouched. Verify file size, checksum, cue count, first/last timestamps against duration; investigate gaps. Historical Drive destination: My Drive/Maudecast Transcripts. Delete temporary audio only after output verification.
+### 2. Deduplicate and normalize
+- Parse VTT blocks, cue start/end and inline word timestamps. Strip presentation tags only in derivative. Preserve source cue IDs and original text. Rolling captions repeat preceding lines: reconcile overlapping suffix/prefix tokens only across overlapping cues; never globally remove repeated phrases. Retain plain cues, opening/closing songs and untimed text within cues. Inspect first/last cues and discontinuities. Export ordered JSON with start/end, source cue references and text. Compare derivative against raw cue coverage; flag unexplained omissions. Current 1472-fragment extraction is NOT sufficient: it skipped lines without inline timestamps and ends 54:28 versus raw 55:07. Repair before use.
+### 3. Five editorial passes
+1. Contextual speaker attribution: establish actual roster; use dialogue context and audio where accessible. Split at genuine handovers, not cue boundaries. Best contextual named guess with private uncertainty metadata; no mechanical alternation or public Unknown/GUESS. Merge adjacent same-speaker turns.
+2. Punctuation and sentence structure: capitalization, punctuation, questions, quotations and readable paragraphs across cues. Preserve spoken wording, interruptions and humour.
+3. Coherence and recognition errors: compare suspect phrases to source audio/captions; correct only supported errors, retain uncertain wording with internal flag.
+4. Maudey vocabulary: read canon dictionary, production notes and earlier episodes; preserve recurring lyrics, intentional variants and canonical spellings (Flandball). Add verified new vocabulary.
+5. Completeness: reconcile every source cue to edited text, inspect all speaker boundaries, check opening/closing, verify no missing dialogue or invented text. Internal uncertainty ledger records cue, proposed reading, reason and review status.
+Process whole episode where context capacity allows; otherwise split internally into overlapping large windows and reconcile boundary turns. Do not request approval at each internal window. No fabricated speaker labels or claim of audio review when audio unavailable.
+### 4. Publish and verify
+- Render named turns, speaker only on change, readable paragraphs, clickable playback checkpoints every 5–10 minutes derived from source times. Keep precise cue archive separate. Insert into episode-transcript panel using approved Episode 8 design. Verify all names nonblank, timestamps monotonic, links target correct video/time, no placeholders in finished transcript, repository readback and live page where available. Record unresolved audio checks honestly.
+- Only after transcript gate passes, proceed to two lore passes and editorial panels.
+### 5. Checkpoint and timing
+Record source path/hash, derivative path/hash, commands and tool versions actually used, elapsed acquisition/processing/QA times, cue coverage, named-turn count, unresolved flags, commit and live verification status. If a method fails, record failure and fallback. Update this runbook with exact tested commands rather than inferred success.
+Current S2E1: raw VTT already archived and verified; next repair deduplication coverage, then five editorial passes. No lore yet. Historical workflow recovered from prior conversations; terminal acquisition commands above are reference/proposed, not newly executed.
