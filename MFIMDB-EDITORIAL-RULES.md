@@ -325,3 +325,7 @@ Default editorial working batch is now approximately ten minutes, not two. Split
 
 ## 5 December 2026 — user-directed priority pivot
 Freeze encyclopedia extraction at 91 records, 60/65 imported candidates anchored or provisional; five register-only. No further exhaustive audit unless needed for publication. Prioritize newcomer viewing, books and original comedy showcase. Inside page now leads with three direct routes (Comedy Annex, Bookshop, official YouTube channel) and short introductory copy, retaining approved orange ribbons and existing museum links. Homepage retains wig entrance with discreet direct access links. Next improve showcase presentation and verify live mobile/desktop, book cover and purchase links. No claim of traffic or sales uplift. Source changes verified by readback; deployment pending.
+
+
+## Season 2 Episode 1 / overall Episode 11 — 5 December 2026
+User confirmed numbering and supplied original video https://www.youtube.com/watch?v=cnk4K0WXJIA (ID cnk4K0WXJIA). Resume episode production here after Season One Review. Official title, duration, complete timed transcript and audio verification pending; do not publish as complete.
