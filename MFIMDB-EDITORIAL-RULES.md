@@ -410,3 +410,12 @@ Video ID C8p_5xaIp6Q; provisional archive 012. User terminal log confirms succes
 
 ## S2E2 tested normalization checkpoint
 Run `python3 scripts/normalize_maudecast.py PATH_TO_VTT` in the environment holding the actual file. Script uses Python standard library only. Input unchanged; outputs replace .vtt suffix with .normalized.json and .normalized.txt. Read JSON cues (start/end/segment indices) and segments (start/text/source cue); indices zero-based, source cue numbers one-based. Script parses every timed block, strips tags, decodes entities, reuses identical plain lines from preceding cue, retains inline-timed lines. Three assertions check valid indices, cue count and segment coverage. Tested rerun on uploaded S2E2: 1.000 seconds wall time, 462444 bytes, SHA256 c787e767db52a8836c6b890d887edd9fb51daf86f1aced2f72c96dbf2ee98344, 2985 cues, 1492 segments, 25 empty cues, final end 00:49:03.839. Script commit 89e42ded2a576dd1831e4632baf8f0fe0dcf0897. Technical mapping passed, semantic deduplication NOT passed: matching previous lines without explicit time overlap may remove genuine repetition; inspect repeated lines and boundary transitions, add overlap guard and retest before final QA. Raw and derivatives currently chat files, repository archive pending. Next attribution procedure: read contiguous large windows with surrounding context, identify host versus quoted character dialogue, assign named turns using evidence, record uncertain boundaries, merge adjacent turns, punctuate and reconcile source indices. Do not mechanically alternate names. This attribution method is a proposed manual procedure, not a tested automated solution. No finished named edition exists. Do not claim five-minute end-to-end success. No lore until transcript gate.
+
+### Mac terminal command safeguard
+User received Errno 2 because repository-relative scripts/normalize_maudecast.py was not present in Downloads and PATH_TO_VTT was a placeholder. Never give placeholder commands as copy-paste instructions. For S2E2 on Mac use:
+```bash
+cd ~/Downloads
+curl -fL "https://raw.githubusercontent.com/boleary1599-wq/themaudecastextendeduniverse/main/scripts/normalize_maudecast.py" -o normalize_maudecast.py
+python3 normalize_maudecast.py Maudecast_S02E02.en.vtt
+```
+This corrected Mac command is proposed until user confirms execution. Existing script remains provisional for semantic deduplication. Distinguish repo paths, chat paths and Mac paths explicitly.
