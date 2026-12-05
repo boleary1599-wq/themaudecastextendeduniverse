@@ -333,3 +333,7 @@ User confirmed numbering and supplied original video https://www.youtube.com/wat
 
 ### S2E1 resumed checkpoint — 5 December
 Original VTT readback matches recorded SHA d46e781e47c1ad8625ff5f8928db36da428ebc3c. Batch02 readback verified editorial_review_10_12, including provisional opening turns through 10:58, time-loop lore and seven uncertainty flags. Remaining 10:58–12:00 named reading edit outstanding; reconcile preceding batch and original cues before proceeding. Do not reacquire transcript. No audio verification or publication claimed.
+
+
+### S2E1 template checkpoint — 5 December
+Created episode-011.html from approved Episode 8 CSS and navigation, with correct video and explicit editorial placeholders; repository readback verified. Whole-episode working extraction has 1472 fragments, coverage and named reading edition pending. Template only, not a completed exhibit. Live deployment and archive navigation integration pending.
