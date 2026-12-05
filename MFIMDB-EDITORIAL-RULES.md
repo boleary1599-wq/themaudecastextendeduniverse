@@ -329,3 +329,7 @@ Freeze encyclopedia extraction at 91 records, 60/65 imported candidates anchored
 
 ## Season 2 Episode 1 / overall Episode 11 — 5 December 2026
 User confirmed numbering and supplied original video https://www.youtube.com/watch?v=cnk4K0WXJIA (ID cnk4K0WXJIA). Resume episode production here after Season One Review. Official title, duration, complete timed transcript and audio verification pending; do not publish as complete.
+
+
+### S2E1 resumed checkpoint — 5 December
+Original VTT readback matches recorded SHA d46e781e47c1ad8625ff5f8928db36da428ebc3c. Batch02 readback verified editorial_review_10_12, including provisional opening turns through 10:58, time-loop lore and seven uncertainty flags. Remaining 10:58–12:00 named reading edit outstanding; reconcile preceding batch and original cues before proceeding. Do not reacquire transcript. No audio verification or publication claimed.
