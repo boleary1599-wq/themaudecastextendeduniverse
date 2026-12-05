@@ -1106,5 +1106,36 @@
       "time": "00:19:59.760",
       "text": "i imagine so it's a good contender um so"
     }
-  ]
+  ],
+  "editorial_review_10_12": {
+    "status": "contextual reading draft; audio and speaker identities unverified",
+    "turns": [
+      {
+        "time": "00:10:00.560",
+        "speaker": "Brendan",
+        "provisional": true,
+        "text": "One pertains to that. There's a theory that Springfield is trapped in a time loop, not just elastic time but an actual time loop. It isn't just as simple as what we call negative continuity, where the same thing happens over and over again, because they do refer to previous events. [Unclear] and Shelbyville are stuck in a time loop where every year it resets at most two years back. So each version of the last year is different from the last year. So last year and this year are different, but two years ago and ten years ago are always two years ago and ten years ago. That's the theory. So the last two years constantly update. Everything before that doesn't change. That's set in stone. That's wild, isn't it? What do you think about that idea?"
+      },
+      {
+        "time": "00:10:43.839",
+        "speaker": "Nathan",
+        "provisional": true,
+        "text": "Yeah, I quite like it. I think two years is too small of a boundary, because we're dealing with things now like, obviously, Maude dying, Lisa becoming a vegetarian and Milhouse's parents. Those are the three."
+      }
+    ],
+    "flags": [
+      "Opening fragment continues preceding batch; reconcile before merging.",
+      "00:10:16 unclear place name before Shelbyville.",
+      "00:10:58–00:11:12 mixed speaker boundaries and incomplete sentence require review.",
+      "00:11:14–00:11:21 incomplete caption thought; preserve fragments.",
+      "00:11:40 garbled attribution of theory.",
+      "00:11:53 time link likely time loop; 00:11:59 wreck on likely retcon.",
+      "Remaining 10:58–12:00 fragments not yet converted into named reading turns."
+    ],
+    "lore": [
+      "Hypothetical Springfield/Shelbyville time loop distinct from negative continuity; recent two years reset, earlier events fixed.",
+      "Two-year boundary challenged using Maude's death, Lisa's vegetarianism and Milhouse's parents.",
+      "Frink time travel proposed as origin; Maude's death described as a constant; other events potentially retconned. Fan theory, not verified canon."
+    ]
+  }
 }
