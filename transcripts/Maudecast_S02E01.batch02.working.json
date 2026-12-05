@@ -1137,5 +1137,5899 @@
       "Two-year boundary challenged using Maude's death, Lisa's vegetarianism and Milhouse's parents.",
       "Frink time travel proposed as origin; Maude's death described as a constant; other events potentially retconned. Fan theory, not verified canon."
     ]
+  },
+  "whole_episode_extraction": {
+    "source_sha": "d46e781e47c1ad8625ff5f8928db36da428ebc3c",
+    "method": "Extract newly timed caption lines from rolling VTT; preserve original separately; not a verified reading transcript",
+    "fragments": [
+      {
+        "time": "00:00:11.599",
+        "text": "right now no time for chit chat i'm"
+      },
+      {
+        "time": "00:00:13.759",
+        "text": "already recording"
+      },
+      {
+        "time": "00:00:14.799",
+        "text": "what we've got to be known as they said"
+      },
+      {
+        "time": "00:00:17.359",
+        "text": "it couldn't be said"
+      },
+      {
+        "time": "00:00:18.480",
+        "text": "done should would couldn't be the"
+      },
+      {
+        "time": "00:00:21.760",
+        "text": "season two episode one i've given this"
+      },
+      {
+        "time": "00:00:24.400",
+        "text": "this the code"
+      },
+      {
+        "time": "00:00:26.039",
+        "text": "mc011 i think we need to sing the"
+      },
+      {
+        "time": "00:00:28.240",
+        "text": "letters to make it less obvious what"
+      },
+      {
+        "time": "00:00:30.000",
+        "text": "it's about"
+      },
+      {
+        "time": "00:00:30.800",
+        "text": "um anything to say before i launch into"
+      },
+      {
+        "time": "00:00:33.840",
+        "text": "not new second second um"
+      },
+      {
+        "time": "00:00:36.960",
+        "text": "what do you call it theme tune um"
+      },
+      {
+        "time": "00:00:40.000",
+        "text": "no good more it's a mudflair cast"
+      },
+      {
+        "time": "00:00:43.200",
+        "text": "season two straight man and busty"
+      },
+      {
+        "time": "00:00:45.360",
+        "text": "villain returns"
+      },
+      {
+        "time": "00:00:46.879",
+        "text": "shoe collector and sketcher but"
+      },
+      {
+        "time": "00:00:49.280",
+        "text": "definitely not"
+      },
+      {
+        "time": "00:00:50.559",
+        "text": "a painter a low-fat ice milk drinker but"
+      },
+      {
+        "time": "00:00:54.640",
+        "text": "foxy dead disco chick she got her eyes"
+      },
+      {
+        "time": "00:00:57.440",
+        "text": "on by satan's boners but got reasonable"
+      },
+      {
+        "time": "00:01:01.039",
+        "text": "demands mark soon to return rocky"
+      },
+      {
+        "time": "00:01:09.680",
+        "text": "you been"
+      },
+      {
+        "time": "00:01:10.320",
+        "text": "modding and doing over the over a long"
+      },
+      {
+        "time": "00:01:13.119",
+        "text": "summer break"
+      },
+      {
+        "time": "00:01:14.000",
+        "text": "i got locked in a fridge oh my goodness"
+      },
+      {
+        "time": "00:01:17.040",
+        "text": "indiana jones yeah but half indiana"
+      },
+      {
+        "time": "00:01:20.240",
+        "text": "jones half that lady from coronation"
+      },
+      {
+        "time": "00:01:22.560",
+        "text": "street in the 90s"
+      },
+      {
+        "time": "00:01:24.640",
+        "text": "oh yes and did you survive um i'm still"
+      },
+      {
+        "time": "00:01:27.680",
+        "text": "waiting to hear back on that the jury"
+      },
+      {
+        "time": "00:01:29.759",
+        "text": "still out as to whether you've come back"
+      },
+      {
+        "time": "00:01:31.680",
+        "text": "fully compass"
+      },
+      {
+        "time": "00:01:32.799",
+        "text": "mentos do you want to give us details"
+      },
+      {
+        "time": "00:01:34.880",
+        "text": "are you going to keep it a mystery there"
+      },
+      {
+        "time": "00:01:36.240",
+        "text": "isn't really many details it was called"
+      },
+      {
+        "time": "00:01:38.240",
+        "text": "inside the fridge it was the was the"
+      },
+      {
+        "time": "00:01:40.000",
+        "text": "reason you got in the fridge"
+      },
+      {
+        "time": "00:01:41.360",
+        "text": "because it was cold yeah i thought i'm"
+      },
+      {
+        "time": "00:01:43.439",
+        "text": "already cold i might as well what's"
+      },
+      {
+        "time": "00:01:45.119",
+        "text": "another couple of degrees"
+      },
+      {
+        "time": "00:01:46.560",
+        "text": "let's double down what's another couple"
+      },
+      {
+        "time": "00:01:48.640",
+        "text": "of degrees for the comfort of being in a"
+      },
+      {
+        "time": "00:01:50.799",
+        "text": "you know a really a tightly enclosed"
+      },
+      {
+        "time": "00:01:53.119",
+        "text": "space exactly"
+      },
+      {
+        "time": "00:01:54.960",
+        "text": "oh go on what about stand wow i would"
+      },
+      {
+        "time": "00:01:57.200",
+        "text": "stand put a metal bar through the door"
+      },
+      {
+        "time": "00:01:59.360",
+        "text": "so you got in the the ridge the working"
+      },
+      {
+        "time": "00:02:02.719",
+        "text": "fridge where was this fridge was this in"
+      },
+      {
+        "time": "00:02:04.640",
+        "text": "the staff room no is it aldi oh it's an"
+      },
+      {
+        "time": "00:02:06.960",
+        "text": "so we're based in the discount"
+      },
+      {
+        "time": "00:02:09.200",
+        "text": "superstore area of wigan in the wesley"
+      },
+      {
+        "time": "00:02:11.280",
+        "text": "men's district so we got aldine"
+      },
+      {
+        "time": "00:02:13.120",
+        "text": "we were in the car park of neto aldi's"
+      },
+      {
+        "time": "00:02:15.599",
+        "text": "next door and then we got lidl"
+      },
+      {
+        "time": "00:02:17.520",
+        "text": "and what's that other one called it's"
+      },
+      {
+        "time": "00:02:19.360",
+        "text": "just got [&nbsp;__&nbsp;] smeared all over his"
+      },
+      {
+        "time": "00:02:22.000",
+        "text": "what's that one called pound smash don't"
+      },
+      {
+        "time": "00:02:25.040",
+        "text": "smash it that's"
+      },
+      {
+        "time": "00:02:26.000",
+        "text": "it so you got into the fridge at aldi"
+      },
+      {
+        "time": "00:02:28.480",
+        "text": "stamp put the metal bathroom now this"
+      },
+      {
+        "time": "00:02:30.800",
+        "text": "fella he's not letting it go he he"
+      },
+      {
+        "time": "00:02:32.959",
+        "text": "himself now has got himself into a bit"
+      },
+      {
+        "time": "00:02:35.040",
+        "text": "of trouble because he sent his grandsons"
+      },
+      {
+        "time": "00:02:37.200",
+        "text": "around brethren and"
+      },
+      {
+        "time": "00:02:38.400",
+        "text": "the trending who came around with"
+      },
+      {
+        "time": "00:02:40.239",
+        "text": "baseball bats and smashed up our"
+      },
+      {
+        "time": "00:02:42.480",
+        "text": "cockney watched our studio 6 studio"
+      },
+      {
+        "time": "00:02:44.879",
+        "text": "destroyed thousands of pounds worth of"
+      },
+      {
+        "time": "00:02:47.200",
+        "text": "high fidelity low-fi recording equipment"
+      },
+      {
+        "time": "00:02:50.800",
+        "text": "we were okay because we hid behind the"
+      },
+      {
+        "time": "00:02:52.319",
+        "text": "sofa and they didn't even think of"
+      },
+      {
+        "time": "00:02:53.680",
+        "text": "looking though but so now"
+      },
+      {
+        "time": "00:02:55.280",
+        "text": "the tables are turned because although"
+      },
+      {
+        "time": "00:02:57.120",
+        "text": "we do still actually all stamp that"
+      },
+      {
+        "time": "00:02:59.040",
+        "text": "quarter a million"
+      },
+      {
+        "time": "00:03:00.159",
+        "text": "pounds we are now going to court"
+      },
+      {
+        "time": "00:03:03.599",
+        "text": "to see if we can actually send this this"
+      },
+      {
+        "time": "00:03:05.920",
+        "text": "rotter down for life"
+      },
+      {
+        "time": "00:03:07.360",
+        "text": "yeah it won't be long but it'll be worth"
+      },
+      {
+        "time": "00:03:09.280",
+        "text": "it you get a couple of years out of him"
+      },
+      {
+        "time": "00:03:10.959",
+        "text": "in choke maybe we can goad him with"
+      },
+      {
+        "time": "00:03:12.800",
+        "text": "letters we can actually get him sent"
+      },
+      {
+        "time": "00:03:14.400",
+        "text": "into solitary for most of that time"
+      },
+      {
+        "time": "00:03:16.720",
+        "text": "um so video footage actually emerged"
+      },
+      {
+        "time": "00:03:19.519",
+        "text": "afterwards that"
+      },
+      {
+        "time": "00:03:20.560",
+        "text": "may help our case that you know when you"
+      },
+      {
+        "time": "00:03:23.040",
+        "text": "claimed that you'd actually"
+      },
+      {
+        "time": "00:03:24.720",
+        "text": "um super glued him into the cockney"
+      },
+      {
+        "time": "00:03:27.920",
+        "text": "wind chimes ride at the mod flanders"
+      },
+      {
+        "time": "00:03:30.239",
+        "text": "internet database museum and if you're"
+      },
+      {
+        "time": "00:03:32.720",
+        "text": "of course we work there and own the mod"
+      },
+      {
+        "time": "00:03:36.720",
+        "text": "internet museum knockoff theme park"
+      },
+      {
+        "time": "00:03:39.280",
+        "text": "database fishmonger and hot kit"
+      },
+      {
+        "time": "00:03:41.040",
+        "text": "restaurant we"
+      },
+      {
+        "time": "00:03:42.000",
+        "text": "we live there we own that and stamp is"
+      },
+      {
+        "time": "00:03:44.319",
+        "text": "our 82 year old night watchman who is a"
+      },
+      {
+        "time": "00:03:46.799",
+        "text": "bane of our existence right and um"
+      },
+      {
+        "time": "00:03:49.519",
+        "text": "nathan locked him onto one of our theme"
+      },
+      {
+        "time": "00:03:52.000",
+        "text": "park rides and super glued him in and"
+      },
+      {
+        "time": "00:03:53.920",
+        "text": "sent him around for"
+      },
+      {
+        "time": "00:03:55.280",
+        "text": "about a week and a half was it um video"
+      },
+      {
+        "time": "00:03:57.599",
+        "text": "footage has emerged that he may have"
+      },
+      {
+        "time": "00:03:59.200",
+        "text": "actually not been"
+      },
+      {
+        "time": "00:04:00.000",
+        "text": "on the ride and you have may you may"
+      },
+      {
+        "time": "00:04:01.760",
+        "text": "have um you may have actually super"
+      },
+      {
+        "time": "00:04:03.760",
+        "text": "glued in"
+      },
+      {
+        "time": "00:04:04.480",
+        "text": "a rudimentary body made of sack cloths"
+      },
+      {
+        "time": "00:04:08.159",
+        "text": "and potatoes"
+      },
+      {
+        "time": "00:04:09.200",
+        "text": "and the video footage suggests that he"
+      },
+      {
+        "time": "00:04:11.439",
+        "text": "may have just taken the wrong medication"
+      },
+      {
+        "time": "00:04:13.200",
+        "text": "and crawled into a box and the supplies"
+      },
+      {
+        "time": "00:04:15.040",
+        "text": "covered and he might have just been in"
+      },
+      {
+        "time": "00:04:16.799",
+        "text": "shaking and shuddering for his life so"
+      },
+      {
+        "time": "00:04:18.880",
+        "text": "um we might actually get off with that"
+      },
+      {
+        "time": "00:04:20.720",
+        "text": "you know that quarter of a million"
+      },
+      {
+        "time": "00:04:22.079",
+        "text": "pounds that we owe him as well what do"
+      },
+      {
+        "time": "00:04:23.680",
+        "text": "you think about that yeah"
+      },
+      {
+        "time": "00:04:24.639",
+        "text": "his first mistake was telling us that it"
+      },
+      {
+        "time": "00:04:27.040",
+        "text": "wasn't him on the right"
+      },
+      {
+        "time": "00:04:28.240",
+        "text": "telling us that putting it in writing"
+      },
+      {
+        "time": "00:04:29.919",
+        "text": "was his second mistake putting his"
+      },
+      {
+        "time": "00:04:31.759",
+        "text": "beautiful cursive and he thought i guess"
+      },
+      {
+        "time": "00:04:33.680",
+        "text": "none of us could read it in this day and"
+      },
+      {
+        "time": "00:04:35.440",
+        "text": "age but we unpicked it we picked our way"
+      },
+      {
+        "time": "00:04:37.520",
+        "text": "through that"
+      },
+      {
+        "time": "00:04:38.080",
+        "text": "i stamp of 82 years old"
+      },
+      {
+        "time": "00:04:41.440",
+        "text": "i was not super glued into a ride at all"
+      },
+      {
+        "time": "00:04:44.400",
+        "text": "i was just"
+      },
+      {
+        "time": "00:04:45.280",
+        "text": "right in a surprise cupboard off me head"
+      },
+      {
+        "time": "00:04:48.320",
+        "text": "on meds"
+      },
+      {
+        "time": "00:04:49.120",
+        "text": "something like that he would have said"
+      },
+      {
+        "time": "00:04:50.560",
+        "text": "he'd be the phone but um"
+      },
+      {
+        "time": "00:04:52.160",
+        "text": "you know he's gone missing right he's"
+      },
+      {
+        "time": "00:04:53.919",
+        "text": "gone awol yeah which is good well"
+      },
+      {
+        "time": "00:04:56.080",
+        "text": "it is good because you the last thing"
+      },
+      {
+        "time": "00:04:58.320",
+        "text": "you said in the discussion episode is"
+      },
+      {
+        "time": "00:05:00.000",
+        "text": "that you set fire to"
+      },
+      {
+        "time": "00:05:01.440",
+        "text": "the mod flanders internet museum with"
+      },
+      {
+        "time": "00:05:03.520",
+        "text": "stamp inside it and you put all the"
+      },
+      {
+        "time": "00:05:05.280",
+        "text": "shutters down"
+      },
+      {
+        "time": "00:05:06.560",
+        "text": "to to see if he could get out a bit of a"
+      },
+      {
+        "time": "00:05:09.120",
+        "text": "test i think"
+      },
+      {
+        "time": "00:05:10.000",
+        "text": "it turns out it turns out that since"
+      },
+      {
+        "time": "00:05:12.000",
+        "text": "then he's gone awol"
+      },
+      {
+        "time": "00:05:13.120",
+        "text": "that is why i got in the fridge oh but"
+      },
+      {
+        "time": "00:05:15.199",
+        "text": "how do you know it was him to put the"
+      },
+      {
+        "time": "00:05:16.720",
+        "text": "iron bar through the fridge door then"
+      },
+      {
+        "time": "00:05:18.479",
+        "text": "well i made sure i'd got everybody"
+      },
+      {
+        "time": "00:05:19.919",
+        "text": "outside of the building before i set it"
+      },
+      {
+        "time": "00:05:21.520",
+        "text": "on fire"
+      },
+      {
+        "time": "00:05:23.199",
+        "text": "that doesn't really answer the question"
+      },
+      {
+        "time": "00:05:24.720",
+        "text": "because you were in the fridge in oldie"
+      },
+      {
+        "time": "00:05:26.160",
+        "text": "which is next door which suggests that"
+      },
+      {
+        "time": "00:05:28.080",
+        "text": "he that he'd escaped from he's two doors"
+      },
+      {
+        "time": "00:05:30.240",
+        "text": "down old isn't it he'd escaped from"
+      },
+      {
+        "time": "00:05:32.479",
+        "text": "your shutter hell fire but as you know"
+      },
+      {
+        "time": "00:05:35.759",
+        "text": "you you thankfully the ice milk ice"
+      },
+      {
+        "time": "00:05:38.560",
+        "text": "water annex"
+      },
+      {
+        "time": "00:05:39.680",
+        "text": "that stores 50 to 100 gallons of milky"
+      },
+      {
+        "time": "00:05:42.960",
+        "text": "ice water um"
+      },
+      {
+        "time": "00:05:44.240",
+        "text": "you burst the fire burst the bugs and it"
+      },
+      {
+        "time": "00:05:46.639",
+        "text": "actually put itself out and now"
+      },
+      {
+        "time": "00:05:48.080",
+        "text": "everywhere just smells a bit milky yeah"
+      },
+      {
+        "time": "00:05:50.000",
+        "text": "so if you're new to the show"
+      },
+      {
+        "time": "00:05:51.520",
+        "text": "so if you're new to the show this is"
+      },
+      {
+        "time": "00:05:54.320",
+        "text": "your first"
+      },
+      {
+        "time": "00:05:55.440",
+        "text": "and this is your first episode well it"
+      },
+      {
+        "time": "00:05:57.280",
+        "text": "shouldn't be you should go through an"
+      },
+      {
+        "time": "00:05:59.520",
+        "text": "that's how podcasts work we don't really"
+      },
+      {
+        "time": "00:06:01.680",
+        "text": "like people who just dip in and out"
+      },
+      {
+        "time": "00:06:03.440",
+        "text": "um so but if you insist on sticking"
+      },
+      {
+        "time": "00:06:06.000",
+        "text": "around we are the mod cast i am king"
+      },
+      {
+        "time": "00:06:09.199",
+        "text": "and this is king nathan a.k.a do you"
+      },
+      {
+        "time": "00:06:11.759",
+        "text": "want to say hello to the people"
+      },
+      {
+        "time": "00:06:13.120",
+        "text": "yeah you want to explain yourself do you"
+      },
+      {
+        "time": "00:06:15.440",
+        "text": "want to explain yourself a little bit"
+      },
+      {
+        "time": "00:06:17.039",
+        "text": "explain myself do you want would you"
+      },
+      {
+        "time": "00:06:19.520",
+        "text": "like to explain yourself to these good"
+      },
+      {
+        "time": "00:06:23.039",
+        "text": "but who i am or just that's not an"
+      },
+      {
+        "time": "00:06:26.560",
+        "text": "explanation that's a question"
+      },
+      {
+        "time": "00:06:33.919",
+        "text": "at you"
+      },
+      {
+        "time": "00:06:34.960",
+        "text": "would you like to explain yourself to"
+      },
+      {
+        "time": "00:06:36.639",
+        "text": "these good people that are"
+      },
+      {
+        "time": "00:06:38.000",
+        "text": "they're listening and they're now about"
+      },
+      {
+        "time": "00:06:39.680",
+        "text": "nine or ten minutes into this podcast"
+      },
+      {
+        "time": "00:06:41.520",
+        "text": "and has so far only really heard about"
+      },
+      {
+        "time": "00:06:43.360",
+        "text": "our woes and troubles"
+      },
+      {
+        "time": "00:06:44.960",
+        "text": "and we could go on you haven't even"
+      },
+      {
+        "time": "00:06:46.479",
+        "text": "talked about the flan ball world cup"
+      },
+      {
+        "time": "00:06:48.240",
+        "text": "that happened two weeks ago"
+      },
+      {
+        "time": "00:06:50.000",
+        "text": "and we haven't talked about how our"
+      },
+      {
+        "time": "00:06:51.520",
+        "text": "fishmongering department is taking off"
+      },
+      {
+        "time": "00:06:53.680",
+        "text": "really really well and that those"
+      },
+      {
+        "time": "00:06:55.360",
+        "text": "those um those chilly mackerel they're"
+      },
+      {
+        "time": "00:06:57.520",
+        "text": "flying out the door"
+      },
+      {
+        "time": "00:06:58.720",
+        "text": "what's left of the door since you set"
+      },
+      {
+        "time": "00:07:00.319",
+        "text": "fire to the building anyway would you"
+      },
+      {
+        "time": "00:07:03.280",
+        "text": "what i'll restate my question for the"
+      },
+      {
+        "time": "00:07:05.759",
+        "text": "for the"
+      },
+      {
+        "time": "00:07:06.560",
+        "text": "for the floor would you like to explain"
+      },
+      {
+        "time": "00:07:11.199",
+        "text": "no okay so with the mart flanders"
+      },
+      {
+        "time": "00:07:13.360",
+        "text": "modcast episode 11 series 2 episode 1"
+      },
+      {
+        "time": "00:07:17.000",
+        "text": "mc011 brought to you by the modcasting"
+      },
+      {
+        "time": "00:07:19.440",
+        "text": "corporation division of the dis dibny"
+      },
+      {
+        "time": "00:07:21.199",
+        "text": "multi-global conglomerates and corporate"
+      },
+      {
+        "time": "00:07:24.000",
+        "text": "sponsors are the tv show lost to tv star"
+      },
+      {
+        "time": "00:07:26.400",
+        "text": "twin peaks vivacious reports drag race"
+      },
+      {
+        "time": "00:07:28.880",
+        "text": "season six competitor"
+      },
+      {
+        "time": "00:07:30.400",
+        "text": "cerebes the aardvark scott walker rest"
+      },
+      {
+        "time": "00:07:32.639",
+        "text": "in peace and jack daddy that no one's"
+      },
+      {
+        "time": "00:07:34.639",
+        "text": "forcing you to listen here's a quote"
+      },
+      {
+        "time": "00:07:36.479",
+        "text": "from jack daddy dark can you put into a"
+      },
+      {
+        "time": "00:07:38.639",
+        "text": "mod context"
+      },
+      {
+        "time": "00:07:39.840",
+        "text": "if you can it's going to be the only"
+      },
+      {
+        "time": "00:07:41.199",
+        "text": "thing so far in this episode that's"
+      },
+      {
+        "time": "00:07:43.280",
+        "text": "in my context yeah i speak"
+      },
+      {
+        "time": "00:07:46.720",
+        "text": "only one language and it is not my"
+      },
+      {
+        "time": "00:07:50.639",
+        "text": "own yes that implies that you know"
+      },
+      {
+        "time": "00:07:53.759",
+        "text": "we don't we have no claim to language we"
+      },
+      {
+        "time": "00:07:56.879",
+        "text": "didn't decide what words"
+      },
+      {
+        "time": "00:07:58.960",
+        "text": "symbolized what things semiotics"
+      },
+      {
+        "time": "00:08:02.160",
+        "text": "etc thank you"
+      },
+      {
+        "time": "00:08:05.360",
+        "text": "in a mod context it would be apt to say"
+      },
+      {
+        "time": "00:08:09.039",
+        "text": "you know there's the whole flanders"
+      },
+      {
+        "time": "00:08:11.280",
+        "text": "lexicon that"
+      },
+      {
+        "time": "00:08:12.319",
+        "text": "is a language that she speaks but isn't"
+      },
+      {
+        "time": "00:08:14.479",
+        "text": "technically hers it's ned's"
+      },
+      {
+        "time": "00:08:16.160",
+        "text": "yeah doodly she doesn't do the doodly"
+      },
+      {
+        "time": "00:08:18.400",
+        "text": "she doesn't really have her own language"
+      },
+      {
+        "time": "00:08:20.080",
+        "text": "whatsoever unless of course you call it"
+      },
+      {
+        "time": "00:08:21.759",
+        "text": "english but she didn't invent that"
+      },
+      {
+        "time": "00:08:23.680",
+        "text": "the english did she's a cartoon she's"
+      },
+      {
+        "time": "00:08:25.599",
+        "text": "very well yeah she has some rhyme"
+      },
+      {
+        "time": "00:08:27.599",
+        "text": "schemes that are very flandersy really"
+      },
+      {
+        "time": "00:08:30.080",
+        "text": "tell me more i wouldn't the only one i"
+      },
+      {
+        "time": "00:08:31.599",
+        "text": "can think of is goofy roofie"
+      },
+      {
+        "time": "00:08:33.519",
+        "text": "i'm sure there's more but i think she"
+      },
+      {
+        "time": "00:08:35.039",
+        "text": "does that kind of like coy"
+      },
+      {
+        "time": "00:08:37.200",
+        "text": "kind of like rhyming cutesy rhyming"
+      },
+      {
+        "time": "00:08:39.519",
+        "text": "thing doesn't she she does that a little"
+      },
+      {
+        "time": "00:08:41.120",
+        "text": "bit that's that's a bit of her thing"
+      },
+      {
+        "time": "00:08:43.039",
+        "text": "i would argue with ned's thing and she"
+      },
+      {
+        "time": "00:08:44.959",
+        "text": "has absorbed it like a sponge"
+      },
+      {
+        "time": "00:08:47.440",
+        "text": "she's absorbed therefore therefore she"
+      },
+      {
+        "time": "00:08:50.160",
+        "text": "speaks it but it's not her language"
+      },
+      {
+        "time": "00:08:57.519",
+        "text": "do you think of morrissey"
+      },
+      {
+        "time": "00:09:00.000",
+        "text": "he's alive you think he's a racist"
+      },
+      {
+        "time": "00:09:03.040",
+        "text": "um what race exactly he used to be in"
+      },
+      {
+        "time": "00:09:06.480",
+        "text": "the switzerland you can still listen to"
+      },
+      {
+        "time": "00:09:08.000",
+        "text": "the smiths because johnny mar was in"
+      },
+      {
+        "time": "00:09:09.360",
+        "text": "them and he"
+      },
+      {
+        "time": "00:09:09.920",
+        "text": "he's great more later stuff probably"
+      },
+      {
+        "time": "00:09:12.560",
+        "text": "more racist"
+      },
+      {
+        "time": "00:09:13.680",
+        "text": "that was a bit of a that's what we in"
+      },
+      {
+        "time": "00:09:15.600",
+        "text": "the business call"
+      },
+      {
+        "time": "00:09:16.720",
+        "text": "um a tangent off in the weeds but let's"
+      },
+      {
+        "time": "00:09:18.959",
+        "text": "get back on track"
+      },
+      {
+        "time": "00:09:20.000",
+        "text": "so i mean i think we're gonna have to"
+      },
+      {
+        "time": "00:09:21.600",
+        "text": "kick down the world flambeau contest for"
+      },
+      {
+        "time": "00:09:23.360",
+        "text": "a couple of a couple of weeks"
+      },
+      {
+        "time": "00:09:24.959",
+        "text": "um do you want to throw me a number from"
+      },
+      {
+        "time": "00:09:26.959",
+        "text": "the auditorium let's just"
+      },
+      {
+        "time": "00:09:28.480",
+        "text": "let's just warm up with something from"
+      },
+      {
+        "time": "00:09:30.320",
+        "text": "the auditorium now that is a collection"
+      },
+      {
+        "time": "00:09:32.959",
+        "text": "mod related facts that nathan will use"
+      },
+      {
+        "time": "00:09:36.160",
+        "text": "massive massive golden"
+      },
+      {
+        "time": "00:09:39.200",
+        "text": "knowledge of more to dig into there's"
+      },
+      {
+        "time": "00:09:41.760",
+        "text": "now 216 items in the moratorium give me"
+      },
+      {
+        "time": "00:09:44.880",
+        "text": "a number"
+      },
+      {
+        "time": "00:09:45.440",
+        "text": "uh 112 112. is that one one two"
+      },
+      {
+        "time": "00:09:49.200",
+        "text": "yes the number 100 followed by the"
+      },
+      {
+        "time": "00:09:52.880",
+        "text": "number 12."
+      },
+      {
+        "time": "00:09:53.760",
+        "text": "he's playing for time all right here we"
+      },
+      {
+        "time": "00:09:55.360",
+        "text": "go we've talked about this before but i"
+      },
+      {
+        "time": "00:09:57.040",
+        "text": "like the idea of bringing up the same"
+      },
+      {
+        "time": "00:09:58.800",
+        "text": "ones over and over again and this"
+      },
+      {
+        "time": "00:10:00.560",
+        "text": "one pertains to that there's a theory"
+      },
+      {
+        "time": "00:10:02.800",
+        "text": "that springfield is trapped in a time"
+      },
+      {
+        "time": "00:10:05.040",
+        "text": "loop not just elastic time but an actual"
+      },
+      {
+        "time": "00:10:07.600",
+        "text": "time loop it isn't just"
+      },
+      {
+        "time": "00:10:09.040",
+        "text": "as simple as what we call negative"
+      },
+      {
+        "time": "00:10:10.959",
+        "text": "continuity where the same thing happens"
+      },
+      {
+        "time": "00:10:13.200",
+        "text": "over and over again because they do"
+      },
+      {
+        "time": "00:10:14.640",
+        "text": "refer to previous events"
+      },
+      {
+        "time": "00:10:16.640",
+        "text": "a and shelbyville are stuck in a time"
+      },
+      {
+        "time": "00:10:19.519",
+        "text": "loop where every year"
+      },
+      {
+        "time": "00:10:20.880",
+        "text": "it resets at most two years back so each"
+      },
+      {
+        "time": "00:10:24.240",
+        "text": "version of the last year is different"
+      },
+      {
+        "time": "00:10:26.079",
+        "text": "from the last year so last year and this"
+      },
+      {
+        "time": "00:10:28.399",
+        "text": "year are different but two years ago and"
+      },
+      {
+        "time": "00:10:30.560",
+        "text": "10 years ago are always"
+      },
+      {
+        "time": "00:10:32.079",
+        "text": "two years ago and 10 years ago that's"
+      },
+      {
+        "time": "00:10:34.079",
+        "text": "the theory so the last two years"
+      },
+      {
+        "time": "00:10:36.079",
+        "text": "constantly update"
+      },
+      {
+        "time": "00:10:37.200",
+        "text": "everything before that doesn't change"
+      },
+      {
+        "time": "00:10:39.600",
+        "text": "that's set in stone that's wild isn't it"
+      },
+      {
+        "time": "00:10:42.399",
+        "text": "what do you think about that idea"
+      },
+      {
+        "time": "00:10:43.839",
+        "text": "yeah i quite like it i think two years"
+      },
+      {
+        "time": "00:10:45.920",
+        "text": "is too small"
+      },
+      {
+        "time": "00:10:47.200",
+        "text": "of a boundary because we're dealing with"
+      },
+      {
+        "time": "00:10:49.839",
+        "text": "things now like"
+      },
+      {
+        "time": "00:10:50.800",
+        "text": "obviously the mod mod dying lisa"
+      },
+      {
+        "time": "00:10:53.839",
+        "text": "becoming a vegetarian"
+      },
+      {
+        "time": "00:10:55.360",
+        "text": "and milhouse's parents those"
+      },
+      {
+        "time": "00:10:58.399",
+        "text": "are the three but those all happened at"
+      },
+      {
+        "time": "00:11:01.120",
+        "text": "a set"
+      },
+      {
+        "time": "00:11:01.839",
+        "text": "time that was the that never changes"
+      },
+      {
+        "time": "00:11:04.560",
+        "text": "that moves along"
+      },
+      {
+        "time": "00:11:05.839",
+        "text": "and it's always lisa always became a"
+      },
+      {
+        "time": "00:11:09.760",
+        "text": "three years ago i see yes i understand"
+      },
+      {
+        "time": "00:11:12.399",
+        "text": "that so like say that say the year was"
+      },
+      {
+        "time": "00:11:14.320",
+        "text": "1989 yes"
+      },
+      {
+        "time": "00:11:15.760",
+        "text": "it is still now in 2020 it is still"
+      },
+      {
+        "time": "00:11:21.600",
+        "text": "it's kind of like this year it doesn't"
+      },
+      {
+        "time": "00:11:23.760",
+        "text": "have a number i don't think they have to"
+      },
+      {
+        "time": "00:11:25.279",
+        "text": "put a number on it so this year and last"
+      },
+      {
+        "time": "00:11:27.680",
+        "text": "exists and new things can happen but"
+      },
+      {
+        "time": "00:11:30.079",
+        "text": "everything that happened three years ago"
+      },
+      {
+        "time": "00:11:32.240",
+        "text": "like that's now never going to change"
+      },
+      {
+        "time": "00:11:34.880",
+        "text": "and it's this weird kind of"
+      },
+      {
+        "time": "00:11:36.640",
+        "text": "uh it's a weird thing now there is an"
+      },
+      {
+        "time": "00:11:38.399",
+        "text": "in-universe theory that there's"
+      },
+      {
+        "time": "00:11:40.240",
+        "text": "different origin stories and i can't"
+      },
+      {
+        "time": "00:11:42.160",
+        "text": "i don't want to get got this nonsense"
+      },
+      {
+        "time": "00:11:43.839",
+        "text": "from but it's good because"
+      },
+      {
+        "time": "00:11:45.279",
+        "text": "the rest of the planet is immune from"
+      },
+      {
+        "time": "00:11:48.560",
+        "text": "kind of time loop um frink apparently"
+      },
+      {
+        "time": "00:11:51.519",
+        "text": "was messing around with time travel and"
+      },
+      {
+        "time": "00:11:53.200",
+        "text": "he created the time link"
+      },
+      {
+        "time": "00:11:55.440",
+        "text": "some things such as mods death are"
+      },
+      {
+        "time": "00:11:57.279",
+        "text": "constants and they can't be changed but"
+      },
+      {
+        "time": "00:11:59.040",
+        "text": "you can wreck on a bunch of other stuff"
+      },
+      {
+        "time": "00:12:01.040",
+        "text": "the time loop is imperfect some things"
+      },
+      {
+        "time": "00:12:04.320",
+        "text": "some events remain but the timeline is"
+      },
+      {
+        "time": "00:12:06.240",
+        "text": "struggling to make sense of them and"
+      },
+      {
+        "time": "00:12:08.160",
+        "text": "some things are likely to repeat"
+      },
+      {
+        "time": "00:12:10.320",
+        "text": "every time they look back but other"
+      },
+      {
+        "time": "00:12:11.920",
+        "text": "times when they flash back it'll be a"
+      },
+      {
+        "time": "00:12:13.519",
+        "text": "totally different backstory it's"
+      },
+      {
+        "time": "00:12:15.760",
+        "text": "it's wild i think it's slightly i've"
+      },
+      {
+        "time": "00:12:18.000",
+        "text": "seen a slightly easier theory which is"
+      },
+      {
+        "time": "00:12:20.480",
+        "text": "like a multiverse like each episode"
+      },
+      {
+        "time": "00:12:22.959",
+        "text": "takes place it's all"
+      },
+      {
+        "time": "00:12:24.079",
+        "text": "sort of you know like one springfield"
+      },
+      {
+        "time": "00:12:26.160",
+        "text": "but each episode is a different part of"
+      },
+      {
+        "time": "00:12:28.560",
+        "text": "that spherical"
+      },
+      {
+        "time": "00:12:29.839",
+        "text": "theory that that we do we never go to"
+      },
+      {
+        "time": "00:12:32.399",
+        "text": "the same"
+      },
+      {
+        "time": "00:12:33.120",
+        "text": "we never go to the same universe it's"
+      },
+      {
+        "time": "00:12:36.399",
+        "text": "a slightly different version or or many"
+      },
+      {
+        "time": "00:12:39.760",
+        "text": "of them are"
+      },
+      {
+        "time": "00:12:40.480",
+        "text": "indifferent in different almost"
+      },
+      {
+        "time": "00:12:43.680",
+        "text": "multiverses do you think the same thing"
+      },
+      {
+        "time": "00:12:45.600",
+        "text": "happens in the simpsons"
+      },
+      {
+        "time": "00:12:46.959",
+        "text": "um no i prefer the time loop thing but"
+      },
+      {
+        "time": "00:12:49.519",
+        "text": "that's an easier way of looking at it is"
+      },
+      {
+        "time": "00:12:51.200",
+        "text": "that you know each episode is set in a"
+      },
+      {
+        "time": "00:12:53.040",
+        "text": "different that's why things can"
+      },
+      {
+        "time": "00:12:54.639",
+        "text": "sometimes be similar and sometimes be"
+      },
+      {
+        "time": "00:12:56.800",
+        "text": "wildly different well ned's mum's name"
+      },
+      {
+        "time": "00:12:59.600",
+        "text": "has changed like four times"
+      },
+      {
+        "time": "00:13:01.279",
+        "text": "and that's obviously just lazy"
+      },
+      {
+        "time": "00:13:02.800",
+        "text": "continuity but within the actual"
+      },
+      {
+        "time": "00:13:05.040",
+        "text": "realm of things you could say that it's"
+      },
+      {
+        "time": "00:13:06.800",
+        "text": "a multiverse yeah and they can wreck con"
+      },
+      {
+        "time": "00:13:09.440",
+        "text": "and so between those two things by the"
+      },
+      {
+        "time": "00:13:11.279",
+        "text": "multiversal thing and also the idea that"
+      },
+      {
+        "time": "00:13:13.760",
+        "text": "if something's set in stone like maude's"
+      },
+      {
+        "time": "00:13:16.000",
+        "text": "death or lisa's vegetarianism then it"
+      },
+      {
+        "time": "00:13:18.079",
+        "text": "always happened like two or three or"
+      },
+      {
+        "time": "00:13:20.560",
+        "text": "five years ago no matter what the"
+      },
+      {
+        "time": "00:13:22.079",
+        "text": "calendar year which is why they"
+      },
+      {
+        "time": "00:13:23.760",
+        "text": "generally would try and avoid"
+      },
+      {
+        "time": "00:13:25.279",
+        "text": "topical things but they do throw them in"
+      },
+      {
+        "time": "00:13:27.360",
+        "text": "of course that's"
+      },
+      {
+        "time": "00:13:28.480",
+        "text": "that's sweet sweet satire we could also"
+      },
+      {
+        "time": "00:13:31.040",
+        "text": "make an argument that it's only yeah"
+      },
+      {
+        "time": "00:13:32.800",
+        "text": "it's only"
+      },
+      {
+        "time": "00:13:33.440",
+        "text": "springfield and the surrounding area"
+      },
+      {
+        "time": "00:13:35.600",
+        "text": "because the president's sort of"
+      },
+      {
+        "time": "00:13:37.519",
+        "text": "changed with time and yeah that's part"
+      },
+      {
+        "time": "00:13:39.920",
+        "text": "of the theory"
+      },
+      {
+        "time": "00:13:40.959",
+        "text": "part of the frank theory is that they're"
+      },
+      {
+        "time": "00:13:42.480",
+        "text": "in some kind of bubble"
+      },
+      {
+        "time": "00:13:44.079",
+        "text": "where it's just that just those two"
+      },
+      {
+        "time": "00:13:46.560",
+        "text": "towns and maybe shelbyville"
+      },
+      {
+        "time": "00:13:48.160",
+        "text": "and um and uh springfield that are in"
+      },
+      {
+        "time": "00:13:51.600",
+        "text": "that but"
+      },
+      {
+        "time": "00:13:52.160",
+        "text": "um to be honest i didn't really"
+      },
+      {
+        "time": "00:13:54.160",
+        "text": "understand the stuff i just read it"
+      },
+      {
+        "time": "00:13:55.600",
+        "text": "doesn't quite make sense"
+      },
+      {
+        "time": "00:13:56.880",
+        "text": "how about we move on to content we've"
+      },
+      {
+        "time": "00:14:00.079",
+        "text": "we've hit our 15 minutes of a lot of"
+      },
+      {
+        "time": "00:14:02.480",
+        "text": "banter time"
+      },
+      {
+        "time": "00:14:03.440",
+        "text": "go on you want to say one more thing i"
+      },
+      {
+        "time": "00:14:05.199",
+        "text": "can tell it because you're you're saying"
+      },
+      {
+        "time": "00:14:06.800",
+        "text": "the words i want to say one more thing"
+      },
+      {
+        "time": "00:14:09.040",
+        "text": "holding up your finger the only other"
+      },
+      {
+        "time": "00:14:11.680",
+        "text": "theory that"
+      },
+      {
+        "time": "00:14:12.560",
+        "text": "i enjoy in terms of what's going on is"
+      },
+      {
+        "time": "00:14:15.760",
+        "text": "the power plants radiation has just"
+      },
+      {
+        "time": "00:14:17.600",
+        "text": "crippled the entire tone so"
+      },
+      {
+        "time": "00:14:19.839",
+        "text": "that's why they're yellow and that's why"
+      },
+      {
+        "time": "00:14:21.279",
+        "text": "they don't edge some kind of radiation"
+      },
+      {
+        "time": "00:14:24.399",
+        "text": "also to add to the multiverse theory"
+      },
+      {
+        "time": "00:14:27.440",
+        "text": "it must be true because we live in a"
+      },
+      {
+        "time": "00:14:29.199",
+        "text": "universe where"
+      },
+      {
+        "time": "00:14:30.480",
+        "text": "we have a we have a set of springfield"
+      },
+      {
+        "time": "00:14:33.519",
+        "text": "ned doesn't have a sister and then we"
+      },
+      {
+        "time": "00:14:35.760",
+        "text": "very much have a set of springfield with"
+      },
+      {
+        "time": "00:14:37.920",
+        "text": "nadine flanders well i'm not going to"
+      },
+      {
+        "time": "00:14:39.760",
+        "text": "get into that debacle i think for many"
+      },
+      {
+        "time": "00:14:41.920",
+        "text": "people that is the"
+      },
+      {
+        "time": "00:14:43.120",
+        "text": "straw that broke the camel's back for"
+      },
+      {
+        "time": "00:14:45.040",
+        "text": "you in particular"
+      },
+      {
+        "time": "00:14:46.320",
+        "text": "now i'd like to hear a page from"
+      },
+      {
+        "time": "00:14:48.560",
+        "text": "modeling's diary but i'd like to push"
+      },
+      {
+        "time": "00:14:51.040",
+        "text": "that till"
+      },
+      {
+        "time": "00:14:51.600",
+        "text": "after and upcoming after this content"
+      },
+      {
+        "time": "00:14:54.160",
+        "text": "after the sweet sweet season five"
+      },
+      {
+        "time": "00:14:57.120",
+        "text": "we're going to hear some spectral"
+      },
+      {
+        "time": "00:14:59.199",
+        "text": "speculations and"
+      },
+      {
+        "time": "00:15:00.480",
+        "text": "and hopefully a diary page because this"
+      },
+      {
+        "time": "00:15:03.360",
+        "text": "is a rip roaring"
+      },
+      {
+        "time": "00:15:04.880",
+        "text": "episode so let's jump straight in"
+      },
+      {
+        "time": "00:15:08.000",
+        "text": "your first clip do you want to preface"
+      },
+      {
+        "time": "00:15:10.399",
+        "text": "this stuff and give the people at home"
+      },
+      {
+        "time": "00:15:12.320",
+        "text": "a bit of a an ex up as i call it"
+      },
+      {
+        "time": "00:15:16.160",
+        "text": "so good comedy um yeah this is we're now"
+      },
+      {
+        "time": "00:15:20.000",
+        "text": "on season five this"
+      },
+      {
+        "time": "00:15:21.360",
+        "text": "was starting off with possibly the best"
+      },
+      {
+        "time": "00:15:23.519",
+        "text": "simpsons episode of all time the"
+      },
+      {
+        "time": "00:15:26.160",
+        "text": "sideshow bob cape fear and clips the"
+      },
+      {
+        "time": "00:15:29.120",
+        "text": "second set of clips"
+      },
+      {
+        "time": "00:15:30.240",
+        "text": "maud is not in but somebody else is in"
+      },
+      {
+        "time": "00:15:33.199",
+        "text": "them and"
+      },
+      {
+        "time": "00:15:34.240",
+        "text": "maybe she's pertinent that is a great"
+      },
+      {
+        "time": "00:15:37.040",
+        "text": "theory and i like that you've doubled"
+      },
+      {
+        "time": "00:15:38.639",
+        "text": "down on it so"
+      },
+      {
+        "time": "00:15:40.240",
+        "text": "without further ado's flanders is"
+      },
+      {
+        "time": "00:15:43.600",
+        "text": "he's clipping his head using these giant"
+      },
+      {
+        "time": "00:15:45.680",
+        "text": "freddy krueger's"
+      },
+      {
+        "time": "00:15:47.120",
+        "text": "saw hands he jumps out and very"
+      },
+      {
+        "time": "00:15:49.040",
+        "text": "menacingly shouts at bart"
+      },
+      {
+        "time": "00:15:51.519",
+        "text": "say a prayer simpson and then he does"
+      },
+      {
+        "time": "00:15:54.480",
+        "text": "that old switcheroo where"
+      },
+      {
+        "time": "00:15:56.160",
+        "text": "he seems that he wasn't really being as"
+      },
+      {
+        "time": "00:15:59.519",
+        "text": "as um this second time they've tried"
+      },
+      {
+        "time": "00:16:01.680",
+        "text": "that isn't it the sinister thing"
+      },
+      {
+        "time": "00:16:03.759",
+        "text": "because the schools can't force you"
+      },
+      {
+        "time": "00:16:05.920",
+        "text": "because the schools can't force you"
+      },
+      {
+        "time": "00:16:08.320",
+        "text": "like they should because ned thinks they"
+      },
+      {
+        "time": "00:16:10.800",
+        "text": "should make them say pros in school"
+      },
+      {
+        "time": "00:16:12.639",
+        "text": "which of course they still do in britain"
+      },
+      {
+        "time": "00:16:14.720",
+        "text": "if you go to a church of england or a"
+      },
+      {
+        "time": "00:16:16.399",
+        "text": "catholic school"
+      },
+      {
+        "time": "00:16:17.360",
+        "text": "uh ned would like that it all comes up"
+      },
+      {
+        "time": "00:16:19.680",
+        "text": "later there's an episode where ned gets"
+      },
+      {
+        "time": "00:16:22.000",
+        "text": "ned takes over from principal skinner i"
+      },
+      {
+        "time": "00:16:24.079",
+        "text": "think it's this season actually and uh"
+      },
+      {
+        "time": "00:16:26.079",
+        "text": "ends up getting fired because he starts"
+      },
+      {
+        "time": "00:16:27.839",
+        "text": "making them say prayers and chalmers"
+      },
+      {
+        "time": "00:16:30.240",
+        "text": "doesn't like it counts doesn't like you"
+      },
+      {
+        "time": "00:16:32.079",
+        "text": "what about the division of church and"
+      },
+      {
+        "time": "00:16:34.399",
+        "text": "as americans they're not big on that god"
+      },
+      {
+        "time": "00:16:37.440",
+        "text": "has no place in these"
+      },
+      {
+        "time": "00:16:38.800",
+        "text": "walls i believe he says something like"
+      },
+      {
+        "time": "00:16:42.560",
+        "text": "so ned flanders has got these horrific"
+      },
+      {
+        "time": "00:16:45.120",
+        "text": "freddy krueger style claw hands and he's"
+      },
+      {
+        "time": "00:16:47.440",
+        "text": "trimming his hedge and he shouts at bart"
+      },
+      {
+        "time": "00:16:50.320",
+        "text": "and bart's you know terrified marge"
+      },
+      {
+        "time": "00:16:53.519",
+        "text": "maude maud flanders the star of this"
+      },
+      {
+        "time": "00:16:57.759",
+        "text": "maude flanders rocks up in a supporting"
+      },
+      {
+        "time": "00:17:01.040",
+        "text": "role as often she does"
+      },
+      {
+        "time": "00:17:02.800",
+        "text": "doe-eyed with two glasses of possibly"
+      },
+      {
+        "time": "00:17:07.120",
+        "text": "i believe lemonade on a silver tray"
+      },
+      {
+        "time": "00:17:10.880",
+        "text": "lemon slices tall glass and ed turns and"
+      },
+      {
+        "time": "00:17:14.000",
+        "text": "maude these new finger raises make hedge"
+      },
+      {
+        "time": "00:17:16.640",
+        "text": "trimming as much fun as sitting through"
+      },
+      {
+        "time": "00:17:19.199",
+        "text": "ned then carries on he doesn't"
+      },
+      {
+        "time": "00:17:20.959",
+        "text": "acknowledge more than any way he doesn't"
+      },
+      {
+        "time": "00:17:22.799",
+        "text": "say thank you he doesn't drink the"
+      },
+      {
+        "time": "00:17:25.120",
+        "text": "he turns back to his he he starts"
+      },
+      {
+        "time": "00:17:28.160",
+        "text": "clipping this"
+      },
+      {
+        "time": "00:17:29.200",
+        "text": "insanely large um angel playing a harp"
+      },
+      {
+        "time": "00:17:33.120",
+        "text": "which in itself looks pretty menacing"
+      },
+      {
+        "time": "00:17:35.520",
+        "text": "and um and yeah then there's the"
+      },
+      {
+        "time": "00:17:37.360",
+        "text": "menacing cape fear thing going on in the"
+      },
+      {
+        "time": "00:17:39.280",
+        "text": "background and of course we've also"
+      },
+      {
+        "time": "00:17:41.200",
+        "text": "already heard in the in the previous"
+      },
+      {
+        "time": "00:17:44.559",
+        "text": "maude's diary from this day but tim tell"
+      },
+      {
+        "time": "00:17:47.440",
+        "text": "us more"
+      },
+      {
+        "time": "00:17:48.000",
+        "text": "nathan o'leary my biological brother"
+      },
+      {
+        "time": "00:17:50.240",
+        "text": "what what do we need to know about this"
+      },
+      {
+        "time": "00:17:52.400",
+        "text": "yeah it's the sort of the you said it's"
+      },
+      {
+        "time": "00:17:55.200",
+        "text": "been done before the sinister thing"
+      },
+      {
+        "time": "00:17:57.200",
+        "text": "and they'll do it several times again"
+      },
+      {
+        "time": "00:17:59.280",
+        "text": "with ned but just in this instance like"
+      },
+      {
+        "time": "00:18:02.000",
+        "text": "ned is the second of at least three that"
+      },
+      {
+        "time": "00:18:05.120",
+        "text": "marge who says um i'm gonna i'm gonna"
+      },
+      {
+        "time": "00:18:08.160",
+        "text": "get you"
+      },
+      {
+        "time": "00:18:08.880",
+        "text": "some ice cream from the store then ned"
+      },
+      {
+        "time": "00:18:11.520",
+        "text": "uh say pros"
+      },
+      {
+        "time": "00:18:12.799",
+        "text": "and then it cuts to edna who says you're"
+      },
+      {
+        "time": "00:18:14.720",
+        "text": "going to be my murder victim"
+      },
+      {
+        "time": "00:18:16.400",
+        "text": "in the next school have you seen three"
+      },
+      {
+        "time": "00:18:19.760",
+        "text": "have you well power of three isn't it"
+      },
+      {
+        "time": "00:18:21.919",
+        "text": "but have you seen"
+      },
+      {
+        "time": "00:18:23.360",
+        "text": "cape fear yes i've seen i feel like i've"
+      },
+      {
+        "time": "00:18:26.880",
+        "text": "seen the de niro"
+      },
+      {
+        "time": "00:18:28.080",
+        "text": "version yeah the more the yeah the one"
+      },
+      {
+        "time": "00:18:31.440",
+        "text": "show which is yeah it's an odd reversal"
+      },
+      {
+        "time": "00:18:34.000",
+        "text": "because i"
+      },
+      {
+        "time": "00:18:34.640",
+        "text": "knew it as i knew this music as"
+      },
+      {
+        "time": "00:18:37.760",
+        "text": "the sideshow bob music not the cape fear"
+      },
+      {
+        "time": "00:18:41.120",
+        "text": "because they're seeing that first so"
+      },
+      {
+        "time": "00:18:43.520",
+        "text": "it's strange to go back to watch a film"
+      },
+      {
+        "time": "00:18:46.080",
+        "text": "that has sideshow bob's theme running"
+      },
+      {
+        "time": "00:18:48.000",
+        "text": "throughout it it's weird because"
+      },
+      {
+        "time": "00:18:50.240",
+        "text": "it's one of those things where if you're"
+      },
+      {
+        "time": "00:18:52.000",
+        "text": "a simpsons fan or just a fan of comedy"
+      },
+      {
+        "time": "00:18:54.559",
+        "text": "in general"
+      },
+      {
+        "time": "00:18:55.280",
+        "text": "you'll pick up music and tv references"
+      },
+      {
+        "time": "00:18:58.720",
+        "text": "and then it's only when you're a bit"
+      },
+      {
+        "time": "00:19:00.000",
+        "text": "older you'll watch it and you'll be"
+      },
+      {
+        "time": "00:19:02.000",
+        "text": "and um you know i think that's cool i"
+      },
+      {
+        "time": "00:19:04.080",
+        "text": "think um the"
+      },
+      {
+        "time": "00:19:05.840",
+        "text": "my work my wonder is whether cape fear"
+      },
+      {
+        "time": "00:19:09.360",
+        "text": "foreshadows in like a blatantly obvious"
+      },
+      {
+        "time": "00:19:12.240",
+        "text": "way and that's what they're parodying or"
+      },
+      {
+        "time": "00:19:14.240",
+        "text": "whether it's just"
+      },
+      {
+        "time": "00:19:15.280",
+        "text": "that they think it's funny because it's"
+      },
+      {
+        "time": "00:19:16.960",
+        "text": "like blatantly obvious"
+      },
+      {
+        "time": "00:19:18.960",
+        "text": "foreshadowing right a bad thing is going"
+      },
+      {
+        "time": "00:19:21.600",
+        "text": "to happen"
+      },
+      {
+        "time": "00:19:22.559",
+        "text": "to you yeah the strangest thing about it"
+      },
+      {
+        "time": "00:19:26.799",
+        "text": "is that it was just"
+      },
+      {
+        "time": "00:19:27.919",
+        "text": "obviously a one-off episode like parody"
+      },
+      {
+        "time": "00:19:30.480",
+        "text": "with sideshow bob"
+      },
+      {
+        "time": "00:19:31.679",
+        "text": "yeah but then this did become sideshow"
+      },
+      {
+        "time": "00:19:35.840",
+        "text": "theme music like it wasn't in this just"
+      },
+      {
+        "time": "00:19:38.400",
+        "text": "specific episode any time after this"
+      },
+      {
+        "time": "00:19:40.400",
+        "text": "that you see sideshow bob you hear the"
+      },
+      {
+        "time": "00:19:42.240",
+        "text": "cape fear music"
+      },
+      {
+        "time": "00:19:43.679",
+        "text": "so it wasn't just specific to that which"
+      },
+      {
+        "time": "00:19:47.200",
+        "text": "again um a strange one but not really"
+      },
+      {
+        "time": "00:19:50.400",
+        "text": "about moored"
+      },
+      {
+        "time": "00:19:51.280",
+        "text": "it's a great he's a great character and"
+      },
+      {
+        "time": "00:19:53.360",
+        "text": "hopefully hopefully you people either"
+      },
+      {
+        "time": "00:19:55.360",
+        "text": "like the shoe cast and hopefully it"
+      },
+      {
+        "time": "00:19:57.120",
+        "text": "won't be choosed long before we do a"
+      },
+      {
+        "time": "00:19:59.760",
+        "text": "i imagine so it's a good contender um so"
+      },
+      {
+        "time": "00:20:02.880",
+        "text": "what do we"
+      },
+      {
+        "time": "00:20:03.520",
+        "text": "here is the thing i want to know we've"
+      },
+      {
+        "time": "00:20:04.960",
+        "text": "had this once or twice before when maude"
+      },
+      {
+        "time": "00:20:07.520",
+        "text": "brings something nice and especially"
+      },
+      {
+        "time": "00:20:10.000",
+        "text": "when she serve food at the table"
+      },
+      {
+        "time": "00:20:11.679",
+        "text": "and just know no appreciation or"
+      },
+      {
+        "time": "00:20:15.039",
+        "text": "thanks now is this is ned has he already"
+      },
+      {
+        "time": "00:20:18.720",
+        "text": "said thanks off-screen or is it expected"
+      },
+      {
+        "time": "00:20:21.440",
+        "text": "why is this acceptable behavior yeah it"
+      },
+      {
+        "time": "00:20:23.919",
+        "text": "is strange because"
+      },
+      {
+        "time": "00:20:25.360",
+        "text": "she she actually she comes into shot so"
+      },
+      {
+        "time": "00:20:27.840",
+        "text": "he can't have said thanks"
+      },
+      {
+        "time": "00:20:29.360",
+        "text": "prior to this and even if he had he's"
+      },
+      {
+        "time": "00:20:31.760",
+        "text": "the kind of person you'd imagine would"
+      },
+      {
+        "time": "00:20:33.520",
+        "text": "say thanks again"
+      },
+      {
+        "time": "00:20:34.960",
+        "text": "so maybe it's just a case of being being"
+      },
+      {
+        "time": "00:20:37.840",
+        "text": "too close"
+      },
+      {
+        "time": "00:20:38.720",
+        "text": "and that his formalities have sort of"
+      },
+      {
+        "time": "00:20:40.799",
+        "text": "gone away all the time"
+      },
+      {
+        "time": "00:20:42.080",
+        "text": "he's so nice to everybody else that he"
+      },
+      {
+        "time": "00:20:44.480",
+        "text": "sort of just"
+      },
+      {
+        "time": "00:20:45.440",
+        "text": "subconsciously ignores his wife"
+      },
+      {
+        "time": "00:20:47.440",
+        "text": "familiarity she breeds contempt"
+      },
+      {
+        "time": "00:20:50.000",
+        "text": "yeah and she also doesn't seem to care"
+      },
+      {
+        "time": "00:20:52.080",
+        "text": "that much like she just smiles and nods"
+      },
+      {
+        "time": "00:20:54.000",
+        "text": "at his"
+      },
+      {
+        "time": "00:20:54.720",
+        "text": "sentence and then looks up kind of"
+      },
+      {
+        "time": "00:20:57.039",
+        "text": "pleasantly at the angel"
+      },
+      {
+        "time": "00:20:58.640",
+        "text": "which again is that it's not from cape"
+      },
+      {
+        "time": "00:21:01.200",
+        "text": "fear it's from"
+      },
+      {
+        "time": "00:21:02.159",
+        "text": "something i don't know what it's a"
+      },
+      {
+        "time": "00:21:04.000",
+        "text": "reference to maybe we can find that out"
+      },
+      {
+        "time": "00:21:06.320",
+        "text": "in a segment we call"
+      },
+      {
+        "time": "00:21:07.840",
+        "text": "a week too late next week if we can be"
+      },
+      {
+        "time": "00:21:11.280",
+        "text": "i'd like to think that ned does turn"
+      },
+      {
+        "time": "00:21:13.760",
+        "text": "around once that"
+      },
+      {
+        "time": "00:21:14.799",
+        "text": "little scene's over in about 10 seconds"
+      },
+      {
+        "time": "00:21:16.960",
+        "text": "and takes a nice long drink of"
+      },
+      {
+        "time": "00:21:18.640",
+        "text": "mud's homemade lemonade and says well"
+      },
+      {
+        "time": "00:21:21.760",
+        "text": "thanks that's delicious"
+      },
+      {
+        "time": "00:21:23.559",
+        "text": "deliciously you know modeling"
+      },
+      {
+        "time": "00:21:26.640",
+        "text": "and then gives you a little peck on the"
+      },
+      {
+        "time": "00:21:28.000",
+        "text": "cheek and she says hi thanks neddy"
+      },
+      {
+        "time": "00:21:30.480",
+        "text": "um is yeah is it homemade lemonade do"
+      },
+      {
+        "time": "00:21:33.280",
+        "text": "you think"
+      },
+      {
+        "time": "00:21:33.919",
+        "text": "um yeah what else is she up to she"
+      },
+      {
+        "time": "00:21:36.080",
+        "text": "doesn't have a job"
+      },
+      {
+        "time": "00:21:37.120",
+        "text": "her job is is being a full-time mother"
+      },
+      {
+        "time": "00:21:40.480",
+        "text": "housewife full-time full-time mother and"
+      },
+      {
+        "time": "00:21:44.960",
+        "text": "full-time mother and person who"
+      },
+      {
+        "time": "00:21:48.480",
+        "text": "does the housework and and makes these"
+      },
+      {
+        "time": "00:21:51.360",
+        "text": "trains run on time"
+      },
+      {
+        "time": "00:21:52.960",
+        "text": "mate i'd imagine even in a 2020 climate"
+      },
+      {
+        "time": "00:21:57.760",
+        "text": "if your role if your chosen role"
+      },
+      {
+        "time": "00:22:00.799",
+        "text": "is housewife then i do imagine that"
+      },
+      {
+        "time": "00:22:03.679",
+        "text": "would include"
+      },
+      {
+        "time": "00:22:05.360",
+        "text": "prepping homemade lemonade if that's"
+      },
+      {
+        "time": "00:22:08.640",
+        "text": "yeah maybe not maybe maybe she just"
+      },
+      {
+        "time": "00:22:11.039",
+        "text": "poured some in a cup"
+      },
+      {
+        "time": "00:22:12.080",
+        "text": "but if she's got time on her hands i"
+      },
+      {
+        "time": "00:22:14.000",
+        "text": "imagine you know she'd quite like"
+      },
+      {
+        "time": "00:22:16.000",
+        "text": "freshly squeezed freshly squeezed lemons"
+      },
+      {
+        "time": "00:22:18.640",
+        "text": "do you think they have a lemon tree in"
+      },
+      {
+        "time": "00:22:19.919",
+        "text": "their back garden have we ever seen"
+      },
+      {
+        "time": "00:22:21.600",
+        "text": "the back garden you know what's that"
+      },
+      {
+        "time": "00:22:23.360",
+        "text": "like they don't have a lemon tree in the"
+      },
+      {
+        "time": "00:22:25.120",
+        "text": "garden but there's a very"
+      },
+      {
+        "time": "00:22:26.400",
+        "text": "famous lemon tree in town really did"
+      },
+      {
+        "time": "00:22:28.960",
+        "text": "they sell the lemons from that tree"
+      },
+      {
+        "time": "00:22:30.799",
+        "text": "i can't remember it's shelbyville steal"
+      },
+      {
+        "time": "00:22:32.960",
+        "text": "the lemon treat only and then they get"
+      },
+      {
+        "time": "00:22:34.559",
+        "text": "it back and"
+      },
+      {
+        "time": "00:22:35.520",
+        "text": "there's a lemon behind that rock that"
+      },
+      {
+        "time": "00:22:37.360",
+        "text": "kind of stuff but um"
+      },
+      {
+        "time": "00:22:38.960",
+        "text": "each to all of our shirts"
+      },
+      {
+        "time": "00:22:42.000",
+        "text": "clip two yeah this is the big one this"
+      },
+      {
+        "time": "00:22:44.400",
+        "text": "is the one that you referenced in the"
+      },
+      {
+        "time": "00:22:46.559",
+        "text": "a few weeks ago that absolutely canon"
+      },
+      {
+        "time": "00:22:49.200",
+        "text": "diary that we have it tells us exactly"
+      },
+      {
+        "time": "00:22:51.280",
+        "text": "how what mod feels thanks"
+      },
+      {
+        "time": "00:22:54.480",
+        "text": "bob driving on his ice cream truck"
+      },
+      {
+        "time": "00:22:58.320",
+        "text": "telling the springfield residents who he"
+      },
+      {
+        "time": "00:23:00.559",
+        "text": "will not"
+      },
+      {
+        "time": "00:23:01.360",
+        "text": "kill and he says the following spring"
+      },
+      {
+        "time": "00:23:03.679",
+        "text": "for residents will not be killed by me"
+      },
+      {
+        "time": "00:23:06.400",
+        "text": "ned flanders and then maude flanders so"
+      },
+      {
+        "time": "00:23:09.440",
+        "text": "he knows"
+      },
+      {
+        "time": "00:23:10.480",
+        "text": "he knows maude flanders his name and"
+      },
+      {
+        "time": "00:23:12.159",
+        "text": "he's got her on a list um"
+      },
+      {
+        "time": "00:23:14.159",
+        "text": "cut to ned reading the bible and more"
+      },
+      {
+        "time": "00:23:17.360",
+        "text": "a little blue something um more crafts"
+      },
+      {
+        "time": "00:23:20.480",
+        "text": "and ned smiles and maude smiles and says"
+      },
+      {
+        "time": "00:23:23.520",
+        "text": "isn't that nice pivotal moment yeah yeah"
+      },
+      {
+        "time": "00:23:26.720",
+        "text": "it's sweet"
+      },
+      {
+        "time": "00:23:27.440",
+        "text": "what was incorrectly stated in the diary"
+      },
+      {
+        "time": "00:23:30.640",
+        "text": "i don't know why i don't know what was"
+      },
+      {
+        "time": "00:23:32.799",
+        "text": "going on in her mind but"
+      },
+      {
+        "time": "00:23:34.799",
+        "text": "he doesn't say that he isn't going to"
+      },
+      {
+        "time": "00:23:36.559",
+        "text": "kill rod and todd my note here is that"
+      },
+      {
+        "time": "00:23:39.440",
+        "text": "she she then from her diary we know she"
+      },
+      {
+        "time": "00:23:41.679",
+        "text": "hasn't been sleeping very well for a few"
+      },
+      {
+        "time": "00:23:43.360",
+        "text": "weeks and then she does go"
+      },
+      {
+        "time": "00:23:45.200",
+        "text": "and i imagine have a nap just after this"
+      },
+      {
+        "time": "00:23:48.240",
+        "text": "but um yeah he doesn't mention the boys"
+      },
+      {
+        "time": "00:23:51.120",
+        "text": "now obviously he's not leaving out the"
+      },
+      {
+        "time": "00:23:52.720",
+        "text": "children there's no assumption"
+      },
+      {
+        "time": "00:23:54.240",
+        "text": "he is trying to kill a kid that's it he"
+      },
+      {
+        "time": "00:23:56.240",
+        "text": "is trying to kill a child"
+      },
+      {
+        "time": "00:23:57.919",
+        "text": "his whole thing is when you think about"
+      },
+      {
+        "time": "00:23:59.679",
+        "text": "it when you think about it it's bad"
+      },
+      {
+        "time": "00:24:06.880",
+        "text": "i do think they they want him to be seen"
+      },
+      {
+        "time": "00:24:09.919",
+        "text": "as some kind of villain"
+      },
+      {
+        "time": "00:24:11.279",
+        "text": "and making him making his sole"
+      },
+      {
+        "time": "00:24:14.480",
+        "text": "goal in life to track down and murder"
+      },
+      {
+        "time": "00:24:16.559",
+        "text": "ten-year-old is"
+      },
+      {
+        "time": "00:24:17.760",
+        "text": "is a good way of doing that chilling but"
+      },
+      {
+        "time": "00:24:20.000",
+        "text": "he does seconds later in that scene"
+      },
+      {
+        "time": "00:24:22.320",
+        "text": "he says that he isn't going to kill lisa"
+      },
+      {
+        "time": "00:24:24.480",
+        "text": "or the little baby simpson"
+      },
+      {
+        "time": "00:24:26.159",
+        "text": "so he mentioned his kids but he's again"
+      },
+      {
+        "time": "00:24:28.960",
+        "text": "no mention of rod and todd and"
+      },
+      {
+        "time": "00:24:31.440",
+        "text": "ned and mars reaction to that is very"
+      },
+      {
+        "time": "00:24:33.440",
+        "text": "placid they're just like"
+      },
+      {
+        "time": "00:24:34.799",
+        "text": "oh isn't that nice yeah but no mention"
+      },
+      {
+        "time": "00:24:38.400",
+        "text": "of uh radar todd sadly sadly"
+      },
+      {
+        "time": "00:24:41.840",
+        "text": "so that's what does that tell us nice"
+      },
+      {
+        "time": "00:24:44.320",
+        "text": "thing about mods"
+      },
+      {
+        "time": "00:24:45.440",
+        "text": "perspective on this it doesn't tell us"
+      },
+      {
+        "time": "00:24:47.679",
+        "text": "much about mod but i imagine"
+      },
+      {
+        "time": "00:24:49.360",
+        "text": "there could be some kind of secret side"
+      },
+      {
+        "time": "00:24:51.760",
+        "text": "plot going on where rod and todd have"
+      },
+      {
+        "time": "00:24:53.600",
+        "text": "also foiled a sideshow bob plot"
+      },
+      {
+        "time": "00:24:56.000",
+        "text": "at some point in the past and he has a"
+      },
+      {
+        "time": "00:24:59.600",
+        "text": "you know like bloodlust towards those"
+      },
+      {
+        "time": "00:25:01.440",
+        "text": "two as well he just doesn't have time to"
+      },
+      {
+        "time": "00:25:03.520",
+        "text": "exactly they're on his list and he's"
+      },
+      {
+        "time": "00:25:05.200",
+        "text": "really struggling to even take off one"
+      },
+      {
+        "time": "00:25:07.440",
+        "text": "the first thing on his list so you know"
+      },
+      {
+        "time": "00:25:09.440",
+        "text": "he's probably frustrated"
+      },
+      {
+        "time": "00:25:10.799",
+        "text": "oh oh if only i could murder that that"
+      },
+      {
+        "time": "00:25:14.159",
+        "text": "um but my thinking more was"
+      },
+      {
+        "time": "00:25:17.440",
+        "text": "more not but being particularly"
+      },
+      {
+        "time": "00:25:19.600",
+        "text": "flustered that this psychopath was after"
+      },
+      {
+        "time": "00:25:21.520",
+        "text": "her children"
+      },
+      {
+        "time": "00:25:22.320",
+        "text": "yeah she's maybe she's just so in"
+      },
+      {
+        "time": "00:25:24.640",
+        "text": "knitting which"
+      },
+      {
+        "time": "00:25:25.679",
+        "text": "again there's a new hobby to add to her"
+      },
+      {
+        "time": "00:25:28.000",
+        "text": "many talents"
+      },
+      {
+        "time": "00:25:29.360",
+        "text": "i wonder what she was knitting and who"
+      },
+      {
+        "time": "00:25:30.960",
+        "text": "it was for but uh maybe she's just so"
+      },
+      {
+        "time": "00:25:33.520",
+        "text": "into the knitting that she just didn't"
+      },
+      {
+        "time": "00:25:35.039",
+        "text": "think about"
+      },
+      {
+        "time": "00:25:35.760",
+        "text": "the murder of her children oh you know"
+      },
+      {
+        "time": "00:25:38.240",
+        "text": "what ned you know what"
+      },
+      {
+        "time": "00:25:39.840",
+        "text": "he's still gonna murder the kids again"
+      },
+      {
+        "time": "00:25:42.720",
+        "text": "that would be a cause"
+      },
+      {
+        "time": "00:25:43.840",
+        "text": "cause for concern in most people there's"
+      },
+      {
+        "time": "00:25:46.720",
+        "text": "always the possibility that she just"
+      },
+      {
+        "time": "00:25:48.559",
+        "text": "yeah she just doesn't care oh good lord"
+      },
+      {
+        "time": "00:25:51.520",
+        "text": "that is a dark start to season five"
+      },
+      {
+        "time": "00:25:54.320",
+        "text": "that she's given up on her kids not just"
+      },
+      {
+        "time": "00:25:57.039",
+        "text": "giving up on them but"
+      },
+      {
+        "time": "00:25:58.480",
+        "text": "we're giving up to the extender well"
+      },
+      {
+        "time": "00:26:00.720",
+        "text": "they're old enough now if there's a"
+      },
+      {
+        "time": "00:26:02.320",
+        "text": "serial killer after them"
+      },
+      {
+        "time": "00:26:03.760",
+        "text": "if they make it good on them they make"
+      },
+      {
+        "time": "00:26:06.159",
+        "text": "they make it through this they'll be"
+      },
+      {
+        "time": "00:26:08.159",
+        "text": "they'll thank me for"
+      },
+      {
+        "time": "00:26:15.120",
+        "text": "safe from sideshow bob despite the fact"
+      },
+      {
+        "time": "00:26:18.159",
+        "text": "he's already messed them around several"
+      },
+      {
+        "time": "00:26:20.320",
+        "text": "times at this point and he's not even"
+      },
+      {
+        "time": "00:26:22.159",
+        "text": "to the worst of it yet god's outside"
+      },
+      {
+        "time": "00:26:25.440",
+        "text": "god does seem i would be more fearful of"
+      },
+      {
+        "time": "00:26:28.159",
+        "text": "god than such a bob at this point if i"
+      },
+      {
+        "time": "00:26:30.240",
+        "text": "was in the flanders family"
+      },
+      {
+        "time": "00:26:31.520",
+        "text": "anyway let's oh homer oh my homer j"
+      },
+      {
+        "time": "00:26:34.799",
+        "text": "let's take let's now take a wild"
+      },
+      {
+        "time": "00:26:38.240",
+        "text": "and wild left turn into what only can"
+      },
+      {
+        "time": "00:26:41.279",
+        "text": "only be described as nathan o'leary's"
+      },
+      {
+        "time": "00:26:43.919",
+        "text": "maddest maddest idea so far clip three"
+      },
+      {
+        "time": "00:26:47.360",
+        "text": "balls clear they're very bold nuclear"
+      },
+      {
+        "time": "00:26:49.679",
+        "text": "testing bunnies in the car park"
+      },
+      {
+        "time": "00:26:51.520",
+        "text": "there's a team of inspectors in lab"
+      },
+      {
+        "time": "00:26:54.240",
+        "text": "coats and hard hats strolling"
+      },
+      {
+        "time": "00:26:56.080",
+        "text": "led by a pouty beautiful auburn slash"
+      },
+      {
+        "time": "00:26:59.279",
+        "text": "gingery heard lady"
+      },
+      {
+        "time": "00:27:00.720",
+        "text": "tall proud firm voice she's all business"
+      },
+      {
+        "time": "00:27:04.159",
+        "text": "but it's not mod funds"
+      },
+      {
+        "time": "00:27:07.120",
+        "text": "we're from the nuclear regulatory"
+      },
+      {
+        "time": "00:27:08.640",
+        "text": "commission this is a surprise test of"
+      },
+      {
+        "time": "00:27:10.559",
+        "text": "worker competence"
+      },
+      {
+        "time": "00:27:12.400",
+        "text": "she looks a heck of a lot like mod"
+      },
+      {
+        "time": "00:27:14.559",
+        "text": "flanders the lady buzzes"
+      },
+      {
+        "time": "00:27:16.559",
+        "text": "she buzzes and she says hey hey we're"
+      },
+      {
+        "time": "00:27:19.520",
+        "text": "from the nuclear regulatory commission"
+      },
+      {
+        "time": "00:27:21.679",
+        "text": "and we're here on a secret surprise"
+      },
+      {
+        "time": "00:27:23.919",
+        "text": "mission to inspect"
+      },
+      {
+        "time": "00:27:25.360",
+        "text": "worker competence all business what's"
+      },
+      {
+        "time": "00:27:28.399",
+        "text": "going on here why have you included this"
+      },
+      {
+        "time": "00:27:30.640",
+        "text": "you sell this memory it's uh"
+      },
+      {
+        "time": "00:27:34.000",
+        "text": "i think this is a good again i don't"
+      },
+      {
+        "time": "00:27:36.159",
+        "text": "know if i'm too close to this"
+      },
+      {
+        "time": "00:27:38.000",
+        "text": "tv show now that i just recognized that"
+      },
+      {
+        "time": "00:27:40.960",
+        "text": "voice as"
+      },
+      {
+        "time": "00:27:41.919",
+        "text": "maggie ross well and hear it sounding"
+      },
+      {
+        "time": "00:27:43.919",
+        "text": "similar to mod but did you agree that"
+      },
+      {
+        "time": "00:27:46.080",
+        "text": "the voice"
+      },
+      {
+        "time": "00:27:46.799",
+        "text": "also sounds very mod like it doesn't"
+      },
+      {
+        "time": "00:27:49.760",
+        "text": "sound like helen all the way i'm"
+      },
+      {
+        "time": "00:27:51.279",
+        "text": "accepting this"
+      },
+      {
+        "time": "00:27:52.240",
+        "text": "this is this is now canon that that"
+      },
+      {
+        "time": "00:27:54.720",
+        "text": "person is"
+      },
+      {
+        "time": "00:27:55.440",
+        "text": "definitely a good man and i actually"
+      },
+      {
+        "time": "00:27:57.760",
+        "text": "went on to the north dakota i"
+      },
+      {
+        "time": "00:27:59.600",
+        "text": "actually did some research into popular"
+      },
+      {
+        "time": "00:28:01.919",
+        "text": "names now we already decided that mod"
+      },
+      {
+        "time": "00:28:04.320",
+        "text": "was born in 1954."
+      },
+      {
+        "time": "00:28:06.080",
+        "text": "i took a stab that this lady might be a"
+      },
+      {
+        "time": "00:28:08.159",
+        "text": "year or two older than more just because"
+      },
+      {
+        "time": "00:28:10.159",
+        "text": "of her poise and her confidence"
+      },
+      {
+        "time": "00:28:11.840",
+        "text": "i thought one of the most popular girls"
+      },
+      {
+        "time": "00:28:13.919",
+        "text": "names in 1952 in north dakota"
+      },
+      {
+        "time": "00:28:16.240",
+        "text": "and surprise surprise the internet"
+      },
+      {
+        "time": "00:28:18.000",
+        "text": "didn't know but they did know"
+      },
+      {
+        "time": "00:28:19.600",
+        "text": "some popular names from the early 1960s"
+      },
+      {
+        "time": "00:28:22.399",
+        "text": "so i'm going to throw these out at you"
+      },
+      {
+        "time": "00:28:24.320",
+        "text": "and you can tell me what you think this"
+      },
+      {
+        "time": "00:28:26.080",
+        "text": "lady this unnamed lady"
+      },
+      {
+        "time": "00:28:28.000",
+        "text": "now whether or not she's married now or"
+      },
+      {
+        "time": "00:28:29.600",
+        "text": "divorced she was once upon a time a good"
+      },
+      {
+        "time": "00:28:31.840",
+        "text": "was she the top names mary susan laurie"
+      },
+      {
+        "time": "00:28:36.080",
+        "text": "or some less popular names karen vicki k"
+      },
+      {
+        "time": "00:28:39.039",
+        "text": "or joni"
+      },
+      {
+        "time": "00:28:39.760",
+        "text": "was she murray goodman or susan goodman"
+      },
+      {
+        "time": "00:28:42.960",
+        "text": "i'll give you those names again i'll"
+      },
+      {
+        "time": "00:28:45.520",
+        "text": "give you those names again regardless of"
+      },
+      {
+        "time": "00:28:47.279",
+        "text": "whether you need them"
+      },
+      {
+        "time": "00:28:48.960",
+        "text": "mary mary susan laurie"
+      },
+      {
+        "time": "00:28:52.399",
+        "text": "julie karen vicky k and joanie i think"
+      },
+      {
+        "time": "00:28:55.600",
+        "text": "she's a lorry"
+      },
+      {
+        "time": "00:28:56.720",
+        "text": "a i i don't disagree with that she's a"
+      },
+      {
+        "time": "00:29:00.720",
+        "text": "goodman however however she's also"
+      },
+      {
+        "time": "00:29:04.399",
+        "text": "isn't she flawed oh so"
+      },
+      {
+        "time": "00:29:07.600",
+        "text": "we think you think maybe this is where"
+      },
+      {
+        "time": "00:29:10.240",
+        "text": "you were going with this that she"
+      },
+      {
+        "time": "00:29:12.480",
+        "text": "a.k.a flawed mandus so her real given"
+      },
+      {
+        "time": "00:29:16.799",
+        "text": "was laurie goodman however"
+      },
+      {
+        "time": "00:29:20.080",
+        "text": "she is actually not mods biological"
+      },
+      {
+        "time": "00:29:24.000",
+        "text": "evil twin but there's something in there"
+      },
+      {
+        "time": "00:29:26.240",
+        "text": "that makes her mods evil nemesis"
+      },
+      {
+        "time": "00:29:28.960",
+        "text": "twin is that where we're going oh yeah i"
+      },
+      {
+        "time": "00:29:31.039",
+        "text": "thought it was just"
+      },
+      {
+        "time": "00:29:32.399",
+        "text": "it was her sister but her sister was"
+      },
+      {
+        "time": "00:29:35.679",
+        "text": "oh yeah but but floyd mandel's is a"
+      },
+      {
+        "time": "00:29:37.520",
+        "text": "pseudonym it's not her real name"
+      },
+      {
+        "time": "00:29:39.360",
+        "text": "she took that name on when she lost her"
+      },
+      {
+        "time": "00:29:42.480",
+        "text": "in a batman batman-esque villain"
+      },
+      {
+        "time": "00:29:46.080",
+        "text": "origin story and burned half of her face"
+      },
+      {
+        "time": "00:29:49.600",
+        "text": "off and became"
+      },
+      {
+        "time": "00:29:50.880",
+        "text": "flawed manders aka laurie goodman"
+      },
+      {
+        "time": "00:29:54.880",
+        "text": "and uh i'm sure we'll be hearing a lot"
+      },
+      {
+        "time": "00:29:57.919",
+        "text": "about laurie goodman aka flord manders"
+      },
+      {
+        "time": "00:30:00.720",
+        "text": "in our"
+      },
+      {
+        "time": "00:30:01.440",
+        "text": "spectral speculations but sadly not too"
+      },
+      {
+        "time": "00:30:04.080",
+        "text": "much more in the simpsons"
+      },
+      {
+        "time": "00:30:05.600",
+        "text": "does this person ever appear again after"
+      },
+      {
+        "time": "00:30:07.520",
+        "text": "this episode no i"
+      },
+      {
+        "time": "00:30:09.039",
+        "text": "checked and the only information she"
+      },
+      {
+        "time": "00:30:12.320",
+        "text": "sort of just bundled together with the"
+      },
+      {
+        "time": "00:30:14.880",
+        "text": "and they just called the nuclear you"
+      },
+      {
+        "time": "00:30:18.159",
+        "text": "regulatory agents or something there"
+      },
+      {
+        "time": "00:30:20.880",
+        "text": "isn't any other information about them"
+      },
+      {
+        "time": "00:30:23.279",
+        "text": "so it's all speculation but it just"
+      },
+      {
+        "time": "00:30:26.080",
+        "text": "seems like an odd thing to do"
+      },
+      {
+        "time": "00:30:28.240",
+        "text": "to have because i believe i don't know"
+      },
+      {
+        "time": "00:30:30.960",
+        "text": "which way around it comes i don't know"
+      },
+      {
+        "time": "00:30:32.640",
+        "text": "if they do the voices"
+      },
+      {
+        "time": "00:30:34.720",
+        "text": "and i think they do the voices first and"
+      },
+      {
+        "time": "00:30:36.799",
+        "text": "then animate to the voices"
+      },
+      {
+        "time": "00:30:38.880",
+        "text": "so they've obviously got ms roswell"
+      },
+      {
+        "time": "00:30:42.159",
+        "text": "to do this voice and then oh"
+      },
+      {
+        "time": "00:30:45.279",
+        "text": "that's the case i don't know if that's"
+      },
+      {
+        "time": "00:30:46.960",
+        "text": "the case i don't know what stage of the"
+      },
+      {
+        "time": "00:30:50.159",
+        "text": "process whether they've got like rush"
+      },
+      {
+        "time": "00:30:53.360",
+        "text": "like whether they've got kind of like"
+      },
+      {
+        "time": "00:30:56.880",
+        "text": "animation because i know they go back"
+      },
+      {
+        "time": "00:30:58.799",
+        "text": "and they add more animation and they do"
+      },
+      {
+        "time": "00:31:00.799",
+        "text": "more voiceovers"
+      },
+      {
+        "time": "00:31:02.159",
+        "text": "but it's interesting where crosstalk"
+      },
+      {
+        "time": "00:31:04.320",
+        "text": "comes in but i don't think that they"
+      },
+      {
+        "time": "00:31:06.000",
+        "text": "just improvise a voice and then they"
+      },
+      {
+        "time": "00:31:07.919",
+        "text": "design a character around it no i don't"
+      },
+      {
+        "time": "00:31:09.760",
+        "text": "think it's that"
+      },
+      {
+        "time": "00:31:10.559",
+        "text": "free-flowing no i just thought as well a"
+      },
+      {
+        "time": "00:31:12.720",
+        "text": "little bit of storyboard"
+      },
+      {
+        "time": "00:31:14.399",
+        "text": "first so there's definitely a storyboard"
+      },
+      {
+        "time": "00:31:16.880",
+        "text": "sketched out so she would have known the"
+      },
+      {
+        "time": "00:31:19.840",
+        "text": "and she would have known this was feisty"
+      },
+      {
+        "time": "00:31:22.640",
+        "text": "but why did she decide to do more"
+      },
+      {
+        "time": "00:31:24.399",
+        "text": "flangers maybe we'll never know maybe"
+      },
+      {
+        "time": "00:31:26.559",
+        "text": "we can get maggie roswell on the show"
+      },
+      {
+        "time": "00:31:28.640",
+        "text": "one time and we can just spend the"
+      },
+      {
+        "time": "00:31:30.240",
+        "text": "entire show at asking her about"
+      },
+      {
+        "time": "00:31:32.559",
+        "text": "this the motivations behind this"
+      },
+      {
+        "time": "00:31:35.360",
+        "text": "particular character who we've come to"
+      },
+      {
+        "time": "00:31:37.600",
+        "text": "know and love as laurie goodman aka"
+      },
+      {
+        "time": "00:31:39.600",
+        "text": "flor manders it'd be quite quite"
+      },
+      {
+        "time": "00:31:41.760",
+        "text": "interesting to get the actress who plays"
+      },
+      {
+        "time": "00:31:44.399",
+        "text": "mod flanders onto this podcast and only"
+      },
+      {
+        "time": "00:31:46.960",
+        "text": "talk about"
+      },
+      {
+        "time": "00:31:47.919",
+        "text": "this character some people would say it"
+      },
+      {
+        "time": "00:31:50.080",
+        "text": "would be willfully"
+      },
+      {
+        "time": "00:31:51.600",
+        "text": "obstinate it would be um it would be the"
+      },
+      {
+        "time": "00:31:54.640",
+        "text": "kind of"
+      },
+      {
+        "time": "00:31:55.360",
+        "text": "[&nbsp;__&nbsp;] that we would pull to be honest"
+      },
+      {
+        "time": "00:31:57.919",
+        "text": "clip four mod sister aka larry goodman"
+      },
+      {
+        "time": "00:32:01.200",
+        "text": "he's in the office of mr burns and some"
+      },
+      {
+        "time": "00:32:03.440",
+        "text": "[&nbsp;__&nbsp;] has gone down i'm imagining homer"
+      },
+      {
+        "time": "00:32:05.440",
+        "text": "simpson is"
+      },
+      {
+        "time": "00:32:06.480",
+        "text": "he's involved in the nonsense that has"
+      },
+      {
+        "time": "00:32:08.960",
+        "text": "gone down"
+      },
+      {
+        "time": "00:32:09.679",
+        "text": "and mr burns is now trying to bribe them"
+      },
+      {
+        "time": "00:32:12.240",
+        "text": "with some kind of washing machine combo"
+      },
+      {
+        "time": "00:32:14.640",
+        "text": "or a mystery box and the colleague the"
+      },
+      {
+        "time": "00:32:17.679",
+        "text": "dude with the mustache the black guy he"
+      },
+      {
+        "time": "00:32:19.760",
+        "text": "almost falls for it he's leaning in"
+      },
+      {
+        "time": "00:32:22.080",
+        "text": "and then goodman steps in listen burns"
+      },
+      {
+        "time": "00:32:25.360",
+        "text": "this is serious you know"
+      },
+      {
+        "time": "00:32:28.399",
+        "text": "and we can see that goodman intensity"
+      },
+      {
+        "time": "00:32:30.640",
+        "text": "burning through"
+      },
+      {
+        "time": "00:32:31.679",
+        "text": "you can't just throw money at this"
+      },
+      {
+        "time": "00:32:33.360",
+        "text": "problem and make it go away"
+      },
+      {
+        "time": "00:32:34.880",
+        "text": "can't throw money you can't do money at"
+      },
+      {
+        "time": "00:32:37.120",
+        "text": "this problem and make it go it burns"
+      },
+      {
+        "time": "00:32:39.840",
+        "text": "now it seems very determined and she"
+      },
+      {
+        "time": "00:32:42.880",
+        "text": "does the power stands hands on the"
+      },
+      {
+        "time": "00:32:44.559",
+        "text": "tables bending over intimidating mr"
+      },
+      {
+        "time": "00:32:47.279",
+        "text": "burns in buying of course um yeah so"
+      },
+      {
+        "time": "00:32:51.120",
+        "text": "how how is she different from her sister"
+      },
+      {
+        "time": "00:32:53.360",
+        "text": "because we've seen this very"
+      },
+      {
+        "time": "00:32:54.840",
+        "text": "forceful uh lori is a very"
+      },
+      {
+        "time": "00:32:57.600",
+        "text": "forceful lady very stern we've seen that"
+      },
+      {
+        "time": "00:33:00.480",
+        "text": "in mode at times but how are the sisters"
+      },
+      {
+        "time": "00:33:02.320",
+        "text": "similar and different"
+      },
+      {
+        "time": "00:33:03.519",
+        "text": "yeah she's very you know like"
+      },
+      {
+        "time": "00:33:05.200",
+        "text": "forthcoming she's"
+      },
+      {
+        "time": "00:33:06.880",
+        "text": "she doesn't mince any words she sort of"
+      },
+      {
+        "time": "00:33:09.360",
+        "text": "i imagine"
+      },
+      {
+        "time": "00:33:10.000",
+        "text": "she took all of the"
+      },
+      {
+        "time": "00:33:13.200",
+        "text": "sort of aggression mods was the placid"
+      },
+      {
+        "time": "00:33:16.559",
+        "text": "and i think anytime god speaks up for"
+      },
+      {
+        "time": "00:33:20.000",
+        "text": "you'll have taken that from this lady"
+      },
+      {
+        "time": "00:33:22.559",
+        "text": "that's what she will have learned from"
+      },
+      {
+        "time": "00:33:24.399",
+        "text": "yeah i'm going to put a peg in that one"
+      },
+      {
+        "time": "00:33:26.880",
+        "text": "i'm going to move her over to the"
+      },
+      {
+        "time": "00:33:28.880",
+        "text": "spectral speculations and we're getting"
+      },
+      {
+        "time": "00:33:31.200",
+        "text": "a rich"
+      },
+      {
+        "time": "00:33:32.000",
+        "text": "story going on over there which is"
+      },
+      {
+        "time": "00:33:34.000",
+        "text": "beautiful now"
+      },
+      {
+        "time": "00:33:35.519",
+        "text": "clip five we're now into that snake oil"
+      },
+      {
+        "time": "00:33:38.880",
+        "text": "self-help kind of dude"
+      },
+      {
+        "time": "00:33:40.640",
+        "text": "and he's got everybody you know eyes"
+      },
+      {
+        "time": "00:33:42.640",
+        "text": "closed another one of these city hall"
+      },
+      {
+        "time": "00:33:44.720",
+        "text": "kind of meetings but this time i guess"
+      },
+      {
+        "time": "00:33:47.039",
+        "text": "you know they're doing a self-help thing"
+      },
+      {
+        "time": "00:33:50.000",
+        "text": "and um"
+      },
+      {
+        "time": "00:33:51.120",
+        "text": "he's asking them to listen to their"
+      },
+      {
+        "time": "00:33:52.640",
+        "text": "inner child be like the boy"
+      },
+      {
+        "time": "00:33:54.480",
+        "text": "which essentially means relinquish our"
+      },
+      {
+        "time": "00:33:57.600",
+        "text": "and just have i i think uh [&nbsp;__&nbsp;] goes bad"
+      },
+      {
+        "time": "00:34:00.559",
+        "text": "pretty quick once everyone starts being"
+      },
+      {
+        "time": "00:34:02.320",
+        "text": "like the boy right"
+      },
+      {
+        "time": "00:34:03.519",
+        "text": "man's on the periphery we only see half"
+      },
+      {
+        "time": "00:34:05.840",
+        "text": "of her face"
+      },
+      {
+        "time": "00:34:06.799",
+        "text": "but she's again she's part of the gang"
+      },
+      {
+        "time": "00:34:09.200",
+        "text": "she's happy to take part"
+      },
+      {
+        "time": "00:34:10.960",
+        "text": "mob rule what's going on yeah this is"
+      },
+      {
+        "time": "00:34:14.480",
+        "text": "similar to the whacking day clip this is"
+      },
+      {
+        "time": "00:34:16.480",
+        "text": "it this is it for the entire episode for"
+      },
+      {
+        "time": "00:34:18.960",
+        "text": "you don't see her you know like taking"
+      },
+      {
+        "time": "00:34:20.639",
+        "text": "part in the i can't what it's called the"
+      },
+      {
+        "time": "00:34:22.879",
+        "text": "be like boy festival whatever they do"
+      },
+      {
+        "time": "00:34:25.040",
+        "text": "we like roy um but yeah she's there for"
+      },
+      {
+        "time": "00:34:28.159",
+        "text": "the meeting and she's obviously taking"
+      },
+      {
+        "time": "00:34:30.000",
+        "text": "part so she's buying"
+      },
+      {
+        "time": "00:34:31.359",
+        "text": "she's buying what he's selling because"
+      },
+      {
+        "time": "00:34:32.960",
+        "text": "she's got her eyes to close and she's"
+      },
+      {
+        "time": "00:34:35.359",
+        "text": "doing what's asked of her and she looks"
+      },
+      {
+        "time": "00:34:38.560",
+        "text": "but again we only see half of her face"
+      },
+      {
+        "time": "00:34:41.839",
+        "text": "only see half of her face and none of"
+      },
+      {
+        "time": "00:34:44.720",
+        "text": "her mind"
+      },
+      {
+        "time": "00:34:45.760",
+        "text": "see the thing is that once again you"
+      },
+      {
+        "time": "00:34:47.760",
+        "text": "know she's happy to take part"
+      },
+      {
+        "time": "00:34:49.839",
+        "text": "and then basically she's a no show for"
+      },
+      {
+        "time": "00:34:52.320",
+        "text": "the rest of the rest of it so she's"
+      },
+      {
+        "time": "00:34:54.159",
+        "text": "she's she's she's very beginning gina"
+      },
+      {
+        "time": "00:34:56.800",
+        "text": "all on"
+      },
+      {
+        "time": "00:34:57.440",
+        "text": "and then just a no-show what is it with"
+      },
+      {
+        "time": "00:34:59.359",
+        "text": "her you know we speculated that maybe"
+      },
+      {
+        "time": "00:35:01.599",
+        "text": "she just gets home and she gets into her"
+      },
+      {
+        "time": "00:35:03.440",
+        "text": "knitting and her sketching and"
+      },
+      {
+        "time": "00:35:05.200",
+        "text": "and and doing stuff and it's just can't"
+      },
+      {
+        "time": "00:35:06.960",
+        "text": "be bothered but is it is it"
+      },
+      {
+        "time": "00:35:09.040",
+        "text": "more to it than that i think possibly"
+      },
+      {
+        "time": "00:35:12.320",
+        "text": "i'll save it for the end of the next"
+      },
+      {
+        "time": "00:35:13.680",
+        "text": "clip because it's basically the same"
+      },
+      {
+        "time": "00:35:15.760",
+        "text": "thing happens again"
+      },
+      {
+        "time": "00:35:16.960",
+        "text": "in the next appearance but in this case"
+      },
+      {
+        "time": "00:35:20.560",
+        "text": "she's just happy to be there i think so"
+      },
+      {
+        "time": "00:35:22.880",
+        "text": "in terms of here i wanted to"
+      },
+      {
+        "time": "00:35:24.640",
+        "text": "i want to ask you a little bit what you"
+      },
+      {
+        "time": "00:35:26.079",
+        "text": "thought about maude's inner child"
+      },
+      {
+        "time": "00:35:28.160",
+        "text": "so let's say she does go along with it"
+      },
+      {
+        "time": "00:35:30.000",
+        "text": "for a while and she"
+      },
+      {
+        "time": "00:35:31.280",
+        "text": "and she does bring out her inner child"
+      },
+      {
+        "time": "00:35:33.760",
+        "text": "what would we see her doing"
+      },
+      {
+        "time": "00:35:35.359",
+        "text": "um well in the scene they actually see"
+      },
+      {
+        "time": "00:35:38.320",
+        "text": "like the picture don't they have the"
+      },
+      {
+        "time": "00:35:39.760",
+        "text": "young one talking to them and i think"
+      },
+      {
+        "time": "00:35:41.359",
+        "text": "ned says something like keep up the good"
+      },
+      {
+        "time": "00:35:43.280",
+        "text": "work you're doing"
+      },
+      {
+        "time": "00:35:44.079",
+        "text": "super so i don't think mods would be far"
+      },
+      {
+        "time": "00:35:46.480",
+        "text": "off that"
+      },
+      {
+        "time": "00:35:47.280",
+        "text": "i think it would be something along the"
+      },
+      {
+        "time": "00:35:48.800",
+        "text": "lines of you know like good job mordy"
+      },
+      {
+        "time": "00:35:51.119",
+        "text": "keep it up or kill them all let god"
+      },
+      {
+        "time": "00:35:54.960",
+        "text": "yeah so it's the"
+      },
+      {
+        "time": "00:35:58.079",
+        "text": "so i imagine that she would do like"
+      },
+      {
+        "time": "00:36:00.079",
+        "text": "she'd be talking to like"
+      },
+      {
+        "time": "00:36:01.599",
+        "text": "little mud and then it would flash like"
+      },
+      {
+        "time": "00:36:03.359",
+        "text": "can you get a shining like the twins"
+      },
+      {
+        "time": "00:36:05.280",
+        "text": "just stood in the corridor with like"
+      },
+      {
+        "time": "00:36:07.040",
+        "text": "blood all over them and you flick back"
+      },
+      {
+        "time": "00:36:08.720",
+        "text": "to like the little borders so"
+      },
+      {
+        "time": "00:36:11.119",
+        "text": "um there's a dark dark undercurrent in"
+      },
+      {
+        "time": "00:36:13.440",
+        "text": "that lady that i'm hoping that will"
+      },
+      {
+        "time": "00:36:15.520",
+        "text": "will really dig into um yeah and that's"
+      },
+      {
+        "time": "00:36:18.240",
+        "text": "it there's not much more to"
+      },
+      {
+        "time": "00:36:19.520",
+        "text": "to be said about more than that one but"
+      },
+      {
+        "time": "00:36:21.119",
+        "text": "yeah you know in clip six yet another"
+      },
+      {
+        "time": "00:36:24.240",
+        "text": "springfield crisis requiring a town hall"
+      },
+      {
+        "time": "00:36:27.839",
+        "text": "diamond joe quimby banging on the"
+      },
+      {
+        "time": "00:36:30.400",
+        "text": "banging his fist and shouting people"
+      },
+      {
+        "time": "00:36:32.480",
+        "text": "people you know lords there with ned of"
+      },
+      {
+        "time": "00:36:35.839",
+        "text": "and there's a weird little elf guy that"
+      },
+      {
+        "time": "00:36:37.920",
+        "text": "i want to ask you about"
+      },
+      {
+        "time": "00:36:39.280",
+        "text": "but um a skater stands up and he makes a"
+      },
+      {
+        "time": "00:36:41.599",
+        "text": "pitch that they should legalize gambling"
+      },
+      {
+        "time": "00:36:43.520",
+        "text": "to rejuvenate their economies"
+      },
+      {
+        "time": "00:36:45.760",
+        "text": "um he's reluctant to bring it up but a"
+      },
+      {
+        "time": "00:36:47.920",
+        "text": "lot of people are very happy with it"
+      },
+      {
+        "time": "00:36:49.680",
+        "text": "you know especially selma who likes the"
+      },
+      {
+        "time": "00:36:52.079",
+        "text": "bit about gambling"
+      },
+      {
+        "time": "00:36:53.599",
+        "text": "and then the joke is that he says we"
+      },
+      {
+        "time": "00:36:55.440",
+        "text": "could use the money to"
+      },
+      {
+        "time": "00:36:56.640",
+        "text": "to fund the underfunded schools and then"
+      },
+      {
+        "time": "00:36:58.800",
+        "text": "those crickets"
+      },
+      {
+        "time": "00:37:00.000",
+        "text": "so everyone's just everyone likes the"
+      },
+      {
+        "time": "00:37:01.359",
+        "text": "idea of just bringing gambling to the"
+      },
+      {
+        "time": "00:37:03.920",
+        "text": "um maude's looking on she's blinking"
+      },
+      {
+        "time": "00:37:06.960",
+        "text": "she's listening maybe she's judging i"
+      },
+      {
+        "time": "00:37:09.359",
+        "text": "don't know um"
+      },
+      {
+        "time": "00:37:11.520",
+        "text": "ned is visibly concerned maude"
+      },
+      {
+        "time": "00:37:14.800",
+        "text": "at this point he's smiling really quite"
+      },
+      {
+        "time": "00:37:18.160",
+        "text": "happily as ned is visibly concerned"
+      },
+      {
+        "time": "00:37:21.200",
+        "text": "turns to reverend lovejoy and asking for"
+      },
+      {
+        "time": "00:37:23.280",
+        "text": "advice and a little bit of satire here"
+      },
+      {
+        "time": "00:37:26.079",
+        "text": "reverend says once something's been"
+      },
+      {
+        "time": "00:37:27.599",
+        "text": "approved by the government it's no"
+      },
+      {
+        "time": "00:37:29.040",
+        "text": "longer immoral"
+      },
+      {
+        "time": "00:37:30.480",
+        "text": "um and then burns shouts um by building"
+      },
+      {
+        "time": "00:37:33.520",
+        "text": "a casino i can tie to my stranglehold on"
+      },
+      {
+        "time": "00:37:35.599",
+        "text": "this dismal town"
+      },
+      {
+        "time": "00:37:36.960",
+        "text": "and mod surely at this point she should"
+      },
+      {
+        "time": "00:37:40.079",
+        "text": "beginning to see the true colors of mr"
+      },
+      {
+        "time": "00:37:43.119",
+        "text": "so a lot of their name yeah that's why i"
+      },
+      {
+        "time": "00:37:45.839",
+        "text": "left it on i left it the mr burns stuff"
+      },
+      {
+        "time": "00:37:48.400",
+        "text": "in so you could see that"
+      },
+      {
+        "time": "00:37:49.680",
+        "text": "that would be the next thing more to see"
+      },
+      {
+        "time": "00:37:51.440",
+        "text": "so surely at this point she must be"
+      },
+      {
+        "time": "00:37:53.359",
+        "text": "realizing that"
+      },
+      {
+        "time": "00:37:54.400",
+        "text": "maybe he's not the best guy but also um"
+      },
+      {
+        "time": "00:37:57.839",
+        "text": "yeah she seems very content with the"
+      },
+      {
+        "time": "00:38:00.079",
+        "text": "idea she's not"
+      },
+      {
+        "time": "00:38:01.599",
+        "text": "she's not against it but the last time"
+      },
+      {
+        "time": "00:38:04.400",
+        "text": "this situation"
+      },
+      {
+        "time": "00:38:05.839",
+        "text": "arose for her she was the first one to"
+      },
+      {
+        "time": "00:38:08.240",
+        "text": "stand up with a suggestion and she got"
+      },
+      {
+        "time": "00:38:10.079",
+        "text": "you know like"
+      },
+      {
+        "time": "00:38:10.720",
+        "text": "heckled by homer instantly and i had to"
+      },
+      {
+        "time": "00:38:12.800",
+        "text": "just sit back down so i imagine she's"
+      },
+      {
+        "time": "00:38:14.960",
+        "text": "you know she's not bothered anymore"
+      },
+      {
+        "time": "00:38:16.400",
+        "text": "about these meetings she's not going to"
+      },
+      {
+        "time": "00:38:18.240",
+        "text": "actively suggesting things and unless it"
+      },
+      {
+        "time": "00:38:21.200",
+        "text": "unless it really hits home she's not"
+      },
+      {
+        "time": "00:38:22.880",
+        "text": "going to be protesting it either"
+      },
+      {
+        "time": "00:38:24.560",
+        "text": "for the time being seeing the smile on"
+      },
+      {
+        "time": "00:38:26.480",
+        "text": "her face is her"
+      },
+      {
+        "time": "00:38:28.000",
+        "text": "in another place in her mind or do you"
+      },
+      {
+        "time": "00:38:30.240",
+        "text": "think she's actively thinking yeah this"
+      },
+      {
+        "time": "00:38:32.720",
+        "text": "is fun"
+      },
+      {
+        "time": "00:38:33.359",
+        "text": "this is good i think a bit of both i"
+      },
+      {
+        "time": "00:38:35.280",
+        "text": "think she's sort of half present like"
+      },
+      {
+        "time": "00:38:37.680",
+        "text": "she's she knows what they're talking"
+      },
+      {
+        "time": "00:38:39.920",
+        "text": "about but she's not thinking about the"
+      },
+      {
+        "time": "00:38:42.079",
+        "text": "kind of pros or cons of it she's just"
+      },
+      {
+        "time": "00:38:45.040",
+        "text": "hearing what's happening around her and"
+      },
+      {
+        "time": "00:38:46.880",
+        "text": "sort of"
+      },
+      {
+        "time": "00:38:47.599",
+        "text": "pleasantly smiling her way through it"
+      },
+      {
+        "time": "00:38:49.839",
+        "text": "say what you like about mud flanders"
+      },
+      {
+        "time": "00:38:51.520",
+        "text": "she's not a critical thinker"
+      },
+      {
+        "time": "00:38:53.200",
+        "text": "not again no um she doesn't go to the"
+      },
+      {
+        "time": "00:38:56.640",
+        "text": "at any point not that we see of now that"
+      },
+      {
+        "time": "00:38:59.359",
+        "text": "we see"
+      },
+      {
+        "time": "00:39:00.079",
+        "text": "maybe she goes in the middle of uh maybe"
+      },
+      {
+        "time": "00:39:02.240",
+        "text": "she goes in the middle of the night like"
+      },
+      {
+        "time": "00:39:03.680",
+        "text": "my old boss mr"
+      },
+      {
+        "time": "00:39:04.880",
+        "text": "lady love after i worked at the chinese"
+      },
+      {
+        "time": "00:39:07.040",
+        "text": "chippy and platte bridge he"
+      },
+      {
+        "time": "00:39:08.320",
+        "text": "he made me drive him to sulphur to the"
+      },
+      {
+        "time": "00:39:10.560",
+        "text": "casino in the middle of the night"
+      },
+      {
+        "time": "00:39:12.160",
+        "text": "maybe that's the kind of time that maybe"
+      },
+      {
+        "time": "00:39:14.480",
+        "text": "that's the kind of time that"
+      },
+      {
+        "time": "00:39:16.079",
+        "text": "maud the maud flanders uh hangs out in"
+      },
+      {
+        "time": "00:39:18.560",
+        "text": "the casino that's why i haven't seen it"
+      },
+      {
+        "time": "00:39:20.160",
+        "text": "because there is this thread running"
+      },
+      {
+        "time": "00:39:22.560",
+        "text": "through of the flanders and gambling"
+      },
+      {
+        "time": "00:39:24.560",
+        "text": "especially you know consistently saying"
+      },
+      {
+        "time": "00:39:26.960",
+        "text": "we have nothing to do with gambling but"
+      },
+      {
+        "time": "00:39:28.640",
+        "text": "it suggests from this"
+      },
+      {
+        "time": "00:39:29.839",
+        "text": "scene this picture that i screenshotted"
+      },
+      {
+        "time": "00:39:32.160",
+        "text": "she's very happy with the idea of"
+      },
+      {
+        "time": "00:39:33.760",
+        "text": "casinos going up in"
+      },
+      {
+        "time": "00:39:35.520",
+        "text": "in springfield in her defense she's only"
+      },
+      {
+        "time": "00:39:38.560",
+        "text": "kind of said"
+      },
+      {
+        "time": "00:39:39.680",
+        "text": "ned doesn't believe in gamble ned"
+      },
+      {
+        "time": "00:39:41.839",
+        "text": "doesn't believe in insurance he"
+      },
+      {
+        "time": "00:39:43.280",
+        "text": "considers it a form of gambling is the"
+      },
+      {
+        "time": "00:39:45.440",
+        "text": "closest we've got to her saying"
+      },
+      {
+        "time": "00:39:47.359",
+        "text": "i'd like we don't like gambling and even"
+      },
+      {
+        "time": "00:39:49.280",
+        "text": "that's about ned so she could sort of be"
+      },
+      {
+        "time": "00:39:51.440",
+        "text": "completely into herself it just doesn't"
+      },
+      {
+        "time": "00:39:53.599",
+        "text": "seem like she is"
+      },
+      {
+        "time": "00:39:54.880",
+        "text": "it's not very interesting character"
+      },
+      {
+        "time": "00:39:57.280",
+        "text": "trait for her because she's not"
+      },
+      {
+        "time": "00:39:59.359",
+        "text": "her darkness comes from other places"
+      },
+      {
+        "time": "00:40:01.040",
+        "text": "whereas marge instantly gets addicted to"
+      },
+      {
+        "time": "00:40:03.280",
+        "text": "gambling and it's sort of"
+      },
+      {
+        "time": "00:40:04.480",
+        "text": "like you know that's magic sort of dark"
+      },
+      {
+        "time": "00:40:06.800",
+        "text": "thing i don't think it's the same for"
+      },
+      {
+        "time": "00:40:08.560",
+        "text": "mod i think mods dark stuff is much"
+      },
+      {
+        "time": "00:40:10.800",
+        "text": "darker than that"
+      },
+      {
+        "time": "00:40:12.000",
+        "text": "yeah so mod would be like mod would be"
+      },
+      {
+        "time": "00:40:14.240",
+        "text": "running the gangsters"
+      },
+      {
+        "time": "00:40:16.000",
+        "text": "running the casino right that would be"
+      },
+      {
+        "time": "00:40:17.680",
+        "text": "the shake down for more you'd see she'd"
+      },
+      {
+        "time": "00:40:19.440",
+        "text": "be the shady figure"
+      },
+      {
+        "time": "00:40:20.880",
+        "text": "that's actually you know she's fat"
+      },
+      {
+        "time": "00:40:24.319",
+        "text": "she she's fine tony's silent partner as"
+      },
+      {
+        "time": "00:40:26.960",
+        "text": "we will find out in three seasons time"
+      },
+      {
+        "time": "00:40:29.599",
+        "text": "she does have some some direct"
+      },
+      {
+        "time": "00:40:32.800",
+        "text": "contact or ability to contact the yakuza"
+      },
+      {
+        "time": "00:40:36.319",
+        "text": "oh good lord"
+      },
+      {
+        "time": "00:40:37.680",
+        "text": "the springfield yakuza not even the"
+      },
+      {
+        "time": "00:40:40.400",
+        "text": "springfield yakuza just"
+      },
+      {
+        "time": "00:40:42.160",
+        "text": "the just the yakuza full-on organization"
+      },
+      {
+        "time": "00:40:45.760",
+        "text": "she has some underworld she has in the"
+      },
+      {
+        "time": "00:40:49.599",
+        "text": "some underworld connections yes oh"
+      },
+      {
+        "time": "00:40:53.200",
+        "text": "i'll mod you with the death of us all"
+      },
+      {
+        "time": "00:40:55.200",
+        "text": "and um"
+      },
+      {
+        "time": "00:40:56.319",
+        "text": "anything you want to add before we leave"
+      },
+      {
+        "time": "00:40:59.359",
+        "text": "season five episodes now these aren't"
+      },
+      {
+        "time": "00:41:01.200",
+        "text": "the only season five she pops up quite a"
+      },
+      {
+        "time": "00:41:03.200",
+        "text": "lot right"
+      },
+      {
+        "time": "00:41:03.920",
+        "text": "yeah the next one's a biggie that she's"
+      },
+      {
+        "time": "00:41:05.839",
+        "text": "in almost"
+      },
+      {
+        "time": "00:41:07.119",
+        "text": "the last half she's pretty much present"
+      },
+      {
+        "time": "00:41:09.280",
+        "text": "for quite a lot of it"
+      },
+      {
+        "time": "00:41:10.560",
+        "text": "um and yeah i think with quite a few"
+      },
+      {
+        "time": "00:41:12.240",
+        "text": "more yeah yeah these were"
+      },
+      {
+        "time": "00:41:13.599",
+        "text": "these are probably the most lackluster"
+      },
+      {
+        "time": "00:41:15.359",
+        "text": "bunch of clips we're going to look at"
+      },
+      {
+        "time": "00:41:17.359",
+        "text": "but yeah we still turn uh we still"
+      },
+      {
+        "time": "00:41:19.920",
+        "text": "turned those lemons into gold"
+      },
+      {
+        "time": "00:41:21.920",
+        "text": "didn't we homemade lemon gold homemade"
+      },
+      {
+        "time": "00:41:24.880",
+        "text": "lemon gold"
+      },
+      {
+        "time": "00:41:25.680",
+        "text": "exactly so do you want to do a spectral"
+      },
+      {
+        "time": "00:41:27.760",
+        "text": "speculations next or do you want to do"
+      },
+      {
+        "time": "00:41:29.440",
+        "text": "you want to read a page from mordelin's"
+      },
+      {
+        "time": "00:41:32.000",
+        "text": "uh we'll do the we'll speculate first"
+      },
+      {
+        "time": "00:41:35.680",
+        "text": "all right so let me give you a little"
+      },
+      {
+        "time": "00:41:37.520",
+        "text": "bit of a recap full name modeling murray"
+      },
+      {
+        "time": "00:41:39.920",
+        "text": "flanders knee goodman born fargo north"
+      },
+      {
+        "time": "00:41:42.160",
+        "text": "dakota 1954."
+      },
+      {
+        "time": "00:41:44.079",
+        "text": "we don't know how far from the center or"
+      },
+      {
+        "time": "00:41:45.920",
+        "text": "whether it was north south east west"
+      },
+      {
+        "time": "00:41:47.599",
+        "text": "maybe we'll get into that one day"
+      },
+      {
+        "time": "00:41:49.359",
+        "text": "mum marilyn goodman deceased sometime"
+      },
+      {
+        "time": "00:41:52.240",
+        "text": "between seasons eight and eleven father"
+      },
+      {
+        "time": "00:41:54.480",
+        "text": "francis estranged still alive not sure"
+      },
+      {
+        "time": "00:41:58.240",
+        "text": "after an immaculate conception and or"
+      },
+      {
+        "time": "00:42:00.000",
+        "text": "miracle birth mod's parents were led to"
+      },
+      {
+        "time": "00:42:01.920",
+        "text": "religion maude was raised in a farming"
+      },
+      {
+        "time": "00:42:03.760",
+        "text": "community near pretty but small house"
+      },
+      {
+        "time": "00:42:05.599",
+        "text": "just like said fargo"
+      },
+      {
+        "time": "00:42:07.040",
+        "text": "strict upbringing with no tv but she"
+      },
+      {
+        "time": "00:42:09.040",
+        "text": "watched tv at the house of her best"
+      },
+      {
+        "time": "00:42:10.880",
+        "text": "friend janice hubla"
+      },
+      {
+        "time": "00:42:12.319",
+        "text": "a team lord at age 15 love jesus and"
+      },
+      {
+        "time": "00:42:15.839",
+        "text": "praised him by"
+      },
+      {
+        "time": "00:42:16.800",
+        "text": "decorating her garden with"
+      },
+      {
+        "time": "00:42:18.280",
+        "text": "crucifix-themed wind chimes"
+      },
+      {
+        "time": "00:42:20.319",
+        "text": "she left home in 1974 age 19 and married"
+      },
+      {
+        "time": "00:42:23.839",
+        "text": "ned flanders age 35"
+      },
+      {
+        "time": "00:42:25.680",
+        "text": "her dad francis thought ned was an old"
+      },
+      {
+        "time": "00:42:27.359",
+        "text": "slime ball and to this day has not made"
+      },
+      {
+        "time": "00:42:29.280",
+        "text": "up with her that is why he did not"
+      },
+      {
+        "time": "00:42:30.800",
+        "text": "attend her funeral"
+      },
+      {
+        "time": "00:42:31.839",
+        "text": "father saw the dark side they moved into"
+      },
+      {
+        "time": "00:42:33.839",
+        "text": "the house and evergreen terrorists in"
+      },
+      {
+        "time": "00:42:35.400",
+        "text": "mid-1974 which they bought from the pass"
+      },
+      {
+        "time": "00:42:37.440",
+        "text": "to jasper for a low price"
+      },
+      {
+        "time": "00:42:39.200",
+        "text": "maternal grandparents magdalena mitchell"
+      },
+      {
+        "time": "00:42:41.440",
+        "text": "turnbull of native american descent from"
+      },
+      {
+        "time": "00:42:43.520",
+        "text": "a small"
+      },
+      {
+        "time": "00:42:44.000",
+        "text": "logging town in washington state"
+      },
+      {
+        "time": "00:42:46.240",
+        "text": "magdalena was missing a leg but somehow"
+      },
+      {
+        "time": "00:42:48.400",
+        "text": "grew three"
+      },
+      {
+        "time": "00:42:49.119",
+        "text": "mitchell lost an arm marilyn maude's"
+      },
+      {
+        "time": "00:42:51.680",
+        "text": "mother had seven brothers including rex"
+      },
+      {
+        "time": "00:42:53.599",
+        "text": "and some sisters"
+      },
+      {
+        "time": "00:42:55.280",
+        "text": "unknown number marilyn acted as her"
+      },
+      {
+        "time": "00:42:58.400",
+        "text": "mom's leg for the first seven years of"
+      },
+      {
+        "time": "00:43:00.960",
+        "text": "her life"
+      },
+      {
+        "time": "00:43:02.000",
+        "text": "uh tied together with thorny vines now"
+      },
+      {
+        "time": "00:43:04.240",
+        "text": "those missing years the modsink years"
+      },
+      {
+        "time": "00:43:06.800",
+        "text": "1954 to 1973 we know very little about"
+      },
+      {
+        "time": "00:43:10.079",
+        "text": "she was growing up 1973 to 2000"
+      },
+      {
+        "time": "00:43:13.040",
+        "text": "absolutely missing here's my"
+      },
+      {
+        "time": "00:43:15.119",
+        "text": "here this is what we know so far nathan"
+      },
+      {
+        "time": "00:43:17.680",
+        "text": "it's spotty at best but it's more than"
+      },
+      {
+        "time": "00:43:19.440",
+        "text": "we had when we started"
+      },
+      {
+        "time": "00:43:20.800",
+        "text": "yeah i'd like you to either i'm going to"
+      },
+      {
+        "time": "00:43:23.359",
+        "text": "give you"
+      },
+      {
+        "time": "00:43:23.839",
+        "text": "three three choices first european trip"
+      },
+      {
+        "time": "00:43:26.960",
+        "text": "for maude a memory a precious memory of"
+      },
+      {
+        "time": "00:43:30.240",
+        "text": "time with her sister laurie goodman"
+      },
+      {
+        "time": "00:43:32.240",
+        "text": "before whatever horrific"
+      },
+      {
+        "time": "00:43:33.920",
+        "text": "fate befell her or her best ever"
+      },
+      {
+        "time": "00:43:37.119",
+        "text": "um i'm gonna throw i'm going to put two"
+      },
+      {
+        "time": "00:43:39.920",
+        "text": "and three together"
+      },
+      {
+        "time": "00:43:41.119",
+        "text": "our friends say that maude we might as"
+      },
+      {
+        "time": "00:43:43.520",
+        "text": "well stick with the theme while we saw"
+      },
+      {
+        "time": "00:43:45.599",
+        "text": "laurie goodwin for the only time in the"
+      },
+      {
+        "time": "00:43:47.440",
+        "text": "simpsons too um"
+      },
+      {
+        "time": "00:43:48.960",
+        "text": "i think they got on just fine until"
+      },
+      {
+        "time": "00:43:51.280",
+        "text": "maybe like"
+      },
+      {
+        "time": "00:43:52.160",
+        "text": "we're gonna say yeah i'm going to agree"
+      },
+      {
+        "time": "00:43:53.920",
+        "text": "that it's like a bat and lisa think that"
+      },
+      {
+        "time": "00:43:56.640",
+        "text": "laurie is two years older than mod so"
+      },
+      {
+        "time": "00:43:59.839",
+        "text": "she's got the big sister the vibe going"
+      },
+      {
+        "time": "00:44:03.200",
+        "text": "um i imagine they got on just fine until"
+      },
+      {
+        "time": "00:44:05.920",
+        "text": "maybe like 12"
+      },
+      {
+        "time": "00:44:07.359",
+        "text": "and then they you know they were they"
+      },
+      {
+        "time": "00:44:09.760",
+        "text": "just didn't"
+      },
+      {
+        "time": "00:44:10.640",
+        "text": "get on for a while they didn't see eye"
+      },
+      {
+        "time": "00:44:12.560",
+        "text": "to eye but eventually"
+      },
+      {
+        "time": "00:44:14.480",
+        "text": "at 23 they came back laurie attended"
+      },
+      {
+        "time": "00:44:18.400",
+        "text": "modern ned's wedding which started"
+      },
+      {
+        "time": "00:44:21.520",
+        "text": "building the uh relationship back up and"
+      },
+      {
+        "time": "00:44:25.119",
+        "text": "i think that at some point laurier paid"
+      },
+      {
+        "time": "00:44:28.000",
+        "text": "a visit"
+      },
+      {
+        "time": "00:44:29.040",
+        "text": "maybe this we're gonna say yeah on this"
+      },
+      {
+        "time": "00:44:31.359",
+        "text": "day that"
+      },
+      {
+        "time": "00:44:32.560",
+        "text": "she popped in to do the nuclear stuff"
+      },
+      {
+        "time": "00:44:35.280",
+        "text": "she afterwards"
+      },
+      {
+        "time": "00:44:36.720",
+        "text": "had dinner at the flanders house if you"
+      },
+      {
+        "time": "00:44:38.720",
+        "text": "had to ever tell you my sister lives in"
+      },
+      {
+        "time": "00:44:41.359",
+        "text": "let's call round surprise visit hey sis"
+      },
+      {
+        "time": "00:44:44.160",
+        "text": "that's great"
+      },
+      {
+        "time": "00:44:45.359",
+        "text": "um but also i'm your evil twin and i'm"
+      },
+      {
+        "time": "00:44:47.760",
+        "text": "here to kill you yeah"
+      },
+      {
+        "time": "00:44:48.880",
+        "text": "yeah but they put that to us the side"
+      },
+      {
+        "time": "00:44:51.280",
+        "text": "for now"
+      },
+      {
+        "time": "00:44:51.920",
+        "text": "but something happens between them"
+      },
+      {
+        "time": "00:44:54.079",
+        "text": "between this point"
+      },
+      {
+        "time": "00:44:55.200",
+        "text": "and maude's death because she's not a"
+      },
+      {
+        "time": "00:44:57.280",
+        "text": "funeral but for now they're okay"
+      },
+      {
+        "time": "00:44:59.119",
+        "text": "and uh maude feels the pressure of a big"
+      },
+      {
+        "time": "00:45:01.680",
+        "text": "sister visiting"
+      },
+      {
+        "time": "00:45:03.200",
+        "text": "so she knows that she has to make a damn"
+      },
+      {
+        "time": "00:45:05.359",
+        "text": "good club sandwich"
+      },
+      {
+        "time": "00:45:06.960",
+        "text": "and the pressure combined with"
+      },
+      {
+        "time": "00:45:10.640",
+        "text": "some kind of moxie and a special kind of"
+      },
+      {
+        "time": "00:45:14.400",
+        "text": "bread that she found"
+      },
+      {
+        "time": "00:45:15.680",
+        "text": "in this in the bin makes the uh the best"
+      },
+      {
+        "time": "00:45:18.960",
+        "text": "sandwiches that she's ever made"
+      },
+      {
+        "time": "00:45:20.800",
+        "text": "for her sister's visit i gotta say i"
+      },
+      {
+        "time": "00:45:23.359",
+        "text": "don't think maude's getting her bread"
+      },
+      {
+        "time": "00:45:24.880",
+        "text": "out of the bin"
+      },
+      {
+        "time": "00:45:25.520",
+        "text": "unless it's a bread bin well not usually"
+      },
+      {
+        "time": "00:45:27.839",
+        "text": "that's what it was it was a bread bin"
+      },
+      {
+        "time": "00:45:30.240",
+        "text": "what what maybe one maybe one day we'll"
+      },
+      {
+        "time": "00:45:32.800",
+        "text": "be able to dig into a little bit as to"
+      },
+      {
+        "time": "00:45:34.800",
+        "text": "what led her to go into the garbage to"
+      },
+      {
+        "time": "00:45:37.119",
+        "text": "get bread out"
+      },
+      {
+        "time": "00:45:38.480",
+        "text": "um you've seen that seinfeld episode"
+      },
+      {
+        "time": "00:45:41.119",
+        "text": "where george eats that cake from the bin"
+      },
+      {
+        "time": "00:45:43.040",
+        "text": "maybe that's a great episode um maybe"
+      },
+      {
+        "time": "00:45:45.760",
+        "text": "it's as funny as that i don't know"
+      },
+      {
+        "time": "00:45:47.440",
+        "text": "i wha there's no time for this today"
+      },
+      {
+        "time": "00:45:49.920",
+        "text": "because i think you did a good job there"
+      },
+      {
+        "time": "00:45:51.440",
+        "text": "of explaining"
+      },
+      {
+        "time": "00:45:52.400",
+        "text": "at least setting up some things that we"
+      },
+      {
+        "time": "00:45:54.240",
+        "text": "can dig back into later"
+      },
+      {
+        "time": "00:45:55.920",
+        "text": "but i think we're missing something from"
+      },
+      {
+        "time": "00:45:58.640",
+        "text": "laurie because"
+      },
+      {
+        "time": "00:45:59.440",
+        "text": "laurie aka maude flanders"
+      },
+      {
+        "time": "00:46:07.440",
+        "text": "there was a good chunk of time worth did"
+      },
+      {
+        "time": "00:46:09.520",
+        "text": "you mean terry"
+      },
+      {
+        "time": "00:46:11.280",
+        "text": "did you mean flawed bandits"
+      },
+      {
+        "time": "00:46:15.280",
+        "text": "goodman aka flawed mandus something"
+      },
+      {
+        "time": "00:46:19.440",
+        "text": "there's there's some bad stuff in there"
+      },
+      {
+        "time": "00:46:21.359",
+        "text": "that we're going to have to get to the"
+      },
+      {
+        "time": "00:46:22.400",
+        "text": "bottom of some point"
+      },
+      {
+        "time": "00:46:23.520",
+        "text": "but that's not for today for today just"
+      },
+      {
+        "time": "00:46:26.319",
+        "text": "before we go into mods diary i'm going"
+      },
+      {
+        "time": "00:46:28.240",
+        "text": "to read you a couple of letters"
+      },
+      {
+        "time": "00:46:29.760",
+        "text": "now you know our biggest online troll"
+      },
+      {
+        "time": "00:46:33.200",
+        "text": "f he's been on a bit of a journey of his"
+      },
+      {
+        "time": "00:46:35.599",
+        "text": "own and he"
+      },
+      {
+        "time": "00:46:36.720",
+        "text": "i wouldn't describe him as maud's"
+      },
+      {
+        "time": "00:46:38.160",
+        "text": "biggest fan he still says"
+      },
+      {
+        "time": "00:46:40.240",
+        "text": "he's still incredibly abusive in his"
+      },
+      {
+        "time": "00:46:42.160",
+        "text": "youtube comments about our"
+      },
+      {
+        "time": "00:46:44.079",
+        "text": "about what we're doing and he spent"
+      },
+      {
+        "time": "00:46:45.680",
+        "text": "seems spent a lot of time"
+      },
+      {
+        "time": "00:46:47.599",
+        "text": "investigating those i don't i don't know"
+      },
+      {
+        "time": "00:46:50.240",
+        "text": "who he is but he's written a poem"
+      },
+      {
+        "time": "00:46:51.920",
+        "text": "so he said like i have written you a"
+      },
+      {
+        "time": "00:46:54.960",
+        "text": "about your [&nbsp;__&nbsp;] podcast here it is"
+      },
+      {
+        "time": "00:46:58.720",
+        "text": "it's called maude's biggest effing fan"
+      },
+      {
+        "time": "00:47:01.920",
+        "text": "ah it's mad stuff big effing menke"
+      },
+      {
+        "time": "00:47:05.440",
+        "text": "you blow my head pie and chips and i'll"
+      },
+      {
+        "time": "00:47:08.240",
+        "text": "have your creme chug chug"
+      },
+      {
+        "time": "00:47:10.079",
+        "text": "modcast proper shite you could bunch of"
+      },
+      {
+        "time": "00:47:13.520",
+        "text": "pretend that they even know what she"
+      },
+      {
+        "time": "00:47:15.119",
+        "text": "does she's dead and a cartoon"
+      },
+      {
+        "time": "00:47:17.520",
+        "text": "do something else man get a [&nbsp;__&nbsp;] job"
+      },
+      {
+        "time": "00:47:20.319",
+        "text": "or a hobby or something made"
+      },
+      {
+        "time": "00:47:22.160",
+        "text": "chuff chuff um a lot of passion there"
+      },
+      {
+        "time": "00:47:25.040",
+        "text": "from grazeff"
+      },
+      {
+        "time": "00:47:26.319",
+        "text": "um i like that he's channeling that"
+      },
+      {
+        "time": "00:47:29.680",
+        "text": "not just into abusive youtube comments"
+      },
+      {
+        "time": "00:47:32.079",
+        "text": "but now there's a little bit of a"
+      },
+      {
+        "time": "00:47:34.319",
+        "text": "illiterate vibe going on there i could"
+      },
+      {
+        "time": "00:47:36.960",
+        "text": "feel a little bit of a john cooper clark"
+      },
+      {
+        "time": "00:47:39.200",
+        "text": "vibe even there or maybe a little bit of"
+      },
+      {
+        "time": "00:47:42.400",
+        "text": "what do you make of of that he's"
+      },
+      {
+        "time": "00:47:44.880",
+        "text": "definitely got some"
+      },
+      {
+        "time": "00:47:46.319",
+        "text": "creative rage to expel go and be"
+      },
+      {
+        "time": "00:47:49.520",
+        "text": "an angry young man graz f go do it"
+      },
+      {
+        "time": "00:47:52.559",
+        "text": "i think he's still quite novice at the"
+      },
+      {
+        "time": "00:47:56.000",
+        "text": "poetry thing because it just sounded"
+      },
+      {
+        "time": "00:47:58.480",
+        "text": "like a string of insults"
+      },
+      {
+        "time": "00:48:00.559",
+        "text": "with no uh no real structure or uh"
+      },
+      {
+        "time": "00:48:03.839",
+        "text": "meaning who am i to know i'm not a"
+      },
+      {
+        "time": "00:48:06.160",
+        "text": "literacy professor maybe it's brilliant"
+      },
+      {
+        "time": "00:48:08.640",
+        "text": "yeah definitely got rage though uh"
+      },
+      {
+        "time": "00:48:11.599",
+        "text": "question from our"
+      },
+      {
+        "time": "00:48:12.960",
+        "text": "fan rodney gruffther what's maude's"
+      },
+      {
+        "time": "00:48:15.760",
+        "text": "favorite ethnic dish"
+      },
+      {
+        "time": "00:48:17.440",
+        "text": "i don't think she messes with that kind"
+      },
+      {
+        "time": "00:48:19.119",
+        "text": "of stuff not even the odd falafel"
+      },
+      {
+        "time": "00:48:21.599",
+        "text": "no and i can i can back that up for you"
+      },
+      {
+        "time": "00:48:25.359",
+        "text": "all right when the peter run"
+      },
+      {
+        "time": "00:48:28.400",
+        "text": "when the investor x needs something to"
+      },
+      {
+        "time": "00:48:30.400",
+        "text": "invest in"
+      },
+      {
+        "time": "00:48:31.599",
+        "text": "they pay a visit to peter van"
+      },
+      {
+        "time": "00:48:35.359",
+        "text": "and maude asks what's tahini"
+      },
+      {
+        "time": "00:48:38.559",
+        "text": "which implies that she has a lack of"
+      },
+      {
+        "time": "00:48:40.480",
+        "text": "knowledge maybe it's just specifically"
+      },
+      {
+        "time": "00:48:42.000",
+        "text": "this sort of food like the peters and"
+      },
+      {
+        "time": "00:48:43.920",
+        "text": "stuff but"
+      },
+      {
+        "time": "00:48:45.119",
+        "text": "she then buys it for the first time and"
+      },
+      {
+        "time": "00:48:48.079",
+        "text": "she's kind of into it"
+      },
+      {
+        "time": "00:48:49.359",
+        "text": "but i imagine before this point um a lot"
+      },
+      {
+        "time": "00:48:52.480",
+        "text": "of the meals were"
+      },
+      {
+        "time": "00:48:53.920",
+        "text": "you know like fish and bread i imagine"
+      },
+      {
+        "time": "00:48:56.480",
+        "text": "the most effort"
+      },
+      {
+        "time": "00:48:57.520",
+        "text": "you've got is some kind of alaskan"
+      },
+      {
+        "time": "00:48:59.680",
+        "text": "salmon i"
+      },
+      {
+        "time": "00:49:00.640",
+        "text": "i don't doubt you to be honest i think"
+      },
+      {
+        "time": "00:49:02.319",
+        "text": "the rest of the world is a closed book"
+      },
+      {
+        "time": "00:49:03.920",
+        "text": "for maude flanders but"
+      },
+      {
+        "time": "00:49:05.200",
+        "text": "who knows she's a mysterious type tahini"
+      },
+      {
+        "time": "00:49:08.400",
+        "text": "i have to be i have to admit i was i was"
+      },
+      {
+        "time": "00:49:10.720",
+        "text": "probably moored's edge before i found"
+      },
+      {
+        "time": "00:49:12.480",
+        "text": "out what tahini was"
+      },
+      {
+        "time": "00:49:13.920",
+        "text": "and i think me and maud share a lot in"
+      },
+      {
+        "time": "00:49:16.960",
+        "text": "ignorance of the cuisine"
+      },
+      {
+        "time": "00:49:20.000",
+        "text": "i still don't know what it is isn't it"
+      },
+      {
+        "time": "00:49:22.640",
+        "text": "isn't it"
+      },
+      {
+        "time": "00:49:23.200",
+        "text": "sesame paste isn't tahini sesame paste"
+      },
+      {
+        "time": "00:49:26.319",
+        "text": "or is that the other one"
+      },
+      {
+        "time": "00:49:27.440",
+        "text": "i know okay i think they answered in the"
+      },
+      {
+        "time": "00:49:29.359",
+        "text": "episode as well which is"
+      },
+      {
+        "time": "00:49:30.880",
+        "text": "i can remember her stating her part but"
+      },
+      {
+        "time": "00:49:33.599",
+        "text": "any other lines don't"
+      },
+      {
+        "time": "00:49:35.440",
+        "text": "stay in the old brain yeah it's it's a"
+      },
+      {
+        "time": "00:49:37.920",
+        "text": "condiment made from toasted"
+      },
+      {
+        "time": "00:49:40.400",
+        "text": "sesame many ingredients in hummus or"
+      },
+      {
+        "time": "00:49:52.640",
+        "text": "caucasus as well as parts of north"
+      },
+      {
+        "time": "00:49:55.280",
+        "text": "a long long way from springfield or"
+      },
+      {
+        "time": "00:49:57.599",
+        "text": "fargo north dakota nathan we're gonna"
+      },
+      {
+        "time": "00:49:59.520",
+        "text": "have to wrap this bad boy up real soon"
+      },
+      {
+        "time": "00:50:02.000",
+        "text": "we've got a couple of minutes if you"
+      },
+      {
+        "time": "00:50:03.440",
+        "text": "want to throw us a page or two from mods"
+      },
+      {
+        "time": "00:50:05.760",
+        "text": "diary we've been tempting it for the"
+      },
+      {
+        "time": "00:50:07.520",
+        "text": "whole episode and i know people are"
+      },
+      {
+        "time": "00:50:09.520",
+        "text": "on it you got a page there ready to go"
+      },
+      {
+        "time": "00:50:12.640",
+        "text": "yeah it's from it's from the day that"
+      },
+      {
+        "time": "00:50:15.200",
+        "text": "she died"
+      },
+      {
+        "time": "00:50:16.000",
+        "text": "good lord from the morning simply says"
+      },
+      {
+        "time": "00:50:19.680",
+        "text": "this is the last page of the diary well"
+      },
+      {
+        "time": "00:50:21.839",
+        "text": "that's good timing"
+      },
+      {
+        "time": "00:50:23.280",
+        "text": "that's good time it's not it's the"
+      },
+      {
+        "time": "00:50:25.440",
+        "text": "penultimate page of the day"
+      },
+      {
+        "time": "00:50:27.119",
+        "text": "and it says um good morning good morning"
+      },
+      {
+        "time": "00:50:30.160",
+        "text": "me and ned have just had a falling out i"
+      },
+      {
+        "time": "00:50:32.640",
+        "text": "asked him"
+      },
+      {
+        "time": "00:50:33.359",
+        "text": "to uh if he was going to use the"
+      },
+      {
+        "time": "00:50:36.319",
+        "text": "monogram towels would he use the nf"
+      },
+      {
+        "time": "00:50:38.880",
+        "text": "towel and not the mf and he"
+      },
+      {
+        "time": "00:50:41.920",
+        "text": "he retorted something says something"
+      },
+      {
+        "time": "00:50:44.720",
+        "text": "shitty i can't remember like"
+      },
+      {
+        "time": "00:50:47.280",
+        "text": "i don't care i don't care mod i don't"
+      },
+      {
+        "time": "00:50:50.480",
+        "text": "did leaker"
+      },
+      {
+        "time": "00:50:51.680",
+        "text": "so that wraps me up but i don't have"
+      },
+      {
+        "time": "00:50:54.480",
+        "text": "time for it right now"
+      },
+      {
+        "time": "00:50:55.599",
+        "text": "because i have to get ready because"
+      },
+      {
+        "time": "00:50:57.119",
+        "text": "we're going to the grand"
+      },
+      {
+        "time": "00:50:59.040",
+        "text": "springfield race course to watch some"
+      },
+      {
+        "time": "00:51:02.319",
+        "text": "despite none of our interest in it uh"
+      },
+      {
+        "time": "00:51:05.359",
+        "text": "todd todd wants to see what it's all"
+      },
+      {
+        "time": "00:51:07.280",
+        "text": "about so we said yes"
+      },
+      {
+        "time": "00:51:09.359",
+        "text": "and we bought tickets for the back bro"
+      },
+      {
+        "time": "00:51:11.440",
+        "text": "we wanted to set the back"
+      },
+      {
+        "time": "00:51:12.880",
+        "text": "so we could look at the poor people and"
+      },
+      {
+        "time": "00:51:15.680",
+        "text": "i feel safer at the back"
+      },
+      {
+        "time": "00:51:17.520",
+        "text": "because i feel closer to god today is"
+      },
+      {
+        "time": "00:51:19.920",
+        "text": "going to be a good day"
+      },
+      {
+        "time": "00:51:21.680",
+        "text": "it was a good day it was a good day"
+      },
+      {
+        "time": "00:51:25.280",
+        "text": "it was a good day my goodness not only"
+      },
+      {
+        "time": "00:51:28.480",
+        "text": "did she drop the s bomb in the middle of"
+      },
+      {
+        "time": "00:51:31.040",
+        "text": "very out of character but also we"
+      },
+      {
+        "time": "00:51:34.400",
+        "text": "we've discovered that they were just"
+      },
+      {
+        "time": "00:51:36.640",
+        "text": "putting on smiles for the kids at that"
+      },
+      {
+        "time": "00:51:38.319",
+        "text": "point they had an unresolved issue"
+      },
+      {
+        "time": "00:51:40.559",
+        "text": "regarding these monogrammed towels and"
+      },
+      {
+        "time": "00:51:43.599",
+        "text": "i think maybe more buying the the hot"
+      },
+      {
+        "time": "00:51:46.640",
+        "text": "dogs maybe meant that"
+      },
+      {
+        "time": "00:51:48.480",
+        "text": "it was just a storm in a teacup and"
+      },
+      {
+        "time": "00:51:50.400",
+        "text": "maybe maybe they"
+      },
+      {
+        "time": "00:51:52.160",
+        "text": "she didn't end her life in uh"
+      },
+      {
+        "time": "00:51:55.520",
+        "text": "hating hating her beloved like to think"
+      },
+      {
+        "time": "00:51:58.960",
+        "text": "that wasn't the case but who knows"
+      },
+      {
+        "time": "00:52:01.200",
+        "text": "maybe the last page of the diary uh will"
+      },
+      {
+        "time": "00:52:03.920",
+        "text": "give us more info if we ever if we ever"
+      },
+      {
+        "time": "00:52:05.920",
+        "text": "get to but i don't know if we have"
+      },
+      {
+        "time": "00:52:07.359",
+        "text": "so any comments on that page of the"
+      },
+      {
+        "time": "00:52:09.839",
+        "text": "diary than anything"
+      },
+      {
+        "time": "00:52:10.960",
+        "text": "that that you just read that are that"
+      },
+      {
+        "time": "00:52:13.359",
+        "text": "exists in a book in your hand that you"
+      },
+      {
+        "time": "00:52:15.200",
+        "text": "just read"
+      },
+      {
+        "time": "00:52:15.839",
+        "text": "out from um no i had one more comment"
+      },
+      {
+        "time": "00:52:19.599",
+        "text": "though about food"
+      },
+      {
+        "time": "00:52:20.880",
+        "text": "i believe the only thing maude might"
+      },
+      {
+        "time": "00:52:23.520",
+        "text": "have eaten"
+      },
+      {
+        "time": "00:52:24.160",
+        "text": "is the fictional food garmin bossier"
+      },
+      {
+        "time": "00:52:27.280",
+        "text": "which is a type of cream corn but is"
+      },
+      {
+        "time": "00:52:30.480",
+        "text": "human souls that originated in"
+      },
+      {
+        "time": "00:52:33.520",
+        "text": "a small logging village in washington"
+      },
+      {
+        "time": "00:52:36.800",
+        "text": "uh not dc washington state so i imagine"
+      },
+      {
+        "time": "00:52:40.319",
+        "text": "at the point magdalena has whipped up"
+      },
+      {
+        "time": "00:52:42.559",
+        "text": "some garmin belgia for more to eat"
+      },
+      {
+        "time": "00:52:45.440",
+        "text": "good lord is that did you just invent"
+      },
+      {
+        "time": "00:52:47.280",
+        "text": "the the food gum and boys or is this"
+      },
+      {
+        "time": "00:52:49.920",
+        "text": "was this from this is from twin peaks"
+      },
+      {
+        "time": "00:52:51.920",
+        "text": "right that's a twin peaks reference"
+      },
+      {
+        "time": "00:52:54.160",
+        "text": "yes fictional kind of cream corn that"
+      },
+      {
+        "time": "00:52:58.000",
+        "text": "is also the human soul i think oh mr"
+      },
+      {
+        "time": "00:53:01.839",
+        "text": "love you love your love you love you"
+      },
+      {
+        "time": "00:53:04.000",
+        "text": "time for a song who's starting"
+      },
+      {
+        "time": "00:53:06.000",
+        "text": "garmin bonjour uh kruger hands say your"
+      },
+      {
+        "time": "00:53:10.480",
+        "text": "prayers little simpson"
+      },
+      {
+        "time": "00:53:12.079",
+        "text": "rod flanders todd flanders not on the"
+      },
+      {
+        "time": "00:53:15.599",
+        "text": "lemony tall glasses lemon slices squeeze"
+      },
+      {
+        "time": "00:53:19.520",
+        "text": "lemons in the famous lemon tree kruger"
+      },
+      {
+        "time": "00:53:23.359",
+        "text": "as much fun as blinking through church"
+      },
+      {
+        "time": "00:53:27.040",
+        "text": "the box the box the box"
+      },
+      {
+        "time": "00:53:32.160",
+        "text": "oh i'm knitting a little blue thing for"
+      },
+      {
+        "time": "00:53:35.040",
+        "text": "the baby of a friend"
+      },
+      {
+        "time": "00:53:37.119",
+        "text": "maud's inner child my inner child she"
+      },
+      {
+        "time": "00:53:40.000",
+        "text": "thinks i'm okay"
+      },
+      {
+        "time": "00:53:41.200",
+        "text": "but she gotta hat [&nbsp;__&nbsp;] behind her back"
+      },
+      {
+        "time": "00:53:43.839",
+        "text": "be like roy"
+      },
+      {
+        "time": "00:53:44.960",
+        "text": "larry good man larry good man"
+      },
+      {
+        "time": "00:53:48.240",
+        "text": "laurie good man larry good man"
+      },
+      {
+        "time": "00:53:51.599",
+        "text": "brad goodman oh oh"
+      },
+      {
+        "time": "00:53:56.559",
+        "text": "a week too early a week too late the"
+      },
+      {
+        "time": "00:53:58.960",
+        "text": "good man integrity"
+      },
+      {
+        "time": "00:54:03.280",
+        "text": "foot lungs foot lungs foot lungs foot"
+      },
+      {
+        "time": "00:54:06.240",
+        "text": "long footlongs"
+      },
+      {
+        "time": "00:54:08.240",
+        "text": "damn joe ignoring the mod"
+      },
+      {
+        "time": "00:54:11.760",
+        "text": "she's smiling at gambling opportunity"
+      },
+      {
+        "time": "00:54:21.280",
+        "text": "casino stranglehold"
+      },
+      {
+        "time": "00:54:24.800",
+        "text": "from lord yakuza links"
+      },
+      {
+        "time": "00:54:28.240",
+        "text": "nacho natural mom yakuza lakes gamma"
+      }
+    ]
   }
 }
