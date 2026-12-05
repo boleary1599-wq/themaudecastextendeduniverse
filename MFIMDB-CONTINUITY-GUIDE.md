@@ -270,3 +270,8 @@ Prior Pages run 47360918421 completed success. S3 TOC confirms EP22–32; later 
 
 ## Micro-batch 20 — death and resurrection continuity (5 December 2026)
 Prior deployment 47361689263 success. S9 death roster and S8/S9 robot-body rosters cross-referenced against nine records: Jagger, Don Zebra, Barker, Roboticore, Tobybuster, Space Jesus, Arthur, Shookvlogs and Isabella. Ejection/explosion sequence unresolved; original Jeff distinguished from Clone 2; Natalie incarnations kept distinct; robotic mechanism not inferred. S9 source https://drive.google.com/file/d/1MhXZ_rs4RciEgCkZOrIL1OM1_jvzCkSW/view. 60/65 coverage unchanged. Latest deployment/browser QA pending. Next consolidate remaining roster fates and public evidence presentation.
+
+
+## S2 E1 transcript checkpoint — 6 December 2026
+
+Archive episode 11, Maude’s Inner Child: original VTT recovered from transcripts/Maudecast_S02E01.en.vtt. Working extraction saved as transcripts/Maudecast_S02E01.working.md (1,609 fragments, five-minute checkpoints; commit f13ab7f5a48ef439850c0c38ba92d291646ee7fb). Read-back verified. This is not the final transcript: rolling-caption overlap, punctuation, canon spelling, named speaker turns and completeness require review. Episode-011.html remains in preparation; editorial sections not populated. Next: edit working extraction into named dialogue, then complete editorial sections. S2 E2 audio workflow remains outstanding.
