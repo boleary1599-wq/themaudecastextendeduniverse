@@ -428,3 +428,6 @@ Mac terminal confirms `yt-dlp -x --audio-format mp3 -o "Maudecast_S02E02.%(ext)s
 
 ### S02E02 diarization initialization — blocked
 Uploaded MP3 verified with ffprobe: 2949.072 seconds, 32509821 bytes. Raw VTT and normalized TXT/JSON present. Pyannote.audio installed; Pipeline.from_pretrained('pyannote/speaker-diarization-3.1') attempted but failed fetching config.yaml from Hugging Face due to DNS/network failure. No cached model established. No diarization or named attribution verified. Next test locally accessible pretrained model or Mac-based diarization; avoid repeating acquisition. Five-minute target remains unverified.
+
+### Mac Community-1 setup — 5 December 2026
+User confirmed Hugging Face account, gated Community-1 access and read token creation. Terminal installation log confirms Python 3.12.16, pip 26.3, pyannote.audio 4.2.0, torch 2.15.0, torchaudio 2.11.1, huggingface-hub 2.6.0 in ~/.maudecast-diarization. Installation succeeded; import compatibility, authentication, model download and inference remain untested. Never store token in Bible or chat. Next authenticate via hf auth login and test pipeline initialization.
