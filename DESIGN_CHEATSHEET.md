@@ -262,3 +262,7 @@ Rebuilt showcase.html in approved orange/cyan ribbon visual language; six existi
 
 ## CA$H — Statman John mug promotion (12 December 2026)
 CASH-002 public product: https://oleary1599-shop.fourthwall.com/products/statman-john-mug . Homepage quick link and interior existing-style ribbon added, commits ab891814c4910d2761ce0c19ee1744fdd69c8b4a and d2304f3d5f4a26afef4f5eb423aabe931cc6fdd6. Exact source readback and preservation verified; live rendering pending. Brendan approved the 'STATMAN JOHN HAS BEEN MUGGED' advert for project Facebook and Patreon; publication not verified. Personal Facebook excluded. Standing CA$H policy: zero expenditure; omit routine repetition.
+
+
+## CA$H analytics checkpoint — 12 December 2026, 22:47 JST
+Fourthwall dashboard directly read: Dec 6–12 orders 0, profit USD 0. Google Analytics property Fourthwall - oleary1599 connected; measurement ID G-ZLNMHJLZ45. User opened CASH-002 product page; screenshot then confirmed one active user in Japan in last 30 minutes, consistent with test visit. Visitor collection operational; purchase-event and conversion reporting not yet verified. Dashboard: https://admin.fourthwall.com/store/oleary1599/analytics/overview/ . Facebook and Patreon publication remain pending.
