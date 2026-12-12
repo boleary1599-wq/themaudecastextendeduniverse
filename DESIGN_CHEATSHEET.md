@@ -266,3 +266,7 @@ CASH-002 public product: https://oleary1599-shop.fourthwall.com/products/statman
 
 ## CA$H analytics checkpoint — 12 December 2026, 22:47 JST
 Fourthwall dashboard directly read: Dec 6–12 orders 0, profit USD 0. Google Analytics property Fourthwall - oleary1599 connected; measurement ID G-ZLNMHJLZ45. User opened CASH-002 product page; screenshot then confirmed one active user in Japan in last 30 minutes, consistent with test visit. Visitor collection operational; purchase-event and conversion reporting not yet verified. Dashboard: https://admin.fourthwall.com/store/oleary1599/analytics/overview/ . Facebook and Patreon publication remain pending.
+
+
+## Facebook launch — 12 December 2026
+New dedicated Maudecast Facebook page created by Brendan, browser URL verified: https://www.facebook.com/themaudecastextendeduniverse/ . Supersedes prior assumption of an existing page. Personal Facebook excluded from promotion. CASH-002 approved advert publication pending.
