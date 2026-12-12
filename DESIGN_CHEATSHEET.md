@@ -258,3 +258,7 @@ Freeze encyclopedia extraction at 91 records, 60/65 imported candidates anchored
 
 ## 5 December 2026 — Comedy Annex showcase
 Rebuilt showcase.html in approved orange/cyan ribbon visual language; six existing Episode 100 excerpt links and time ranges preserved; clear newcomer introduction, collaborator LinkedIn and YouTube routes, responsive card layout. Source readback verified at 554831d1866489bb8b3e805789e164ae2593c108. Previous navigation deployment 47364029065 succeeded. Excerpts are timestamped links, not standalone clips; playback continues. No new showreel asset, visual browser QA or playback verification. Next prioritize actual playable standalone showreel and book cover verification rather than lore extraction.
+
+
+## CA$H — Statman John mug promotion (12 December 2026)
+CASH-002 public product: https://oleary1599-shop.fourthwall.com/products/statman-john-mug . Homepage quick link and interior existing-style ribbon added, commits ab891814c4910d2761ce0c19ee1744fdd69c8b4a and d2304f3d5f4a26afef4f5eb423aabe931cc6fdd6. Exact source readback and preservation verified; live rendering pending. Brendan approved the 'STATMAN JOHN HAS BEEN MUGGED' advert for project Facebook and Patreon; publication not verified. Personal Facebook excluded. Standing CA$H policy: zero expenditure; omit routine repetition.
