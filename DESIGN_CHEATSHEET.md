@@ -274,3 +274,7 @@ New dedicated Maudecast Facebook page created by Brendan, browser URL verified: 
 
 ## CASH-002 Facebook publication — 12 December 2026
 User screenshot of Facebook Creator Dashboard Content Library confirms STATMAN JOHN HAS BEEN... published at 23:17 JST with mug thumbnail. Initial views, viewers, engagement and follows all zero. Page https://www.facebook.com/themaudecastextendeduniverse/ . Individual post permalink and full published text not independently verified. Patreon publication remains pending.
+
+
+## Facebook website integration — 12 December 2026
+Official Facebook page linked from homepage quick navigation and museum interior footer beside LinkedIn. Commits a1af44794502465b7b127f205318b8c46eb1ee77 and 08900359fee1b1a72d0a572da1223b31d7766fd9. Exact source readback and preservation of previous content verified. Live deployment and responsive rendering not yet checked. Next: Patreon promotion and original comedy clips.
