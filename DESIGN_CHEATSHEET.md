@@ -270,3 +270,7 @@ Fourthwall dashboard directly read: Dec 6–12 orders 0, profit USD 0. Google An
 
 ## Facebook launch — 12 December 2026
 New dedicated Maudecast Facebook page created by Brendan, browser URL verified: https://www.facebook.com/themaudecastextendeduniverse/ . Supersedes prior assumption of an existing page. Personal Facebook excluded from promotion. CASH-002 approved advert publication pending.
+
+
+## CASH-002 Facebook publication — 12 December 2026
+User screenshot of Facebook Creator Dashboard Content Library confirms STATMAN JOHN HAS BEEN... published at 23:17 JST with mug thumbnail. Initial views, viewers, engagement and follows all zero. Page https://www.facebook.com/themaudecastextendeduniverse/ . Individual post permalink and full published text not independently verified. Patreon publication remains pending.
