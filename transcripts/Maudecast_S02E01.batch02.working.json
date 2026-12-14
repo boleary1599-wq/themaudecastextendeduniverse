@@ -1136,7 +1136,43 @@
       "Hypothetical Springfield/Shelbyville time loop distinct from negative continuity; recent two years reset, earlier events fixed.",
       "Two-year boundary challenged using Maude's death, Lisa's vegetarianism and Milhouse's parents.",
       "Frink time travel proposed as origin; Maude's death described as a constant; other events potentially retconned. Fan theory, not verified canon."
-    ]
+    ],
+    "continuation_1058_1200": {
+      "status": "provisional source-faithful contextual reading; speaker changes require audio verification",
+      "segments": [
+        {
+          "start": "00:10:58.399",
+          "speaker": "Nathan",
+          "provisional": true,
+          "text": "Are the three. But those all happened at a set time. That was the—that never changes. That moves along, and it's always—Lisa always became a—",
+          "note": "Speaker handover and incomplete thought not resolved by captions."
+        },
+        {
+          "start": "00:11:09.760",
+          "speaker": "Brendan",
+          "provisional": true,
+          "text": "Three years ago. I see. Yes, I understand that. So, like, say the year was 1989—",
+          "note": "May contain two voices; do not treat as verified turn boundary."
+        },
+        {
+          "start": "00:11:14.320",
+          "speaker": "Nathan",
+          "provisional": true,
+          "text": "Yes. It is still now in 2020. It is still—",
+          "note": "Incomplete thought; speaker uncertain."
+        },
+        {
+          "start": "00:11:21.600",
+          "speaker": "Brendan",
+          "provisional": true,
+          "text": "It's kind of like this year doesn't have a number. I don't think they have to put a number on it. So this year and last year exist, and new things can happen, but everything that happened three years ago, like, that's now never going to change. And it's this weird kind of—uh, it's a weird thing. Now there is an in-universe theory that there's different origin stories, and I can't—I don't know where I got this nonsense from, but it's good, because the rest of the planet is immune from the time loop. Um, Frink apparently was messing around with time travel, and he created the time loop. Some things, such as Maude's death, are constants and they can't be changed, but you can retcon a bunch of other stuff.",
+          "note": "'Don't know where I got' / 'time loop' / 'retcon' are contextual repairs, NOT audio verified. Compare raw VTT before final edit."
+        }
+      ],
+      "sourceFragmentWindow": "00:10:58.399–00:12:01.040",
+      "preservedOriginal": true,
+      "editorialChallenge": "This provisional reconstruction risks inventing a speaker boundary at 11:09 and expanding 'i don't want to get got' into unsupported wording. Not accepted for publication."
+    }
   },
   "whole_episode_extraction": {
     "source_sha": "d46e781e47c1ad8625ff5f8928db36da428ebc3c",
