@@ -9183,5 +9183,277 @@
       "count": 291,
       "end": "00:50:01.990"
     }
+  },
+  "editorial_review_5002_end": {
+    "turns": [
+      {
+        "speaker": "Brendan",
+        "start": "00:50:02.000",
+        "end": "00:50:12.630",
+        "fragmentIds": [
+          1494,
+          1495,
+          1496,
+          1497,
+          1498,
+          1499
+        ],
+        "text": "we've got a couple of minutes if you want to throw us a page or two from mods diary we've been tempting it for the whole episode and i know people are hanging on it you got a page there ready to go",
+        "confidence": "contextual provisional"
+      },
+      {
+        "speaker": "Nathan",
+        "start": "00:50:12.640",
+        "end": "00:50:15.990",
+        "fragmentIds": [
+          1500,
+          1501
+        ],
+        "text": "yeah it's from it's from the day that she died",
+        "confidence": "contextual provisional"
+      },
+      {
+        "speaker": "Brendan",
+        "start": "00:50:16.000",
+        "end": "00:50:19.670",
+        "fragmentIds": [
+          1502,
+          1503
+        ],
+        "text": "good lord from the morning simply says bugger",
+        "confidence": "contextual provisional"
+      },
+      {
+        "speaker": "Nathan",
+        "start": "00:50:19.680",
+        "end": "00:50:21.829",
+        "fragmentIds": [
+          1504
+        ],
+        "text": "this is the last page of the diary well",
+        "confidence": "contextual provisional"
+      },
+      {
+        "speaker": "Brendan",
+        "start": "00:50:21.839",
+        "end": "00:50:23.270",
+        "fragmentIds": [
+          1505
+        ],
+        "text": "that's good timing",
+        "confidence": "contextual provisional"
+      },
+      {
+        "speaker": "Nathan",
+        "start": "00:50:23.280",
+        "end": "00:51:25.270",
+        "fragmentIds": [
+          1506,
+          1507,
+          1508,
+          1509,
+          1510,
+          1511,
+          1512,
+          1513,
+          1514,
+          1515,
+          1516,
+          1517,
+          1518,
+          1519,
+          1520,
+          1521,
+          1522,
+          1523,
+          1524,
+          1525,
+          1526,
+          1527,
+          1528,
+          1529,
+          1530,
+          1531,
+          1532,
+          1533
+        ],
+        "text": "that's good time it's not it's the penultimate page of the day and it says um good morning good morning me and ned have just had a falling out i asked him to uh if he was going to use the monogram towels would he use the nf towel and not the mf and he he retorted something says something shitty i can't remember like i don't care i don't care mod i don't did leaker so that wraps me up but i don't have time for it right now because i have to get ready because we're going to the grand springfield race course to watch some nascar despite none of our interest in it uh todd todd wants to see what it's all about so we said yes and we bought tickets for the back bro we wanted to set the back so we could look at the poor people and i feel safer at the back because i feel closer to god today is going to be a good day it was a good day it was a good day",
+        "confidence": "contextual provisional"
+      },
+      {
+        "speaker": "Brendan",
+        "start": "00:51:25.280",
+        "end": "00:52:15.829",
+        "fragmentIds": [
+          1534,
+          1535,
+          1536,
+          1537,
+          1538,
+          1539,
+          1540,
+          1541,
+          1542,
+          1543,
+          1544,
+          1545,
+          1546,
+          1547,
+          1548,
+          1549,
+          1550,
+          1551,
+          1552,
+          1553,
+          1554,
+          1555,
+          1556
+        ],
+        "text": "it was a good day my goodness not only did she drop the s bomb in the middle of that very out of character but also we we've discovered that they were just putting on smiles for the kids at that point they had an unresolved issue regarding these monogrammed towels and i think maybe more buying the the hot dogs maybe meant that it was just a storm in a teacup and maybe maybe they she didn't end her life in uh hating hating her beloved like to think that wasn't the case but who knows maybe the last page of the diary uh will give us more info if we ever if we ever get to but i don't know if we have so any comments on that page of the diary than anything that that you just read that are that exists in a book in your hand that you just read",
+        "confidence": "contextual provisional"
+      },
+      {
+        "speaker": "Nathan",
+        "start": "00:52:15.839",
+        "end": "00:52:45.430",
+        "fragmentIds": [
+          1557,
+          1558,
+          1559,
+          1560,
+          1561,
+          1562,
+          1563,
+          1564,
+          1565,
+          1566,
+          1567,
+          1568,
+          1569
+        ],
+        "text": "out from um no i had one more comment though about food i believe the only thing maude might have eaten is the fictional food garmin bossier which is a type of cream corn but is also human souls that originated in a small logging village in washington uh not dc washington state so i imagine that at the point magdalena has whipped up some garmin belgia for more to eat",
+        "confidence": "contextual provisional"
+      },
+      {
+        "speaker": "Brendan",
+        "start": "00:52:45.440",
+        "end": "00:52:54.150",
+        "fragmentIds": [
+          1570,
+          1571,
+          1572,
+          1573
+        ],
+        "text": "good lord is that did you just invent the the food gum and boys or is this was this from this is from twin peaks right that's a twin peaks reference",
+        "confidence": "contextual provisional"
+      },
+      {
+        "speaker": "Nathan",
+        "start": "00:52:54.160",
+        "end": "00:53:01.109",
+        "fragmentIds": [
+          1574,
+          1575
+        ],
+        "text": "yes fictional kind of cream corn that is also the human soul i think oh mr",
+        "confidence": "contextual provisional"
+      },
+      {
+        "speaker": "Brendan",
+        "start": "00:53:01.119",
+        "end": "00:53:05.990",
+        "fragmentIds": [
+          1576,
+          1577,
+          1578
+        ],
+        "text": "lynch love you love your love you love you time for a song who's starting",
+        "confidence": "contextual provisional"
+      },
+      {
+        "speaker": "Nathan",
+        "start": "00:53:06.000",
+        "end": "00:53:32.150",
+        "fragmentIds": [
+          1579,
+          1580,
+          1581,
+          1582,
+          1583,
+          1584,
+          1585,
+          1586,
+          1587,
+          1588,
+          1589
+        ],
+        "text": "garmin bonjour uh kruger hands say your prayers little simpson rod flanders todd flanders not on the list lemony tall glasses lemon slices squeeze from lemons in the famous lemon tree kruger angel as much fun as blinking through church the box the box the box [Music]",
+        "confidence": "contextual provisional"
+      },
+      {
+        "speaker": "Brendan",
+        "start": "00:53:32.160",
+        "end": "00:53:56.549",
+        "fragmentIds": [
+          1590,
+          1591,
+          1592,
+          1593,
+          1594,
+          1595,
+          1596,
+          1597,
+          1598
+        ],
+        "text": "oh i'm knitting a little blue thing for the baby of a friend maud's inner child my inner child she thinks i'm okay but she gotta hat [&nbsp;__&nbsp;] behind her back be like roy larry good man larry good man laurie good man larry good man brad goodman oh oh",
+        "confidence": "contextual provisional"
+      },
+      {
+        "speaker": "Nathan",
+        "start": "00:53:56.559",
+        "end": "00:54:18.100",
+        "fragmentIds": [
+          1599,
+          1600,
+          1601,
+          1602,
+          1603,
+          1604,
+          1605
+        ],
+        "text": "a week too early a week too late the good man integrity foot lungs foot lungs foot lungs foot long footlongs damn joe ignoring the mod she's smiling at gambling opportunity skinner",
+        "confidence": "contextual provisional"
+      },
+      {
+        "speaker": "Brendan",
+        "start": "00:54:18.110",
+        "end": "00:55:07.839",
+        "fragmentIds": [
+          1606,
+          1607,
+          1608,
+          1609,
+          1610,
+          1611,
+          1612,
+          1613,
+          1614
+        ],
+        "text": "[Laughter] casino stranglehold from lord yakuza links nacho natural mom yakuza lakes gamma motion [Music] galambolia [Music] i got",
+        "confidence": "contextual provisional"
+      }
+    ],
+    "flags": [
+      "Diary reading is Nathan quoting Maude, not a third speaker. Mixed handovers 1502,1504,1534,1557,1575; refine.",
+      "Closing improvised song speaker boundaries especially uncertain; music/laughter are non-speech events and should not display speaker labels independently. Best contextual guesses retained for sung words.",
+      "Recognition candidates: Maude, diddly, riles me up, back row, garmonbozia, Twin Peaks, Krueger, Laurie Goodman, Brad Goodman, footlongs, Yakuza. Preserve final incomplete phrase and censored caption.",
+      "Editor challenge: first-pass coverage complete for this range, not punctuation or audio verification."
+    ],
+    "coverage": {
+      "first": 1494,
+      "last": 1614,
+      "count": 121,
+      "end": "00:55:07.839"
+    }
   }
 }
