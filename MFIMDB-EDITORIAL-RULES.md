@@ -455,3 +455,7 @@ Contextual attribution fragments 893–1202 (310 fragments, 22 named groups) ban
 
 ### S2E1 batch 5 checkpoint — 14 December 2026
 Contextual attribution fragments 1203–1493 (291 fragments, 28 named groups) banked under `editorial_review_4001_5000` in `transcripts/Maudecast_S02E01.batch02.working.json`; exact readback verified. End 00:50:01.990. Private recognition and mixed-turn flags retained. Editor challenge: punctuation and word-level splits outstanding. Next fragment 1494. No publication or live change.
+
+
+### S2E1 batch 6 checkpoint — 14 December 2026
+Final contextual attribution fragments 1494–1614 (121 fragments, 15 named groups) banked under `editorial_review_5002_end` in `transcripts/Maudecast_S02E01.batch02.working.json`; exact readback verified. End 00:55:07.839. Diary and song preserved; private mixed-turn and recognition flags retained. Next consolidate opening and all batches, verify full fragment coverage, punctuate and correct recognition/canon, review handovers and install after editorial audit. No publication or live change.
