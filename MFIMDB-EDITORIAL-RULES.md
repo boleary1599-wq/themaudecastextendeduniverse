@@ -451,3 +451,7 @@ Contextual attribution fragments 607–892 (286 fragments, 33 named groups) bank
 
 ### S2E1 batch 4 checkpoint — 14 December 2026
 Contextual attribution fragments 893–1202 (310 fragments, 22 named groups) banked under `editorial_review_3000_4000` in `transcripts/Maudecast_S02E01.batch02.working.json`; exact readback verified. End 00:40:01.030. Private recognition and mixed-turn flags retained. Editor challenge: punctuation and word-level splits outstanding. Next fragment 1203. No publication or live change.
+
+
+### S2E1 batch 5 checkpoint — 14 December 2026
+Contextual attribution fragments 1203–1493 (291 fragments, 28 named groups) banked under `editorial_review_4001_5000` in `transcripts/Maudecast_S02E01.batch02.working.json`; exact readback verified. End 00:50:01.990. Private recognition and mixed-turn flags retained. Editor challenge: punctuation and word-level splits outstanding. Next fragment 1494. No publication or live change.
