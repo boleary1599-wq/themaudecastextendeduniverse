@@ -431,3 +431,7 @@ Uploaded MP3 verified with ffprobe: 2949.072 seconds, 32509821 bytes. Raw VTT an
 
 ### Mac Community-1 setup — 5 December 2026
 User confirmed Hugging Face account, gated Community-1 access and read token creation. Terminal installation log confirms Python 3.12.16, pip 26.3, pyannote.audio 4.2.0, torch 2.15.0, torchaudio 2.11.1, huggingface-hub 2.6.0 in ~/.maudecast-diarization. Installation succeeded; import compatibility, authentication, model download and inference remain untested. Never store token in Bible or chat. Next authenticate via hf auth login and test pipeline initialization.
+
+
+### S2E1 normalization recovery — 14 December 2026
+Created transcripts/Maudecast_S02E01.normalized-v2.json, blob c5428df6076b08635022336c00683aca660c2416; 3227 raw cues mapped, 1614 retained fragments, zero nonempty cues without fragment references; final cue 00:55:07.839. Exact repository readback passed. Original SHA d46e781e47c1ad8625ff5f8928db36da428ebc3c preserved. Touching/overlapping suffix-prefix deduplication provisional: genuine repetitions and word timing require independent editorial review. No audio or named-turn QA claimed. Existing drafts preserved. Next reconcile normalized wording and existing edits, then five editorial passes; no lore/publication yet.
