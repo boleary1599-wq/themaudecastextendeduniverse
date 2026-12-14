@@ -7504,5 +7504,603 @@
       "last": 606,
       "count": 242
     }
+  },
+  "editorial_review_2002_3000": {
+    "turns": [
+      {
+        "speaker": "Brendan",
+        "start": "00:20:02.880",
+        "end": "00:20:23.909",
+        "fragmentIds": [
+          607,
+          608,
+          609,
+          610,
+          611,
+          612,
+          613,
+          614,
+          615
+        ],
+        "text": "what do we here is the thing i want to know we've had this once or twice before when maude brings something nice and especially when she serve food at the table and just know no appreciation or thanks now is this is ned has he already said thanks off-screen or is it expected why is this acceptable behavior yeah it",
+        "confidence": "contextual provisional"
+      },
+      {
+        "speaker": "Nathan",
+        "start": "00:20:23.919",
+        "end": "00:20:47.430",
+        "fragmentIds": [
+          616,
+          617,
+          618,
+          619,
+          620,
+          621,
+          622,
+          623,
+          624,
+          625,
+          626,
+          627,
+          628
+        ],
+        "text": "is strange because she she actually she comes into shot so he can't have said thanks prior to this and even if he had he's the kind of person you'd imagine would say thanks again so maybe it's just a case of being being too close and that his formalities have sort of gone away all the time he's so nice to everybody else that he sort of just subconsciously ignores his wife",
+        "confidence": "contextual provisional"
+      },
+      {
+        "speaker": "Brendan",
+        "start": "00:20:47.440",
+        "end": "00:20:49.990",
+        "fragmentIds": [
+          629
+        ],
+        "text": "familiarity she breeds contempt",
+        "confidence": "contextual provisional"
+      },
+      {
+        "speaker": "Nathan",
+        "start": "00:20:50.000",
+        "end": "00:21:11.270",
+        "fragmentIds": [
+          630,
+          631,
+          632,
+          633,
+          634,
+          635,
+          636,
+          637,
+          638,
+          639,
+          640,
+          641
+        ],
+        "text": "yeah and she also doesn't seem to care that much like she just smiles and nods at his sentence and then looks up kind of pleasantly at the angel which again is that it's not from cape fear it's from something i don't know what it's a reference to maybe we can find that out in a segment we call a week too late next week if we can be bothered",
+        "confidence": "contextual provisional"
+      },
+      {
+        "speaker": "Brendan",
+        "start": "00:21:11.280",
+        "end": "00:21:33.909",
+        "fragmentIds": [
+          642,
+          643,
+          644,
+          645,
+          646,
+          647,
+          648,
+          649,
+          650,
+          651,
+          652
+        ],
+        "text": "i'd like to think that ned does turn around once that little scene's over in about 10 seconds and takes a nice long drink of mud's homemade lemonade and says well thanks that's delicious deliciously you know modeling and then gives you a little peck on the cheek and she says hi thanks neddy um is yeah is it homemade lemonade do you think",
+        "confidence": "contextual provisional"
+      },
+      {
+        "speaker": "Nathan",
+        "start": "00:21:33.919",
+        "end": "00:21:52.950",
+        "fragmentIds": [
+          653,
+          654,
+          655,
+          656,
+          657,
+          658,
+          659,
+          660
+        ],
+        "text": "um yeah what else is she up to she doesn't have a job her job is is being a full-time mother and housewife full-time full-time mother and full-time mother and person who does the housework and and makes these trains run on time",
+        "confidence": "contextual provisional"
+      },
+      {
+        "speaker": "Brendan",
+        "start": "00:21:52.960",
+        "end": "00:22:08.630",
+        "fragmentIds": [
+          661,
+          662,
+          663,
+          664,
+          665
+        ],
+        "text": "mate i'd imagine even in a 2020 climate if your role if your chosen role is housewife then i do imagine that would include prepping homemade lemonade if that's",
+        "confidence": "contextual provisional"
+      },
+      {
+        "speaker": "Nathan",
+        "start": "00:22:08.640",
+        "end": "00:22:18.630",
+        "fragmentIds": [
+          666,
+          667,
+          668,
+          669,
+          670
+        ],
+        "text": "yeah maybe not maybe maybe she just poured some in a cup but if she's got time on her hands i imagine you know she'd quite like freshly squeezed freshly squeezed lemons",
+        "confidence": "contextual provisional"
+      },
+      {
+        "speaker": "Brendan",
+        "start": "00:22:18.640",
+        "end": "00:22:25.110",
+        "fragmentIds": [
+          671,
+          672,
+          673,
+          674
+        ],
+        "text": "do you think they have a lemon tree in their back garden have we ever seen the back garden you know what's that like they don't have a lemon tree in the",
+        "confidence": "contextual provisional"
+      },
+      {
+        "speaker": "Nathan",
+        "start": "00:22:25.120",
+        "end": "00:22:28.950",
+        "fragmentIds": [
+          675,
+          676
+        ],
+        "text": "garden but there's a very famous lemon tree in town really did",
+        "confidence": "contextual provisional"
+      },
+      {
+        "speaker": "Brendan",
+        "start": "00:22:28.960",
+        "end": "00:22:32.950",
+        "fragmentIds": [
+          677,
+          678
+        ],
+        "text": "they sell the lemons from that tree i can't remember it's shelbyville steal",
+        "confidence": "contextual provisional"
+      },
+      {
+        "speaker": "Nathan",
+        "start": "00:22:32.960",
+        "end": "00:22:41.990",
+        "fragmentIds": [
+          679,
+          680,
+          681,
+          682,
+          683
+        ],
+        "text": "the lemon treat only and then they get it back and there's a lemon behind that rock that kind of stuff but um each to all of our shirts",
+        "confidence": "contextual provisional"
+      },
+      {
+        "speaker": "Brendan",
+        "start": "00:22:42.000",
+        "end": "00:22:54.470",
+        "fragmentIds": [
+          684,
+          685,
+          686,
+          687,
+          688,
+          689
+        ],
+        "text": "clip two yeah this is the big one this is the one that you referenced in the diary a few weeks ago that absolutely canon diary that we have it tells us exactly how what mod feels thanks",
+        "confidence": "contextual provisional"
+      },
+      {
+        "speaker": "Nathan",
+        "start": "00:22:54.480",
+        "end": "00:23:26.710",
+        "fragmentIds": [
+          690,
+          691,
+          692,
+          693,
+          694,
+          695,
+          696,
+          697,
+          698,
+          699,
+          700,
+          701,
+          702,
+          703,
+          704,
+          705
+        ],
+        "text": "bob driving on his ice cream truck brazenly telling the springfield residents who he will not kill and he says the following spring for residents will not be killed by me ned flanders and then maude flanders so he knows he knows maude flanders his name and he's got her on a list um cut to ned reading the bible and more knitting a little blue something um more crafts and ned smiles and maude smiles and says oh isn't that nice pivotal moment yeah yeah",
+        "confidence": "contextual provisional"
+      },
+      {
+        "speaker": "Brendan",
+        "start": "00:23:26.720",
+        "end": "00:23:51.110",
+        "fragmentIds": [
+          706,
+          707,
+          708,
+          709,
+          710,
+          711,
+          712,
+          713,
+          714,
+          715,
+          716
+        ],
+        "text": "it's sweet what was incorrectly stated in the diary i don't know why i don't know what was going on in her mind but he doesn't say that he isn't going to kill rod and todd my note here is that she she then from her diary we know she hasn't been sleeping very well for a few weeks and then she does go and i imagine have a nap just after this but um yeah he doesn't mention the boys",
+        "confidence": "contextual provisional"
+      },
+      {
+        "speaker": "Nathan",
+        "start": "00:23:51.120",
+        "end": "00:23:54.230",
+        "fragmentIds": [
+          717,
+          718
+        ],
+        "text": "now obviously he's not leaving out the children there's no assumption",
+        "confidence": "contextual provisional"
+      },
+      {
+        "speaker": "Brendan",
+        "start": "00:23:54.240",
+        "end": "00:24:03.669",
+        "fragmentIds": [
+          719,
+          720,
+          721,
+          722
+        ],
+        "text": "he is trying to kill a kid that's it he is trying to kill a child his whole thing is when you think about it when you think about it it's bad",
+        "confidence": "contextual provisional"
+      },
+      {
+        "speaker": "Nathan",
+        "start": "00:24:03.679",
+        "end": "00:24:19.990",
+        "fragmentIds": [
+          723,
+          724,
+          725,
+          726,
+          727,
+          728,
+          729
+        ],
+        "text": "what he's trying to do yeah i think i do think they they want him to be seen as some kind of villain and making him making his sole goal in life to track down and murder ten-year-old is is a good way of doing that chilling but",
+        "confidence": "contextual provisional"
+      },
+      {
+        "speaker": "Brendan",
+        "start": "00:24:20.000",
+        "end": "00:24:45.430",
+        "fragmentIds": [
+          730,
+          731,
+          732,
+          733,
+          734,
+          735,
+          736,
+          737,
+          738,
+          739,
+          740
+        ],
+        "text": "he does seconds later in that scene he says that he isn't going to kill lisa or the little baby simpson so he mentioned his kids but he's again no mention of rod and todd and ned and mars reaction to that is very placid they're just like oh isn't that nice yeah but no mention of uh radar todd sadly sadly so that's what does that tell us nice thing about mods",
+        "confidence": "contextual provisional"
+      },
+      {
+        "speaker": "Nathan",
+        "start": "00:24:45.440",
+        "end": "00:25:03.510",
+        "fragmentIds": [
+          741,
+          742,
+          743,
+          744,
+          745,
+          746,
+          747,
+          748,
+          749,
+          750
+        ],
+        "text": "perspective on this it doesn't tell us much about mod but i imagine there could be some kind of secret side plot going on where rod and todd have also foiled a sideshow bob plot at some point in the past and he has a minor you know like bloodlust towards those two as well he just doesn't have time to get",
+        "confidence": "contextual provisional"
+      },
+      {
+        "speaker": "Brendan",
+        "start": "00:25:03.520",
+        "end": "00:25:22.310",
+        "fragmentIds": [
+          751,
+          752,
+          753,
+          754,
+          755,
+          756,
+          757,
+          758,
+          759,
+          760
+        ],
+        "text": "exactly they're on his list and he's really struggling to even take off one the first thing on his list so you know he's probably frustrated oh oh if only i could murder that that child um but my thinking more was more not but being particularly flustered that this psychopath was after her children",
+        "confidence": "contextual provisional"
+      },
+      {
+        "speaker": "Nathan",
+        "start": "00:25:22.320",
+        "end": "00:25:38.230",
+        "fragmentIds": [
+          761,
+          762,
+          763,
+          764,
+          765,
+          766,
+          767,
+          768,
+          769
+        ],
+        "text": "yeah she's maybe she's just so in knitting which again there's a new hobby to add to her many talents i wonder what she was knitting and who it was for but uh maybe she's just so into the knitting that she just didn't think about the murder of her children oh you know",
+        "confidence": "contextual provisional"
+      },
+      {
+        "speaker": "Brendan",
+        "start": "00:25:38.240",
+        "end": "00:25:46.710",
+        "fragmentIds": [
+          770,
+          771,
+          772,
+          773
+        ],
+        "text": "what ned you know what he's still gonna murder the kids again that would be a cause cause for concern in most people there's",
+        "confidence": "contextual provisional"
+      },
+      {
+        "speaker": "Nathan",
+        "start": "00:25:46.720",
+        "end": "00:25:51.510",
+        "fragmentIds": [
+          774,
+          775
+        ],
+        "text": "always the possibility that she just yeah she just doesn't care oh good lord",
+        "confidence": "contextual provisional"
+      },
+      {
+        "speaker": "Brendan",
+        "start": "00:25:51.520",
+        "end": "00:26:12.789",
+        "fragmentIds": [
+          776,
+          777,
+          778,
+          779,
+          780,
+          781,
+          782,
+          783,
+          784,
+          785
+        ],
+        "text": "that is a dark start to season five that she's given up on her kids not just giving up on them but we're giving up to the extender well they're old enough now if there's a serial killer after them if they make it good on them they make they make it through this they'll be stronger they'll thank me for",
+        "confidence": "contextual provisional"
+      },
+      {
+        "speaker": "Nathan",
+        "start": "00:26:12.799",
+        "end": "00:26:25.430",
+        "fragmentIds": [
+          786,
+          787,
+          788,
+          789,
+          790,
+          791,
+          792,
+          793
+        ],
+        "text": "have the faith that god will keep them safe from sideshow bob despite the fact that he's already messed them around several times at this point and he's not even got to the worst of it yet god's outside exactly",
+        "confidence": "contextual provisional"
+      },
+      {
+        "speaker": "Brendan",
+        "start": "00:26:25.440",
+        "end": "00:27:30.630",
+        "fragmentIds": [
+          794,
+          795,
+          796,
+          797,
+          798,
+          799,
+          800,
+          801,
+          802,
+          803,
+          804,
+          805,
+          806,
+          807,
+          808,
+          809,
+          810,
+          811,
+          812,
+          813,
+          814,
+          815,
+          816,
+          817,
+          818,
+          819,
+          820,
+          821,
+          822
+        ],
+        "text": "god does seem i would be more fearful of god than such a bob at this point if i was in the flanders family anyway let's oh homer oh my homer j simpson let's take let's now take a wild and wild left turn into what only can only be described as nathan o'leary's maddest maddest idea so far clip three balls clear they're very bold nuclear testing bunnies in the car park there's a team of inspectors in lab coats and hard hats strolling led by a pouty beautiful auburn slash gingery heard lady tall proud firm voice she's all business but it's not mod funds we're from the nuclear regulatory commission this is a surprise test of worker competence she looks a heck of a lot like mod flanders the lady buzzes she buzzes and she says hey hey we're from the nuclear regulatory commission and we're here on a secret surprise mission to inspect worker competence all business what's going on here why have you included this you",
+        "confidence": "contextual provisional"
+      },
+      {
+        "speaker": "Nathan",
+        "start": "00:27:30.640",
+        "end": "00:27:51.269",
+        "fragmentIds": [
+          823,
+          824,
+          825,
+          826,
+          827,
+          828,
+          829,
+          830,
+          831,
+          832
+        ],
+        "text": "you sell this memory it's uh i think this is a good again i don't know if i'm too close to this tv show now that i just recognized that voice as maggie ross well and hear it sounding similar to mod but did you agree that the voice also sounds very mod like it doesn't sound like helen all the way i'm",
+        "confidence": "contextual provisional"
+      },
+      {
+        "speaker": "Brendan",
+        "start": "00:27:51.279",
+        "end": "00:28:55.590",
+        "fragmentIds": [
+          833,
+          834,
+          835,
+          836,
+          837,
+          838,
+          839,
+          840,
+          841,
+          842,
+          843,
+          844,
+          845,
+          846,
+          847,
+          848,
+          849,
+          850,
+          851,
+          852,
+          853,
+          854,
+          855,
+          856,
+          857,
+          858,
+          859,
+          860,
+          861,
+          862,
+          863,
+          864
+        ],
+        "text": "accepting this this is this is now canon that that person is definitely a good man and i actually went on to the north dakota i actually did some research into popular names now we already decided that mod was born in 1954. i took a stab that this lady might be a year or two older than more just because of her poise and her confidence i thought one of the most popular girls names in 1952 in north dakota and surprise surprise the internet didn't know but they did know some popular names from the early 1960s so i'm going to throw these out at you and you can tell me what you think this lady this unnamed lady now whether or not she's married now or divorced she was once upon a time a good man was she the top names mary susan laurie julie or some less popular names karen vicki k or joni was she murray goodman or susan goodman i'll give you those names again i'll give you those names again regardless of whether you need them mary mary susan laurie julie karen vicky k and joanie i think",
+        "confidence": "contextual provisional"
+      },
+      {
+        "speaker": "Nathan",
+        "start": "00:28:55.600",
+        "end": "00:28:56.710",
+        "fragmentIds": [
+          865
+        ],
+        "text": "she's a lorry",
+        "confidence": "contextual provisional"
+      },
+      {
+        "speaker": "Brendan",
+        "start": "00:28:56.720",
+        "end": "00:29:31.029",
+        "fragmentIds": [
+          866,
+          867,
+          868,
+          869,
+          870,
+          871,
+          872,
+          873,
+          874,
+          875,
+          876,
+          877,
+          878
+        ],
+        "text": "a i i don't disagree with that she's a laurie goodman however however she's also isn't she flawed oh so we think you think maybe this is where you were going with this that she a.k.a flawed mandus so her real given name was laurie goodman however she is actually not mods biological evil twin but there's something in there that makes her mods evil nemesis twin is that where we're going oh yeah i",
+        "confidence": "contextual provisional"
+      },
+      {
+        "speaker": "Nathan",
+        "start": "00:29:31.039",
+        "end": "00:29:35.669",
+        "fragmentIds": [
+          879,
+          880,
+          881
+        ],
+        "text": "thought it was just it was her sister but her sister was flooded",
+        "confidence": "contextual provisional"
+      },
+      {
+        "speaker": "Brendan",
+        "start": "00:29:35.679",
+        "end": "00:30:00.710",
+        "fragmentIds": [
+          882,
+          883,
+          884,
+          885,
+          886,
+          887,
+          888,
+          889,
+          890,
+          891,
+          892
+        ],
+        "text": "oh yeah but but floyd mandel's is a pseudonym it's not her real name she took that name on when she lost her mind in a batman batman-esque villain origin story and burned half of her face off and became flawed manders aka laurie goodman and uh i'm sure we'll be hearing a lot more about laurie goodman aka flord manders",
+        "confidence": "contextual provisional"
+      }
+    ],
+    "flags": [
+      "Mixed handovers within fragments 615, 666, 674, 676, 678, 705, 719, 723, 737, 775, 832, 864, 878, 882; refine in punctuation pass.",
+      "Recognition candidates: Maude, Maggie Roswell, Flawed Manders, Laurie Goodman, Rod and Todd, Sideshow Bob, lemon tree; retain spoken speculation as speculation.",
+      "Editor challenge: named groups are contextual, not voice-confirmed; source text retained, punctuation and mixed boundaries pending."
+    ],
+    "coverage": {
+      "first": 607,
+      "last": 892,
+      "count": 286,
+      "end": "00:30:00.710"
+    }
   }
 }
