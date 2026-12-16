@@ -1,0 +1,242 @@
+{
+  "episode": "S2E1 — Maude’s Inner Child (archive 011)",
+  "status": "Internal working review; not approved for publication",
+  "sourceSha": "d46e781e47c1ad8625ff5f8928db36da428ebc3c",
+  "rawAndMappingAudit": {
+    "rawCount": 3227,
+    "normalizedCount": 3227,
+    "rawTextOrTimeMismatch": [],
+    "invalidReferences": [],
+    "cueReconstructionFailures": [],
+    "inlineTimedCueCount": 1481,
+    "inlineFreshMismatches": [],
+    "nonTouchingOverlap": [],
+    "mappedCount": 1614,
+    "uniqueCount": 1614,
+    "ordered": true,
+    "invalidTurnTimes": 0,
+    "openingMapping": "block-level only",
+    "laterTurns": 122,
+    "lexicalDifferences": [
+      {
+        "turn": 1,
+        "ids": [
+          305,
+          325
+        ]
+      },
+      {
+        "turn": 2,
+        "ids": [
+          326,
+          339
+        ]
+      },
+      {
+        "turn": 3,
+        "ids": [
+          340,
+          343
+        ]
+      },
+      {
+        "turn": 4,
+        "ids": [
+          344,
+          364
+        ]
+      }
+    ],
+    "limitations": "Cue reconstruction containment is not exact semantic deduplication; original captions may misrecognize words. No audio, no opening word-level coverage check."
+  },
+  "scope": {
+    "firstFragment": 365,
+    "lastFragment": 468,
+    "start": "00:12:01.040",
+    "end": "00:15:16.150"
+  },
+  "review": {
+    "turns": [
+      {
+        "speaker": "Brendan",
+        "from": [
+          365,
+          0
+        ],
+        "toExclusive": [
+          372,
+          0
+        ],
+        "source": "the time loop is imperfect some things some events remain but the timeline is struggling to make sense of them and some things are likely to repeat every time they look back but other times when they flash back it'll be a totally different backstory it's",
+        "text": "The time loop is imperfect. Some things, some events remain, but the timeline is struggling to make sense of them, and some things are likely to repeat every time they look back. But other times, when they flash back, it'll be a totally different backstory. It's—"
+      },
+      {
+        "speaker": "Nathan",
+        "from": [
+          372,
+          0
+        ],
+        "toExclusive": [
+          390,
+          0
+        ],
+        "source": "it's wild i think it's slightly i've seen a slightly easier theory which is that like a multiverse like each episode takes place it's all sort of you know like one springfield but each episode is a different part of that spherical theory that that we do we never go to the same we never go to the same universe it's always a slightly different version or or many of them are indifferent in different almost identical multiverses do you think the same thing happens in the simpsons",
+        "text": "It's wild. I think it's slightly—I've seen a slightly easier theory, which is that, like, a multiverse. Like, each episode takes place—it's all sort of, you know, like one Springfield, but each episode is a different part of that spherical theory that, that we do. We never go to the same—we never go to the same universe. It's always a slightly different version, or, or many of them are in different, in different almost identical multiverses. Do you think the same thing happens in The Simpsons?"
+      },
+      {
+        "speaker": "Brendan",
+        "from": [
+          390,
+          0
+        ],
+        "toExclusive": [
+          395,
+          2
+        ],
+        "source": "um no i prefer the time loop thing but that's an easier way of looking at it is that you know each episode is set in a different that's why things can sometimes be similar and sometimes be wildly different",
+        "text": "Um, no, I prefer the time loop thing. But that's an easier way of looking at it, is that, you know, each episode is set in a different— that's why things can sometimes be similar and sometimes be wildly different."
+      },
+      {
+        "speaker": "Nathan",
+        "from": [
+          395,
+          2
+        ],
+        "toExclusive": [
+          400,
+          2
+        ],
+        "source": "well ned's mum's name has changed like four times and that's obviously just lazy continuity but within the actual realm of things you could say that it's a multiverse",
+        "text": "Well, Ned's mum's name has changed like four times, and that's obviously just lazy continuity, but within the actual realm of things you could say that it's a multiverse."
+      },
+      {
+        "speaker": "Brendan",
+        "from": [
+          400,
+          2
+        ],
+        "toExclusive": [
+          411,
+          4
+        ],
+        "source": "yeah and they can wreck con and so between those two things by the multiversal thing and also the idea that if something's set in stone like maude's death or lisa's vegetarianism then it always happened like two or three or five years ago no matter what the calendar year which is why they generally would try and avoid topical things but they do throw them in of course that's that's sweet sweet satire",
+        "text": "Yeah, and they can retcon. And so between those two things, by the multiversal thing and also the idea that if something's set in stone, like Maude's death or Lisa's vegetarianism, then it always happened like two or three or five years ago, no matter what the calendar year. Which is why they generally would try and avoid topical things, but they do throw them in, of course. That's, that's sweet, sweet satire."
+      },
+      {
+        "speaker": "Nathan",
+        "from": [
+          411,
+          4
+        ],
+        "toExclusive": [
+          416,
+          4
+        ],
+        "source": "we could also make an argument that it's only yeah it's only springfield and the surrounding area because the president's sort of changed with time and",
+        "text": "We could also make an argument that it's only—yeah, it's only Springfield and the surrounding area, because the president's sort of changed with time, and—"
+      },
+      {
+        "speaker": "Brendan",
+        "from": [
+          416,
+          4
+        ],
+        "toExclusive": [
+          427,
+          0
+        ],
+        "source": "yeah that's part of the theory part of the frank theory is that they're in some kind of bubble where it's just that just those two towns and maybe shelbyville and um and uh springfield that are in that but um to be honest i didn't really understand the stuff i just read it doesn't quite make sense",
+        "text": "Yeah, that's part of the theory. Part of the Frink theory is that they're in some kind of bubble where it's just that, just those two towns, and maybe Shelbyville and, um, and, uh, Springfield that are in that. But, um, to be honest, I didn't really understand the stuff I just read. It doesn't quite make sense."
+      },
+      {
+        "speaker": "Nathan",
+        "from": [
+          427,
+          0
+        ],
+        "toExclusive": [
+          433,
+          4
+        ],
+        "source": "how about we move on to content we've we've hit our 15 minutes of a lot of banter time go on you want to say one more thing i can tell it because you're you're saying the words i want to say one more thing holding up your finger",
+        "text": "How about we move on to content? We've, we've hit our 15 minutes of a lot of banter time. Go on, you want to say one more thing. I can tell it because you're, you're saying the words, 'I want to say one more thing', holding up your finger."
+      },
+      {
+        "speaker": "Brendan",
+        "from": [
+          433,
+          4
+        ],
+        "toExclusive": [
+          442,
+          0
+        ],
+        "source": "the only other theory that i enjoy in terms of what's going on is that the power plants radiation has just crippled the entire tone so that's why they're yellow and that's why they don't edge some kind of radiation outbreak",
+        "text": "The only other theory that I enjoy in terms of what's going on is that the power plant's radiation has just crippled the entire town. So that's why they're yellow and that's why they don't age. Some kind of radiation outbreak."
+      },
+      {
+        "speaker": "Nathan",
+        "from": [
+          442,
+          0
+        ],
+        "toExclusive": [
+          449,
+          2
+        ],
+        "source": "also to add to the multiverse theory it must be true because we live in a universe where we have a we have a set of springfield where ned doesn't have a sister and then we very much have a set of springfield with nadine flanders",
+        "text": "Also, to add to the multiverse theory, it must be true because we live in a universe where we have a, we have a set of Springfield where Ned doesn't have a sister, and then we very much have a set of Springfield with Nadine Flanders."
+      },
+      {
+        "speaker": "Brendan",
+        "from": [
+          449,
+          2
+        ],
+        "toExclusive": [
+          469,
+          0
+        ],
+        "source": "well i'm not going to get into that debacle i think for many people that is the straw that broke the camel's back for you in particular now i'd like to hear a page from modeling's diary but i'd like to push that till after and upcoming after this content after the sweet sweet season five content we're going to hear some spectral speculations and and hopefully a diary page because this is a rip roaring episode so let's jump straight in content your first clip do you want to preface this stuff and give the people at home a bit of a an ex up as i call it",
+        "text": "Well, I'm not going to get into that debacle. I think for many people that is the straw that broke the camel's back. For you in particular. Now I'd like to hear a page from Maude's diary, but I'd like to push that till after—and upcoming, after this content, after the sweet, sweet Season Five content, we're going to hear some Spectral Speculations and, and hopefully a diary page, because this is a rip-roaring episode. So let's jump straight in. Content. Your first clip. Do you want to preface this stuff and give the people at home a bit of a, an ex up, as I call it?"
+      }
+    ],
+    "coverage": {
+      "sourceWords": 607,
+      "mappedWords": 607,
+      "orderedExact": true
+    },
+    "recognitionCandidates": [
+      [
+        "indifferent",
+        "in different"
+      ],
+      [
+        "wreck con",
+        "retcon"
+      ],
+      [
+        "frank theory",
+        "frink theory"
+      ],
+      [
+        "power plants",
+        "power plant's"
+      ],
+      [
+        "entire tone",
+        "entire town"
+      ],
+      [
+        "don't edge",
+        "don't age"
+      ],
+      [
+        "modeling's diary",
+        "maude's diary"
+      ]
+    ],
+    "editorChallenge": "All 607 source word positions allocated once, in order. Punctuation was manually reviewed. Proposed splits at 395,400,411,416,433,449 and host labels are inferred from conversation, not verified against audio. Preserve uncertainty at 372, 395, 400, 411, 416, 433, 442, 449. 'Indifferent', 'wreck con', 'frank theory', 'tone', 'edge', 'modeling’s' are contextual recognition candidates only. 'Ex up' remains unresolved. No audio review; no publication approval. Word mapping does not certify actual speech."
+  },
+  "next": "Continue at fragment 469; revisit earlier 1–364 opening/recognition and check against audio."
+}
