@@ -1,0 +1,45 @@
+name: Maudecast Restoration R1
+on:
+  workflow_dispatch:
+    inputs:
+      audio_url:
+        description: "Authorized direct HTTPS audio download URL (public, no secrets)"
+        required: true
+        type: string
+permissions:
+  contents: read
+jobs:
+  transcribe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install dependencies
+        run: pip install faster-whisper==1.1.1
+      - name: Retrieve authorized audio
+        env:
+          AUDIO_URL: ${{ inputs.audio_url }}
+        run: |
+          mkdir -p evidence
+          curl --fail --location --proto '=https' --proto-redir '=https' --max-filesize 1073741824 --max-time 600 --output /tmp/maudecast-audio "$AUDIO_URL"
+          sha256sum /tmp/maudecast-audio > evidence/audio.sha256
+      - name: Independent transcription
+        run: |
+          python - <<'PY'
+          import json
+          from faster_whisper import WhisperModel
+          model = WhisperModel("small", device="cpu", compute_type="int8")
+          segments, info = model.transcribe("/tmp/maudecast-audio", language="en", word_timestamps=True, beam_size=5)
+          rows = [{"start":s.start,"end":s.end,"text":s.text,"words":[{"start":w.start,"end":w.end,"word":w.word,"probability":w.probability} for w in (s.words or [])]} for s in segments]
+          assert rows, "No transcription generated"
+          with open("evidence/transcription.json","w") as f:
+              json.dump({"model":"small","duration":info.duration,"speaker_status":"unverified","segments":rows},f,indent=2)
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: maudecast-restoration-evidence
+          path: evidence/
+          retention-days: 7
