@@ -1,0 +1,988 @@
+{
+  "episode": "S2E1 — Maude's Inner Child (archive 011)",
+  "status": "Internal contextual review; not approved for publication",
+  "sourceSha": "d46e781e47c1ad8625ff5f8928db36da428ebc3c",
+  "scope": {
+    "firstFragment": 607,
+    "lastFragment": 892,
+    "start": "00:20:02.880",
+    "end": "00:30:00.710"
+  },
+  "review": {
+    "turns": [
+      {
+        "speaker": "Brendan",
+        "from": [
+          607,
+          0
+        ],
+        "toExclusive": [
+          615,
+          5
+        ],
+        "source": "what do we here is the thing i want to know we've had this once or twice before when maude brings something nice and especially when she serve food at the table and just know no appreciation or thanks now is this is ned has he already said thanks off-screen or is it expected why is this acceptable behavior",
+        "text": "What do we—here is the thing I want to know. We've had this once or twice before, when Maude brings something nice, and especially when she serve food at the table, and just, no, no appreciation or thanks. Now is this—is Ned, has he already said thanks off-screen, or is it expected? Why is this acceptable behaviour?"
+      },
+      {
+        "speaker": "Nathan",
+        "from": [
+          615,
+          5
+        ],
+        "toExclusive": [
+          629,
+          0
+        ],
+        "source": "yeah it is strange because she she actually she comes into shot so he can't have said thanks prior to this and even if he had he's the kind of person you'd imagine would say thanks again so maybe it's just a case of being being too close and that his formalities have sort of gone away all the time he's so nice to everybody else that he sort of just subconsciously ignores his wife",
+        "text": "Yeah, it is strange, because she, she actually, she comes into shot, so he can't have said thanks prior to this. And even if he had, he's the kind of person you'd imagine would say thanks again. So maybe it's just a case of being, being too close and that his formalities have sort of gone away all the time. He's so nice to everybody else that he sort of just subconsciously ignores his wife."
+      },
+      {
+        "speaker": "Brendan",
+        "from": [
+          629,
+          0
+        ],
+        "toExclusive": [
+          630,
+          0
+        ],
+        "source": "familiarity she breeds contempt",
+        "text": "Familiarity, she breeds contempt."
+      },
+      {
+        "speaker": "Nathan",
+        "from": [
+          630,
+          0
+        ],
+        "toExclusive": [
+          642,
+          0
+        ],
+        "source": "yeah and she also doesn't seem to care that much like she just smiles and nods at his sentence and then looks up kind of pleasantly at the angel which again is that it's not from cape fear it's from something i don't know what it's a reference to maybe we can find that out in a segment we call a week too late next week if we can be bothered",
+        "text": "Yeah, and she also doesn't seem to care that much. Like, she just smiles and nods at his sentence and then looks up, kind of pleasantly, at the angel. Which, again, is that—it's not from Cape Fear, it's from something. I don't know what it's a reference to. Maybe we can find that out in a segment we call 'A Week Too Late' next week, if we can be bothered."
+      },
+      {
+        "speaker": "Brendan",
+        "from": [
+          642,
+          0
+        ],
+        "toExclusive": [
+          653,
+          0
+        ],
+        "source": "i'd like to think that ned does turn around once that little scene's over in about 10 seconds and takes a nice long drink of mud's homemade lemonade and says well thanks that's delicious deliciously you know modeling and then gives you a little peck on the cheek and she says hi thanks neddy um is yeah is it homemade lemonade do you think",
+        "text": "I'd like to think that Ned does turn around once that little scene's over, in about ten seconds, and takes a nice long drink of Maude's homemade lemonade and says, 'Well, thanks, that's delicious, deliciously, you know, modeling,' and then gives you a little peck on the cheek and she says, 'Hi, thanks, Neddy.' Um, is—yeah, is it homemade lemonade, do you think?"
+      },
+      {
+        "speaker": "Nathan",
+        "from": [
+          653,
+          0
+        ],
+        "toExclusive": [
+          661,
+          0
+        ],
+        "source": "um yeah what else is she up to she doesn't have a job her job is is being a full-time mother and housewife full-time full-time mother and full-time mother and person who does the housework and and makes these trains run on time",
+        "text": "Um, yeah. What else is she up to? She doesn't have a job. Her job is, is being a full-time mother and housewife, full-time, full-time mother and full-time mother and person who does the housework and, and makes these trains run on time."
+      },
+      {
+        "speaker": "Brendan",
+        "from": [
+          661,
+          0
+        ],
+        "toExclusive": [
+          666,
+          0
+        ],
+        "source": "mate i'd imagine even in a 2020 climate if your role if your chosen role is housewife then i do imagine that would include prepping homemade lemonade if that's",
+        "text": "Mate, I'd imagine even in a 2020 climate, if your role, if your chosen role is housewife, then I do imagine that would include prepping homemade lemonade, if that's—"
+      },
+      {
+        "speaker": "Nathan",
+        "from": [
+          666,
+          0
+        ],
+        "toExclusive": [
+          671,
+          0
+        ],
+        "source": "yeah maybe not maybe maybe she just poured some in a cup but if she's got time on her hands i imagine you know she'd quite like freshly squeezed freshly squeezed lemons",
+        "text": "Yeah, maybe not. Maybe, maybe she just poured some in a cup, but if she's got time on her hands, I imagine, you know, she'd quite like freshly squeezed, freshly squeezed lemons."
+      },
+      {
+        "speaker": "Brendan",
+        "from": [
+          671,
+          0
+        ],
+        "toExclusive": [
+          674,
+          1
+        ],
+        "source": "do you think they have a lemon tree in their back garden have we ever seen the back garden you know what's that like",
+        "text": "Do you think they have a lemon tree in their back garden? Have we ever seen the back garden, you know, what's that like?"
+      },
+      {
+        "speaker": "Nathan",
+        "from": [
+          674,
+          1
+        ],
+        "toExclusive": [
+          676,
+          5
+        ],
+        "source": "they don't have a lemon tree in the garden but there's a very famous lemon tree in town",
+        "text": "They don't have a lemon tree in the garden, but there's a very famous lemon tree in town."
+      },
+      {
+        "speaker": "Brendan",
+        "from": [
+          676,
+          5
+        ],
+        "toExclusive": [
+          678,
+          0
+        ],
+        "source": "really did they sell the lemons from that tree",
+        "text": "Really? Did they sell the lemons from that tree?"
+      },
+      {
+        "speaker": "Nathan",
+        "from": [
+          678,
+          0
+        ],
+        "toExclusive": [
+          684,
+          0
+        ],
+        "source": "i can't remember it's shelbyville steal the lemon treat only and then they get it back and there's a lemon behind that rock that kind of stuff but um each to all of our shirts",
+        "text": "I can't remember. It's Shelbyville steal the lemon tree, don't they? And then they get it back, and there's a lemon behind that rock, that kind of stuff. But, um, each to all of our shirts."
+      },
+      {
+        "speaker": "Brendan",
+        "from": [
+          684,
+          0
+        ],
+        "toExclusive": [
+          684,
+          2
+        ],
+        "source": "clip two",
+        "text": "Clip two."
+      },
+      {
+        "speaker": "Nathan",
+        "from": [
+          684,
+          2
+        ],
+        "toExclusive": [
+          689,
+          4
+        ],
+        "source": "yeah this is the big one this is the one that you referenced in the diary a few weeks ago that absolutely canon diary that we have it tells us exactly how what mod feels",
+        "text": "Yeah, this is the big one. This is the one that you referenced in the diary a few weeks ago, that absolutely canon diary that we have. It tells us exactly how, what Maude feels."
+      },
+      {
+        "speaker": "Brendan",
+        "from": [
+          689,
+          4
+        ],
+        "toExclusive": [
+          705,
+          5
+        ],
+        "source": "thanks bob driving on his ice cream truck brazenly telling the springfield residents who he will not kill and he says the following spring for residents will not be killed by me ned flanders and then maude flanders so he knows he knows maude flanders his name and he's got her on a list um cut to ned reading the bible and more knitting a little blue something um more crafts and ned smiles and maude smiles and says oh isn't that nice pivotal moment",
+        "text": "Thanks. Bob driving on his ice cream truck, brazenly telling the Springfield residents who he will not kill, and he says, 'The following Springfield residents will not be killed by me: Ned Flanders,' and then, 'Maude Flanders.' So he knows, he knows Maude Flanders's name, and he's got her on a list. Um, cut to Ned reading the Bible and Maude knitting a little blue something. Um, Maude crafts. And Ned smiles, and Maude smiles and says, 'Oh, isn't that nice?' Pivotal moment."
+      },
+      {
+        "speaker": "Nathan",
+        "from": [
+          705,
+          5
+        ],
+        "toExclusive": [
+          707,
+          0
+        ],
+        "source": "yeah yeah it's sweet",
+        "text": "Yeah, yeah, it's sweet."
+      },
+      {
+        "speaker": "Brendan",
+        "from": [
+          707,
+          0
+        ],
+        "toExclusive": [
+          717,
+          0
+        ],
+        "source": "what was incorrectly stated in the diary i don't know why i don't know what was going on in her mind but he doesn't say that he isn't going to kill rod and todd my note here is that she she then from her diary we know she hasn't been sleeping very well for a few weeks and then she does go and i imagine have a nap just after this but um yeah he doesn't mention the boys",
+        "text": "What was incorrectly stated in the diary, I don't know why, I don't know what was going on in her mind, but he doesn't say that he isn't going to kill Rod and Todd. My note here is that she, she then—from her diary we know she hasn't been sleeping very well for a few weeks—and then she does go and, I imagine, have a nap just after this. But, um, yeah, he doesn't mention the boys."
+      },
+      {
+        "speaker": "Nathan",
+        "from": [
+          717,
+          0
+        ],
+        "toExclusive": [
+          719,
+          0
+        ],
+        "source": "now obviously he's not leaving out the children there's no assumption",
+        "text": "Now, obviously, he's not leaving out the children. There's no assumption—"
+      },
+      {
+        "speaker": "Brendan",
+        "from": [
+          719,
+          0
+        ],
+        "toExclusive": [
+          723,
+          5
+        ],
+        "source": "he is trying to kill a kid that's it he is trying to kill a child his whole thing is when you think about it when you think about it it's bad what he's trying to do",
+        "text": "He is trying to kill a kid. That's it. He is trying to kill a child. His whole thing is, when you think about it, when you think about it, it's bad what he's trying to do."
+      },
+      {
+        "speaker": "Nathan",
+        "from": [
+          723,
+          5
+        ],
+        "toExclusive": [
+          729,
+          7
+        ],
+        "source": "yeah i think i do think they they want him to be seen as some kind of villain and making him making his sole goal in life to track down and murder ten-year-old is is a good way of doing that",
+        "text": "Yeah, I think, I do think they, they want him to be seen as some kind of villain, and making him, making his sole goal in life to track down and murder ten-year-old is, is a good way of doing that."
+      },
+      {
+        "speaker": "Brendan",
+        "from": [
+          729,
+          7
+        ],
+        "toExclusive": [
+          737,
+          4
+        ],
+        "source": "chilling but he does seconds later in that scene he says that he isn't going to kill lisa or the little baby simpson so he mentioned his kids but he's again no mention of rod and todd and ned and mars reaction to that is very placid they're just like oh isn't that nice",
+        "text": "Chilling. But he does, seconds later in that scene, he says that he isn't going to kill Lisa or the little baby Simpson. So he mentioned his kids, but he's, again, no mention of Rod and Todd, and Ned and Maude's reaction to that is very placid. They're just like, 'Oh, isn't that nice?'"
+      },
+      {
+        "speaker": "Nathan",
+        "from": [
+          737,
+          4
+        ],
+        "toExclusive": [
+          738,
+          4
+        ],
+        "source": "yeah but no mention of uh radar todd",
+        "text": "Yeah, but no mention of, uh, Rod or Todd."
+      },
+      {
+        "speaker": "Brendan",
+        "from": [
+          738,
+          4
+        ],
+        "toExclusive": [
+          741,
+          3
+        ],
+        "source": "sadly sadly so that's what does that tell us nice thing about mods perspective on this",
+        "text": "Sadly, sadly. So that's—what does that tell us? Nice thing about Maude's perspective on this."
+      },
+      {
+        "speaker": "Nathan",
+        "from": [
+          741,
+          3
+        ],
+        "toExclusive": [
+          751,
+          0
+        ],
+        "source": "it doesn't tell us much about mod but i imagine there could be some kind of secret side plot going on where rod and todd have also foiled a sideshow bob plot at some point in the past and he has a minor you know like bloodlust towards those two as well he just doesn't have time to get",
+        "text": "It doesn't tell us much about Maude, but I imagine there could be some kind of secret side plot going on where Rod and Todd have also foiled a Sideshow Bob plot at some point in the past, and he has a minor, you know, like, bloodlust towards those two as well. He just doesn't have time to get—"
+      },
+      {
+        "speaker": "Brendan",
+        "from": [
+          751,
+          0
+        ],
+        "toExclusive": [
+          761,
+          0
+        ],
+        "source": "exactly they're on his list and he's really struggling to even take off one the first thing on his list so you know he's probably frustrated oh oh if only i could murder that that child um but my thinking more was more not but being particularly flustered that this psychopath was after her children",
+        "text": "Exactly. They're on his list, and he's really struggling to even take off one, the first thing on his list, so, you know, he's probably frustrated. 'Oh, oh, if only I could murder that, that child.' Um, but my thinking more was Maude not—but being particularly flustered that this psychopath was after her children."
+      },
+      {
+        "speaker": "Nathan",
+        "from": [
+          761,
+          0
+        ],
+        "toExclusive": [
+          769,
+          5
+        ],
+        "source": "yeah she's maybe she's just so in knitting which again there's a new hobby to add to her many talents i wonder what she was knitting and who it was for but uh maybe she's just so into the knitting that she just didn't think about the murder of her children",
+        "text": "Yeah, she's—maybe she's just so in knitting, which, again, there's a new hobby to add to her many talents. I wonder what she was knitting and who it was for, but, uh, maybe she's just so into the knitting that she just didn't think about the murder of her children."
+      },
+      {
+        "speaker": "Brendan",
+        "from": [
+          769,
+          5
+        ],
+        "toExclusive": [
+          774,
+          0
+        ],
+        "source": "oh you know what ned you know what he's still gonna murder the kids again that would be a cause cause for concern in most people there's",
+        "text": "'Oh, you know what, Ned? You know what? He's still gonna murder the kids again.' That would be a cause, cause for concern in most people. There's—"
+      },
+      {
+        "speaker": "Nathan",
+        "from": [
+          774,
+          0
+        ],
+        "toExclusive": [
+          775,
+          5
+        ],
+        "source": "always the possibility that she just yeah she just doesn't care",
+        "text": "Always the possibility that she just—yeah, she just doesn't care."
+      },
+      {
+        "speaker": "Brendan",
+        "from": [
+          775,
+          5
+        ],
+        "toExclusive": [
+          786,
+          0
+        ],
+        "source": "oh good lord that is a dark start to season five that she's given up on her kids not just giving up on them but we're giving up to the extender well they're old enough now if there's a serial killer after them if they make it good on them they make they make it through this they'll be stronger they'll thank me for",
+        "text": "Oh, good lord. That is a dark start to Season Five. That she's given up on her kids. Not just giving up on them, but we're giving up to the extent of, 'Well, they're old enough now. If there's a serial killer after them, if they make it, good on them. They make, they make it through this, they'll be stronger. They'll thank me for—'"
+      },
+      {
+        "speaker": "Nathan",
+        "from": [
+          786,
+          0
+        ],
+        "toExclusive": [
+          792,
+          6
+        ],
+        "source": "have the faith that god will keep them safe from sideshow bob despite the fact that he's already messed them around several times at this point and he's not even got to the worst of it yet",
+        "text": "Have the faith that God will keep them safe from Sideshow Bob, despite the fact that he's already messed them around several times at this point, and he's not even got to the worst of it yet."
+      },
+      {
+        "speaker": "Brendan",
+        "from": [
+          792,
+          6
+        ],
+        "toExclusive": [
+          793,
+          0
+        ],
+        "source": "god's outside",
+        "text": "God's outside."
+      },
+      {
+        "speaker": "Nathan",
+        "from": [
+          793,
+          0
+        ],
+        "toExclusive": [
+          794,
+          0
+        ],
+        "source": "exactly",
+        "text": "Exactly."
+      },
+      {
+        "speaker": "Brendan",
+        "from": [
+          794,
+          0
+        ],
+        "toExclusive": [
+          823,
+          0
+        ],
+        "source": "god does seem i would be more fearful of god than such a bob at this point if i was in the flanders family anyway let's oh homer oh my homer j simpson let's take let's now take a wild and wild left turn into what only can only be described as nathan o'leary's maddest maddest idea so far clip three balls clear they're very bold nuclear testing bunnies in the car park there's a team of inspectors in lab coats and hard hats strolling led by a pouty beautiful auburn slash gingery heard lady tall proud firm voice she's all business but it's not mod funds we're from the nuclear regulatory commission this is a surprise test of worker competence she looks a heck of a lot like mod flanders the lady buzzes she buzzes and she says hey hey we're from the nuclear regulatory commission and we're here on a secret surprise mission to inspect worker competence all business what's going on here why have you included this you",
+        "text": "God does seem—I would be more fearful of God than Sideshow Bob at this point if I was in the Flanders family. Anyway, let's—oh, Homer, oh, my Homer J. Simpson. Let's take, let's now take a wild and wild left turn into what only can only be described as Nathan O'Leary's maddest, maddest idea so far. Clip three. Balls clear, they're very bold nuclear testing bunnies in the car park. There's a team of inspectors in lab coats and hard hats strolling, led by a pouty, beautiful auburn slash gingery-haired lady, tall, proud, firm voice. She's all business, but it's not Maude Flanders. 'We're from the Nuclear Regulatory Commission. This is a surprise test of worker competence.' She looks a heck of a lot like Maude Flanders, the lady buzzes. She buzzes and she says, 'Hey, hey, we're from the Nuclear Regulatory Commission, and we're here on a secret surprise mission to inspect worker competence,' all business. What's going on here? Why have you included this? You—"
+      },
+      {
+        "speaker": "Nathan",
+        "from": [
+          823,
+          0
+        ],
+        "toExclusive": [
+          832,
+          3
+        ],
+        "source": "you sell this memory it's uh i think this is a good again i don't know if i'm too close to this tv show now that i just recognized that voice as maggie ross well and hear it sounding similar to mod but did you agree that the voice also sounds very mod like it doesn't sound like helen",
+        "text": "You sell this memory. It's, uh—I think this is a good—again, I don't know if I'm too close to this TV show now that I just recognised that voice as Maggie Roswell and hear it sounding similar to Maude, but did you agree that the voice also sounds very Maude-like? It doesn't sound like Helen."
+      },
+      {
+        "speaker": "Brendan",
+        "from": [
+          832,
+          3
+        ],
+        "toExclusive": [
+          864,
+          6
+        ],
+        "source": "all the way i'm accepting this this is this is now canon that that person is definitely a good man and i actually went on to the north dakota i actually did some research into popular names now we already decided that mod was born in 1954. i took a stab that this lady might be a year or two older than more just because of her poise and her confidence i thought one of the most popular girls names in 1952 in north dakota and surprise surprise the internet didn't know but they did know some popular names from the early 1960s so i'm going to throw these out at you and you can tell me what you think this lady this unnamed lady now whether or not she's married now or divorced she was once upon a time a good man was she the top names mary susan laurie julie or some less popular names karen vicki k or joni was she murray goodman or susan goodman i'll give you those names again i'll give you those names again regardless of whether you need them mary mary susan laurie julie karen vicky k and joanie",
+        "text": "All the way. I'm accepting this. This is, this is now canon, that that person is definitely a Goodman. And I actually went on to the North Dakota—I actually did some research into popular names. Now, we already decided that Maude was born in 1954. I took a stab that this lady might be a year or two older than Maude, just because of her poise and her confidence. I thought, one of the most popular girls' names in 1952 in North Dakota. And surprise, surprise, the internet didn't know, but they did know some popular names from the early 1960s. So I'm going to throw these out at you, and you can tell me what you think this lady, this unnamed lady—now whether or not she's married now or divorced, she was once upon a time a Goodman. Was she—the top names: Mary, Susan, Laurie, Julie, or some less popular names: Karen, Vicki, Kay, or Joni. Was she Mary Goodman or Susan Goodman? I'll give you those names again, I'll give you those names again regardless of whether you need them. Mary, Mary, Susan, Laurie, Julie, Karen, Vicki, Kay and Joanie."
+      },
+      {
+        "speaker": "Nathan",
+        "from": [
+          864,
+          6
+        ],
+        "toExclusive": [
+          866,
+          0
+        ],
+        "source": "i think she's a lorry",
+        "text": "I think she's a Laurie."
+      },
+      {
+        "speaker": "Brendan",
+        "from": [
+          866,
+          0
+        ],
+        "toExclusive": [
+          869,
+          3
+        ],
+        "source": "a i i don't disagree with that she's a laurie goodman however however she's also isn't she flawed",
+        "text": "A—I, I don't disagree with that. She's a Laurie Goodman. However, however, she's also—isn't she Flawed?"
+      },
+      {
+        "speaker": "Nathan",
+        "from": [
+          869,
+          3
+        ],
+        "toExclusive": [
+          869,
+          4
+        ],
+        "source": "oh",
+        "text": "Oh."
+      },
+      {
+        "speaker": "Brendan",
+        "from": [
+          869,
+          4
+        ],
+        "toExclusive": [
+          878,
+          6
+        ],
+        "source": "so we think you think maybe this is where you were going with this that she a.k.a flawed mandus so her real given name was laurie goodman however she is actually not mods biological evil twin but there's something in there that makes her mods evil nemesis twin is that where we're going",
+        "text": "So we think, you think, maybe this is where you were going with this, that she, a.k.a. Flawed Manders. So her real given name was Laurie Goodman. However, she is actually not Maude's biological evil twin, but there's something in there that makes her Maude's evil nemesis twin. Is that where we're going?"
+      },
+      {
+        "speaker": "Nathan",
+        "from": [
+          878,
+          6
+        ],
+        "toExclusive": [
+          882,
+          0
+        ],
+        "source": "oh yeah i thought it was just it was her sister but her sister was flooded",
+        "text": "Oh, yeah. I thought it was just—it was her sister, but her sister was Flawed."
+      },
+      {
+        "speaker": "Brendan",
+        "from": [
+          882,
+          0
+        ],
+        "toExclusive": [
+          893,
+          0
+        ],
+        "source": "oh yeah but but floyd mandel's is a pseudonym it's not her real name she took that name on when she lost her mind in a batman batman-esque villain origin story and burned half of her face off and became flawed manders aka laurie goodman and uh i'm sure we'll be hearing a lot more about laurie goodman aka flord manders",
+        "text": "Oh, yeah, but, but Flawed Manders is a pseudonym. It's not her real name. She took that name on when she lost her mind in a Batman, Batman-esque villain origin story and burned half of her face off and became Flawed Manders, a.k.a. Laurie Goodman. And, uh, I'm sure we'll be hearing a lot more about Laurie Goodman, a.k.a. Flawed Manders."
+      }
+    ],
+    "coverage": {
+      "sourceWords": 1723,
+      "mappedWords": 1723,
+      "orderedExact": true
+    },
+    "lexicalChangeRegister": [
+      {
+        "turn": 1,
+        "from": [
+          607,
+          0
+        ],
+        "changes": [
+          {
+            "sourceIndex": 34,
+            "source": "know",
+            "reading": "no"
+          },
+          {
+            "sourceIndex": 59,
+            "source": "behavior",
+            "reading": "behaviour"
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "from": [
+          642,
+          0
+        ],
+        "changes": [
+          {
+            "sourceIndex": 16,
+            "source": "10",
+            "reading": "ten"
+          },
+          {
+            "sourceIndex": 25,
+            "source": "muds",
+            "reading": "maudes"
+          }
+        ]
+      },
+      {
+        "turn": 12,
+        "from": [
+          678,
+          0
+        ],
+        "changes": [
+          {
+            "sourceIndex": 8,
+            "source": "treat",
+            "reading": "tree"
+          },
+          {
+            "sourceIndex": 9,
+            "source": "only",
+            "reading": "dont"
+          },
+          {
+            "sourceIndex": 10,
+            "source": "",
+            "reading": "they"
+          }
+        ]
+      },
+      {
+        "turn": 14,
+        "from": [
+          684,
+          2
+        ],
+        "changes": [
+          {
+            "sourceIndex": 33,
+            "source": "mod",
+            "reading": "maude"
+          }
+        ]
+      },
+      {
+        "turn": 15,
+        "from": [
+          689,
+          4
+        ],
+        "changes": [
+          {
+            "sourceIndex": 23,
+            "source": "spring",
+            "reading": "springfield"
+          },
+          {
+            "sourceIndex": 24,
+            "source": "for",
+            "reading": ""
+          },
+          {
+            "sourceIndex": 44,
+            "source": "flanders",
+            "reading": "flanderss"
+          },
+          {
+            "sourceIndex": 45,
+            "source": "his",
+            "reading": ""
+          },
+          {
+            "sourceIndex": 62,
+            "source": "more",
+            "reading": "maude"
+          },
+          {
+            "sourceIndex": 69,
+            "source": "more",
+            "reading": "maude"
+          }
+        ]
+      },
+      {
+        "turn": 21,
+        "from": [
+          729,
+          7
+        ],
+        "changes": [
+          {
+            "sourceIndex": 40,
+            "source": "mars",
+            "reading": "maudes"
+          }
+        ]
+      },
+      {
+        "turn": 22,
+        "from": [
+          737,
+          4
+        ],
+        "changes": [
+          {
+            "sourceIndex": 6,
+            "source": "radar",
+            "reading": "rod"
+          },
+          {
+            "sourceIndex": 7,
+            "source": "",
+            "reading": "or"
+          }
+        ]
+      },
+      {
+        "turn": 23,
+        "from": [
+          738,
+          4
+        ],
+        "changes": [
+          {
+            "sourceIndex": 12,
+            "source": "mods",
+            "reading": "maudes"
+          }
+        ]
+      },
+      {
+        "turn": 24,
+        "from": [
+          741,
+          3
+        ],
+        "changes": [
+          {
+            "sourceIndex": 6,
+            "source": "mod",
+            "reading": "maude"
+          }
+        ]
+      },
+      {
+        "turn": 25,
+        "from": [
+          751,
+          0
+        ],
+        "changes": [
+          {
+            "sourceIndex": 42,
+            "source": "more",
+            "reading": "maude"
+          }
+        ]
+      },
+      {
+        "turn": 29,
+        "from": [
+          775,
+          5
+        ],
+        "changes": [
+          {
+            "sourceIndex": 30,
+            "source": "extender",
+            "reading": "extent"
+          },
+          {
+            "sourceIndex": 31,
+            "source": "",
+            "reading": "of"
+          }
+        ]
+      },
+      {
+        "turn": 33,
+        "from": [
+          794,
+          0
+        ],
+        "changes": [
+          {
+            "sourceIndex": 11,
+            "source": "such",
+            "reading": "sideshow"
+          },
+          {
+            "sourceIndex": 12,
+            "source": "a",
+            "reading": ""
+          },
+          {
+            "sourceIndex": 93,
+            "source": "heard",
+            "reading": "haired"
+          },
+          {
+            "sourceIndex": 105,
+            "source": "mod",
+            "reading": "maude"
+          },
+          {
+            "sourceIndex": 106,
+            "source": "funds",
+            "reading": "flanders"
+          },
+          {
+            "sourceIndex": 129,
+            "source": "mod",
+            "reading": "maude"
+          }
+        ]
+      },
+      {
+        "turn": 34,
+        "from": [
+          823,
+          0
+        ],
+        "changes": [
+          {
+            "sourceIndex": 28,
+            "source": "recognized",
+            "reading": "recognised"
+          },
+          {
+            "sourceIndex": 33,
+            "source": "ross",
+            "reading": "roswell"
+          },
+          {
+            "sourceIndex": 34,
+            "source": "well",
+            "reading": ""
+          },
+          {
+            "sourceIndex": 41,
+            "source": "mod",
+            "reading": "maude"
+          },
+          {
+            "sourceIndex": 52,
+            "source": "mod",
+            "reading": "maude"
+          }
+        ]
+      },
+      {
+        "turn": 35,
+        "from": [
+          832,
+          3
+        ],
+        "changes": [
+          {
+            "sourceIndex": 18,
+            "source": "good",
+            "reading": "goodman"
+          },
+          {
+            "sourceIndex": 19,
+            "source": "man",
+            "reading": ""
+          },
+          {
+            "sourceIndex": 42,
+            "source": "mod",
+            "reading": "maude"
+          },
+          {
+            "sourceIndex": 62,
+            "source": "more",
+            "reading": "maude"
+          },
+          {
+            "sourceIndex": 141,
+            "source": "good",
+            "reading": "goodman"
+          },
+          {
+            "sourceIndex": 142,
+            "source": "man",
+            "reading": ""
+          },
+          {
+            "sourceIndex": 159,
+            "source": "k",
+            "reading": "kay"
+          },
+          {
+            "sourceIndex": 164,
+            "source": "murray",
+            "reading": "mary"
+          },
+          {
+            "sourceIndex": 193,
+            "source": "vicky",
+            "reading": "vicki"
+          },
+          {
+            "sourceIndex": 194,
+            "source": "k",
+            "reading": "kay"
+          }
+        ]
+      },
+      {
+        "turn": 36,
+        "from": [
+          864,
+          6
+        ],
+        "changes": [
+          {
+            "sourceIndex": 4,
+            "source": "lorry",
+            "reading": "laurie"
+          }
+        ]
+      },
+      {
+        "turn": 39,
+        "from": [
+          869,
+          4
+        ],
+        "changes": [
+          {
+            "sourceIndex": 16,
+            "source": "a",
+            "reading": "aka"
+          },
+          {
+            "sourceIndex": 17,
+            "source": "k",
+            "reading": ""
+          },
+          {
+            "sourceIndex": 18,
+            "source": "a",
+            "reading": ""
+          },
+          {
+            "sourceIndex": 20,
+            "source": "mandus",
+            "reading": "manders"
+          },
+          {
+            "sourceIndex": 34,
+            "source": "mods",
+            "reading": "maudes"
+          },
+          {
+            "sourceIndex": 46,
+            "source": "mods",
+            "reading": "maudes"
+          }
+        ]
+      },
+      {
+        "turn": 40,
+        "from": [
+          878,
+          6
+        ],
+        "changes": [
+          {
+            "sourceIndex": 15,
+            "source": "flooded",
+            "reading": "flawed"
+          }
+        ]
+      },
+      {
+        "turn": 41,
+        "from": [
+          882,
+          0
+        ],
+        "changes": [
+          {
+            "sourceIndex": 4,
+            "source": "floyd",
+            "reading": "flawed"
+          },
+          {
+            "sourceIndex": 5,
+            "source": "mandels",
+            "reading": "manders"
+          },
+          {
+            "sourceIndex": 60,
+            "source": "flord",
+            "reading": "flawed"
+          }
+        ]
+      }
+    ],
+    "editorChallenge": "Independent token alignment records every non-punctuation/case reading change, including contextual Maude, Flawed Manders, Goodman, Maggie Roswell, Rod or Todd, and candidate recognition repairs; these are not audio-proven. Unresolved 'modeling', 'each to all of our shirts', 'God’s outside', 'Balls clear ... very bold nuclear testing bunnies', 'you sell this memory', 'Maude not—but being', and other awkward phrases retained for audio review. Speaker handovers including 615, 674, 676, 684, 689, 705, 723, 729, 737–741, 769, 775, 792–793, 832, 864, 869, 878 are best contextual assignments, not verified. The fictional dialogue read in host voices stays within host turns. No loss of source word positions; mapping is not proof of exact speech. No lore or public page changes. Next fragment 893."
+  }
+}
