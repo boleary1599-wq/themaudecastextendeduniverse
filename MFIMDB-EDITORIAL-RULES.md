@@ -479,3 +479,7 @@ Continued fragments 607–892 (20:02.880–30:00.710). Manually punctuated and c
 
 ### S2E1 editorial review 04 — 17 December 2026
 Continued fragments 893–1202 (30:00.720–40:01.030). Manually punctuated and contextually resegmented 24 named host turns; 1,878 original word positions allocated once in exact sequence. Independent token alignment registers lexical differences across 13 turns; canon/recognition candidates and censored markers recorded. Independent editor challenge: no audio, mixed handovers and unresolved phrases remain provisional. Opening continuation to merge with previous Brendan turn. Review `transcripts/Maudecast_S02E01.editorial-review-04.json`, exact readback verified, blob aed4e6bf34e325bfb7948f2e29b781711bc62244, commit 664d15cf1e161c094825b8c592f5cf069d70ca03. Public page unchanged; no lore or installation. Next fragment 1203 (40:01 onward).
+
+
+### 2026-12-17 — Restoration Engine R1
+Manual GitHub Actions workflow `.github/workflows/maudecast-restoration.yml` installed at commit `04d697c80a5dd7243bfa4851ae75b41359550615`; exact readback verified. Uses authorized direct HTTPS audio, SHA-256, Faster Whisper small CPU int8 and word timestamps, downloadable evidence. No runtime test or audio verification yet; diarisation and caption reconciliation not implemented. Original captions and public page unchanged. Do not approve publication from machine output alone. Next obtain authorized direct audio URL and run; map speaker identities against known voices and reconcile against archived cues.
