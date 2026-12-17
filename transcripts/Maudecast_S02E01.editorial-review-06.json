@@ -1,0 +1,387 @@
+{
+  "episode": "S2E1 — Maude's Inner Child (archive 011)",
+  "status": "Internal contextual review; not approved for publication",
+  "sourceSha": "d46e781e47c1ad8625ff5f8928db36da428ebc3c",
+  "scope": {
+    "firstFragment": 1494,
+    "lastFragment": 1614,
+    "start": "00:50:02.000",
+    "end": "00:55:07.839"
+  },
+  "review": {
+    "turns": [
+      {
+        "speaker": "Brendan",
+        "from": [
+          1494,
+          0
+        ],
+        "toExclusive": [
+          1500,
+          0
+        ],
+        "source": "we've got a couple of minutes if you want to throw us a page or two from mods diary we've been tempting it for the whole episode and i know people are hanging on it you got a page there ready to go",
+        "text": "We've got a couple of minutes, if you want to throw us a page or two from Maude's diary. We've been tempting it for the whole episode, and I know people are hanging on it. You got a page there ready to go?"
+      },
+      {
+        "speaker": "Nathan",
+        "from": [
+          1500,
+          0
+        ],
+        "toExclusive": [
+          1502,
+          0
+        ],
+        "source": "yeah it's from it's from the day that she died",
+        "text": "Yeah, it's from—it's from the day that she died."
+      },
+      {
+        "speaker": "Brendan",
+        "from": [
+          1502,
+          0
+        ],
+        "toExclusive": [
+          1502,
+          2
+        ],
+        "source": "good lord",
+        "text": "Good Lord."
+      },
+      {
+        "speaker": "Nathan",
+        "from": [
+          1502,
+          2
+        ],
+        "toExclusive": [
+          1504,
+          8
+        ],
+        "source": "from the morning simply says bugger this is the last page of the diary",
+        "text": "From the morning. Simply says, 'Bugger.' This is the last page of the diary."
+      },
+      {
+        "speaker": "Brendan",
+        "from": [
+          1504,
+          8
+        ],
+        "toExclusive": [
+          1506,
+          3
+        ],
+        "source": "well that's good timing that's good time",
+        "text": "Well, that's good timing. That's good time."
+      },
+      {
+        "speaker": "Nathan",
+        "from": [
+          1506,
+          3
+        ],
+        "toExclusive": [
+          1534,
+          0
+        ],
+        "source": "it's not it's the penultimate page of the day and it says um good morning good morning me and ned have just had a falling out i asked him to uh if he was going to use the monogram towels would he use the nf towel and not the mf and he he retorted something says something shitty i can't remember like i don't care i don't care mod i don't did leaker so that wraps me up but i don't have time for it right now because i have to get ready because we're going to the grand springfield race course to watch some nascar despite none of our interest in it uh todd todd wants to see what it's all about so we said yes and we bought tickets for the back bro we wanted to set the back so we could look at the poor people and i feel safer at the back because i feel closer to god today is going to be a good day it was a good day it was a good day",
+        "text": "It's not, it's the penultimate page of the day. And it says, um:\n\n“Good morning, good morning. Me and Ned have just had a falling out. I asked him to, uh, if he was going to use the monogram towels, would he use the NF towel and not the MF? And he—he retorted something, says something shitty, I can't remember, like, 'I don't care, I don't care, Maude. I don't did leaker.' So that riles me up, but I don't have time for it right now, because I have to get ready, because we're going to the Grand Springfield Racecourse to watch some NASCAR, despite none of our interest in it. Uh, Todd, Todd wants to see what it's all about, so we said yes, and we bought tickets for the back row. We wanted to sit at the back so we could look at the poor people, and I feel safer at the back because I feel closer to God. Today is going to be a good day.”\n\nIt was a good day, it was a good day."
+      },
+      {
+        "speaker": "Brendan",
+        "from": [
+          1534,
+          0
+        ],
+        "toExclusive": [
+          1557,
+          2
+        ],
+        "source": "it was a good day my goodness not only did she drop the s bomb in the middle of that very out of character but also we we've discovered that they were just putting on smiles for the kids at that point they had an unresolved issue regarding these monogrammed towels and i think maybe more buying the the hot dogs maybe meant that it was just a storm in a teacup and maybe maybe they she didn't end her life in uh hating hating her beloved like to think that wasn't the case but who knows maybe the last page of the diary uh will give us more info if we ever if we ever get to but i don't know if we have so any comments on that page of the diary than anything that that you just read that are that exists in a book in your hand that you just read out from",
+        "text": "It was a good day. My goodness. Not only did she drop the S-bomb in the middle of that—very out of character—but also we, we've discovered that they were just putting on smiles for the kids at that point. They had an unresolved issue regarding these monogrammed towels. And I think maybe Maude buying the, the hot dogs maybe meant that it was just a storm in a teacup, and maybe, maybe they—she didn't end her life in, uh, hating, hating her beloved. Like to think that wasn't the case, but who knows? Maybe the last page of the diary, uh, will give us more info if we ever, if we ever get to—but I don't know if we have. So any comments on that page of the diary, than anything that, that you just read, that are, that exists in a book in your hand that you just read out from?"
+      },
+      {
+        "speaker": "Nathan",
+        "from": [
+          1557,
+          2
+        ],
+        "toExclusive": [
+          1570,
+          0
+        ],
+        "source": "um no i had one more comment though about food i believe the only thing maude might have eaten is the fictional food garmin bossier which is a type of cream corn but is also human souls that originated in a small logging village in washington uh not dc washington state so i imagine that at the point magdalena has whipped up some garmin belgia for more to eat",
+        "text": "Um, no. I had one more comment, though, about food. I believe the only thing Maude might have eaten is the fictional food garmonbozia, which is a type of creamed corn but is also human souls, that originated in a small logging village in Washington, uh, not DC, Washington State. So I imagine that at the point Magdalena has whipped up some garmonbozia for Maude to eat."
+      },
+      {
+        "speaker": "Brendan",
+        "from": [
+          1570,
+          0
+        ],
+        "toExclusive": [
+          1574,
+          0
+        ],
+        "source": "good lord is that did you just invent the the food gum and boys or is this was this from this is from twin peaks right that's a twin peaks reference",
+        "text": "Good Lord. Is that—did you just invent the, the food garmonbozia, or is this—was this from—this is from Twin Peaks, right? That's a Twin Peaks reference."
+      },
+      {
+        "speaker": "Nathan",
+        "from": [
+          1574,
+          0
+        ],
+        "toExclusive": [
+          1575,
+          7
+        ],
+        "source": "yes fictional kind of cream corn that is also the human soul i think",
+        "text": "Yes. Fictional kind of creamed corn that is also the human soul, I think."
+      },
+      {
+        "speaker": "Brendan",
+        "from": [
+          1575,
+          7
+        ],
+        "toExclusive": [
+          1579,
+          0
+        ],
+        "source": "oh mr lynch love you love your love you love you time for a song who's starting",
+        "text": "Oh, Mr Lynch. Love you, love your, love you, love you. Time for a song. Who's starting?"
+      },
+      {
+        "speaker": "Nathan",
+        "from": [
+          1579,
+          0
+        ],
+        "toExclusive": [
+          1590,
+          0
+        ],
+        "source": "garmin bonjour uh kruger hands say your prayers little simpson rod flanders todd flanders not on the list lemony tall glasses lemon slices squeeze from lemons in the famous lemon tree kruger angel as much fun as blinking through church the box the box the box [Music]",
+        "text": "Garmonbozia, uh, Krueger hands, say your prayers, little Simpson.\nRod Flanders, Todd Flanders, not on the list.\nLemony tall glasses, lemon slices squeezed from lemons in the famous lemon tree.\nKrueger angel, as much fun as blinking through church.\nThe box, the box, the box.\n[Music]"
+      },
+      {
+        "speaker": "Brendan",
+        "from": [
+          1590,
+          0
+        ],
+        "toExclusive": [
+          1599,
+          0
+        ],
+        "source": "oh i'm knitting a little blue thing for the baby of a friend maud's inner child my inner child she thinks i'm okay but she gotta hat [&nbsp;__&nbsp;] behind her back be like roy larry good man larry good man laurie good man larry good man brad goodman oh oh",
+        "text": "Oh, I'm knitting a little blue thing for the baby of a friend.\nMaude's inner child, my inner child, she thinks I'm okay, but she gotta hat [&nbsp;__&nbsp;] behind her back.\nBe like Roy.\nLarry Goodman, Larry Goodman, Laurie Goodman, Larry Goodman, Brad Goodman.\nOh, oh."
+      },
+      {
+        "speaker": "Nathan",
+        "from": [
+          1599,
+          0
+        ],
+        "toExclusive": [
+          1607,
+          0
+        ],
+        "source": "a week too early a week too late the good man integrity foot lungs foot lungs foot lungs foot long footlongs damn joe ignoring the mod she's smiling at gambling opportunity skinner [Laughter]",
+        "text": "A week too early, a week too late.\nThe Goodman integrity.\nFootlongs, footlongs, footlongs, footlong, footlongs.\nDamn Joe ignoring the Maude.\nShe's smiling at gambling opportunity, Skinner.\n[Laughter]"
+      },
+      {
+        "speaker": "Brendan",
+        "from": [
+          1607,
+          0
+        ],
+        "toExclusive": [
+          1615,
+          0
+        ],
+        "source": "casino stranglehold from lord yakuza links nacho natural mom yakuza lakes gamma motion [Music] galambolia [Music] i got",
+        "text": "Casino stranglehold from Maude.\nYakuza links.\nNacho, natural mom, Yakuza links, gamma motion.\n[Music] Galambolia.\n[Music] I got—"
+      }
+    ],
+    "audit": {
+      "fragmentCount": 121,
+      "sourceWordPositions": 692,
+      "exactOrderedSource": true,
+      "contiguous": true,
+      "namedTurns": 15,
+      "lexicalChanges": [
+        {
+          "turn": 1,
+          "changes": [
+            {
+              "source": "mods",
+              "reading": "maude's"
+            }
+          ]
+        },
+        {
+          "turn": 6,
+          "changes": [
+            {
+              "source": "mod",
+              "reading": "maude"
+            },
+            {
+              "source": "wraps",
+              "reading": "riles"
+            },
+            {
+              "source": "race course",
+              "reading": "racecourse"
+            },
+            {
+              "source": "bro",
+              "reading": "row"
+            },
+            {
+              "source": "set",
+              "reading": "sit at"
+            }
+          ]
+        },
+        {
+          "turn": 7,
+          "changes": [
+            {
+              "source": "more",
+              "reading": "maude"
+            }
+          ]
+        },
+        {
+          "turn": 8,
+          "changes": [
+            {
+              "source": "garmin bossier",
+              "reading": "garmonbozia"
+            },
+            {
+              "source": "cream",
+              "reading": "creamed"
+            },
+            {
+              "source": "garmin belgia",
+              "reading": "garmonbozia"
+            },
+            {
+              "source": "more",
+              "reading": "maude"
+            }
+          ]
+        },
+        {
+          "turn": 9,
+          "changes": [
+            {
+              "source": "gum and boys",
+              "reading": "garmonbozia"
+            }
+          ]
+        },
+        {
+          "turn": 10,
+          "changes": [
+            {
+              "source": "cream",
+              "reading": "creamed"
+            }
+          ]
+        },
+        {
+          "turn": 12,
+          "changes": [
+            {
+              "source": "garmin bonjour",
+              "reading": "garmonbozia"
+            },
+            {
+              "source": "kruger",
+              "reading": "krueger"
+            },
+            {
+              "source": "squeeze",
+              "reading": "squeezed"
+            },
+            {
+              "source": "kruger",
+              "reading": "krueger"
+            }
+          ]
+        },
+        {
+          "turn": 13,
+          "changes": [
+            {
+              "source": "maud's",
+              "reading": "maude's"
+            },
+            {
+              "source": "good man",
+              "reading": "goodman"
+            },
+            {
+              "source": "good man",
+              "reading": "goodman"
+            },
+            {
+              "source": "good man",
+              "reading": "goodman"
+            },
+            {
+              "source": "good man",
+              "reading": "goodman"
+            }
+          ]
+        },
+        {
+          "turn": 14,
+          "changes": [
+            {
+              "source": "good man",
+              "reading": "goodman"
+            },
+            {
+              "source": "foot lungs foot lungs foot lungs foot long",
+              "reading": ""
+            },
+            {
+              "source": "",
+              "reading": "footlongs footlongs footlong footlongs"
+            },
+            {
+              "source": "mod",
+              "reading": "maude"
+            }
+          ]
+        },
+        {
+          "turn": 15,
+          "changes": [
+            {
+              "source": "lord",
+              "reading": "maude"
+            },
+            {
+              "source": "lakes",
+              "reading": "links"
+            }
+          ]
+        }
+      ]
+    },
+    "flags": [
+      "Opening Brendan continuation from review 05; in final merge join adjacent same-speaker turns across review files. 1502,1504,1506,1533,1557 and 1575 mixed-cue handover candidates remain provisional. Independent Editor checked offsets; 1506 and repeated good-day phrase cannot be resolved without audio.",
+      "Nathan reads Maude's fictional diary; quoted Maude is not an actual third speaker. Penultimate-page wording and repeated lines retained. Uncertain recognition 'did leaker' retained; riles me up, back row and sit at back are contextual candidates.",
+      "Garmonbozia, Krueger, Goodman, footlongs, Yakuza and Maude contextual candidates; all source word variants preserved. Closing song performer assignments especially provisional; lyric line breaks are tentative, not audio-timed. Music and laughter are event annotations, not separate named speakers; censored syllable, unclear phrases and final incomplete 'i got' preserved. Do not assert actual lyric or speaker identities without audio.",
+      "Independent Editor agent separately recounted 121 fragments and 692 word positions; accepted provisional checkpoint only, no independent human review."
+    ]
+  }
+}
