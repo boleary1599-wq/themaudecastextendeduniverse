@@ -525,3 +525,7 @@ CEO-approved Draft 2 texts committed and exact repository readback verified; nar
 
 ## 17 December 2026 — S2E01 Spectral Speculations Draft 3
 CEO explicitly accepted provisional GLC 94.75 (word 96, sentence 95, paragraph 96, whole 92) as close enough to publish, an episode-specific exception to 95+ target. Approved narrative committed to episode-011.html at e49bc8d6ff6b99d2a45e35cca56e4e8e578dddef; exact readback verified. 790 words including headings, recap 178. Character continuity placeholder and remaining panels unchanged. Full source reconciliation, audio verification and live deployment remain outstanding. Next: Maude character continuity and diary, then literary essay and remaining panels. No full episode completion claimed.
+
+
+## 17 December 2026 — S2E01 Maude character continuity
+Ten compact cumulative character cards added to episode-011.html, replacing placeholder only; commit c94e7334fa0bb26b10a95377b4d55ae7685cb433, exact readback verified. Prior E009 narrative/cards and E011 working transcript turns 173–182 consulted; chronology of Laurie reconciliation not resolved, no later fate asserted. Selection prioritises Goodman–Turnbull family and current episode Bob/Flanders developments; Helen and Marge remain in narrative. Audio, full source audit and live layout verification pending. Next recovered diary.
