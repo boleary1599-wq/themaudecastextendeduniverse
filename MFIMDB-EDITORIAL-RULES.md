@@ -509,3 +509,7 @@ CEO approved banking and publication. Replaced only This Episode narrative in ep
 
 ### 17 December 2026 — CEO-approved Spectral Speculations length revision programme
 Narrative targets including headings, excluding character cards: S1E04 1,100; S1E05 1,200; S1E07 800; S1E08 800; S1E09 800; S2E01 800. Working tolerance ±25 words proposed in conversation. Preserve recap ceiling 300 words. Compress repetition, recover source-backed lore for expansions, no padding. Each revision requires source and continuity checks, granular literary review and exact publication readback. Status: targets approved; revisions pending. Existing published narratives remain unchanged.
+
+
+### 17 December 2026 — Revised length standard and S1E04 publication
+CEO-approved flexible Spectral narrative standard supersedes earlier uniform targets: typical 750 words (700–800), quiet 500–650, rich 850–1,000, exceptional over 1,000 only with justification. Recap maximum 300; character cards excluded. Prefer substantial flowing paragraphs; isolated sentences only when earned. S1E04 Draft 3 approved and committed 05e98900a1bbb8593fd2a8d2286070a104eafec7; 927 words including headings, recap 175. Exact repository readback verified; provisional GLC 95.75 (96/96/96/95), not independently certified. Existing narrative used as source; fresh audio/transcript audit and live deployment verification outstanding. Other page content unchanged.
