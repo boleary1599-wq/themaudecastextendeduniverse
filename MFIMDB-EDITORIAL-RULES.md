@@ -537,3 +537,7 @@ Reproduce recovered Maude diary readings in first person as fully and faithfully
 
 ### Season One diary restoration checkpoint
 All nine episode pages screened for existing diary panels and diary mentions in available transcript sections. E1–6 no existing diary panels; E7–9 four entries restored to first-person provisional readings, retaining Canon Commentary and all other markup. E7 commit 774fe05afbfb8e2da6584e2be0dff158f12d9e3a; E8 3c48c431dc17d2dfa7e1cdb34c808b9b3081ccad; E9 c15dab280e00dc2eb6cf2bd3f4bcf6bf448808a2. Exact readback passed all three. Editorial challenge: garbled ASR passages marked rather than invented; contextual spelling and punctuation corrections are provisional. E1–6 absence not certified against original audio; E9 transcript incomplete. No independent human review or live rendering verification. Season review rankings unchanged. Next S2E01 diary and audio reconciliation.
+
+
+### S2E01 diary restoration
+Published first-person penultimate-page reading from working transcript turn 198, commentary grounded in turns 197–199. Preserved repetitions and colloquial voice; garbled Ned phrase marked unclear. Separate Bugger reading noted without assigning a definitive page. Diary navigation and purple/gold styling added; other panels retained. Commit 94ffc431082c32b2526527240f92b266d651d58f exact readback verified. Audio and live rendering pending. Next literary essay.
