@@ -529,3 +529,7 @@ CEO explicitly accepted provisional GLC 94.75 (word 96, sentence 95, paragraph 9
 
 ## 17 December 2026 — S2E01 Maude character continuity
 Ten compact cumulative character cards added to episode-011.html, replacing placeholder only; commit c94e7334fa0bb26b10a95377b4d55ae7685cb433, exact readback verified. Prior E009 narrative/cards and E011 working transcript turns 173–182 consulted; chronology of Laurie reconciliation not resolved, no later fate asserted. Selection prioritises Goodman–Turnbull family and current episode Bob/Flanders developments; Helen and Marge remain in narrative. Audio, full source audit and live layout verification pending. Next recovered diary.
+
+
+## 17 December 2026 — CEO diary restoration override
+Reproduce recovered Maude diary readings in first person as fully and faithfully as the source permits, rather than expanding them into summaries. No arbitrary word limit. Preserve voice, dates, page numbers and sign-offs; punctuation and securely supported recognition corrections only. Mark unclear wording with [unclear] or [unclear passage]; never invent missing text. Separate Canon Commentary from the entry; distinguish Maudecast mythology from Simpsons canon. Apply retrospectively to Season One (episodes 1–9). Preserve source transcripts and other panels. Working-transcript restorations remain provisional until audio checked. This supersedes summary and 50–100-word rules.
