@@ -275,3 +275,7 @@ Prior deployment 47361689263 success. S9 death roster and S8/S9 robot-body roste
 ## S2 E1 transcript checkpoint — 6 December 2026
 
 Archive episode 11, Maude’s Inner Child: original VTT recovered from transcripts/Maudecast_S02E01.en.vtt. Working extraction saved as transcripts/Maudecast_S02E01.working.md (1,609 fragments, five-minute checkpoints; commit f13ab7f5a48ef439850c0c38ba92d291646ee7fb). Read-back verified. This is not the final transcript: rolling-caption overlap, punctuation, canon spelling, named speaker turns and completeness require review. Episode-011.html remains in preparation; editorial sections not populated. Next: edit working extraction into named dialogue, then complete editorial sections. S2 E2 audio workflow remains outstanding.
+
+
+## 17 December 2026 — CEO diary restoration override
+Reproduce recovered Maude diary readings in first person as fully and faithfully as the source permits, rather than expanding them into summaries. No arbitrary word limit. Preserve voice, dates, page numbers and sign-offs; punctuation and securely supported recognition corrections only. Mark unclear wording with [unclear] or [unclear passage]; never invent missing text. Separate Canon Commentary from the entry; distinguish Maudecast mythology from Simpsons canon. Apply retrospectively to Season One (episodes 1–9). Preserve source transcripts and other panels. Working-transcript restorations remain provisional until audio checked. This supersedes summary and 50–100-word rules.
