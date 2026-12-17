@@ -505,3 +505,7 @@ First other panel drafted: `transcripts/Maudecast_S02E01.museum-story-working.md
 
 ### 17 December 2026 — MC011 Museum Story Draft 2
 CEO approved banking and publication. Replaced only This Episode narrative in episode-011.html; cumulative recap, character cards, transcript and other panels retained. General granular literary review recovered from Record Blog Bible (6 December); provisional subjective GLC 95/100, separate editorial challenge completed in conversation, not independent human certification. Source: published working transcript, especially turns 4–41, 61–64, 97, 143, 183–190; episode 009 continuity. Currency discrepancy and Stamp fate unresolved. Audio and full continuity certification pending. Repository exact readback verified; live deployment not yet verified. Commit 8bd2547c72f3f148422c025c89c23329f1281f31. Next: Spectral Speculations.
+
+
+### 17 December 2026 — CEO-approved Spectral Speculations length revision programme
+Narrative targets including headings, excluding character cards: S1E04 1,100; S1E05 1,200; S1E07 800; S1E08 800; S1E09 800; S2E01 800. Working tolerance ±25 words proposed in conversation. Preserve recap ceiling 300 words. Compress repetition, recover source-backed lore for expansions, no padding. Each revision requires source and continuity checks, granular literary review and exact publication readback. Status: targets approved; revisions pending. Existing published narratives remain unchanged.
