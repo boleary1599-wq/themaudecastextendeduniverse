@@ -278,3 +278,7 @@ User screenshot of Facebook Creator Dashboard Content Library confirms STATMAN J
 
 ## Facebook website integration — 12 December 2026
 Official Facebook page linked from homepage quick navigation and museum interior footer beside LinkedIn. Commits a1af44794502465b7b127f205318b8c46eb1ee77 and 08900359fee1b1a72d0a572da1223b31d7766fd9. Exact source readback and preservation of previous content verified. Live deployment and responsive rendering not yet checked. Next: Patreon promotion and original comedy clips.
+
+
+## 17 December 2026 — CEO diary restoration override
+Reproduce recovered Maude diary readings in first person as fully and faithfully as the source permits, rather than expanding them into summaries. No arbitrary word limit. Preserve voice, dates, page numbers and sign-offs; punctuation and securely supported recognition corrections only. Mark unclear wording with [unclear] or [unclear passage]; never invent missing text. Separate Canon Commentary from the entry; distinguish Maudecast mythology from Simpsons canon. Apply retrospectively to Season One (episodes 1–9). Preserve source transcripts and other panels. Working-transcript restorations remain provisional until audio checked. This supersedes summary and 50–100-word rules.
