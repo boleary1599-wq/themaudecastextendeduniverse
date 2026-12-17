@@ -1,0 +1,733 @@
+{
+  "episode": "S2E1 — Maude's Inner Child (archive 011)",
+  "status": "Internal contextual review; not approved for publication",
+  "sourceSha": "d46e781e47c1ad8625ff5f8928db36da428ebc3c",
+  "scope": {
+    "firstFragment": 1203,
+    "lastFragment": 1493,
+    "start": "00:40:01.040",
+    "end": "00:50:01.990"
+  },
+  "review": {
+    "turns": [
+      {
+        "speaker": "Nathan",
+        "from": [
+          1203,
+          0
+        ],
+        "toExclusive": [
+          1209,
+          0
+        ],
+        "source": "whereas marge instantly gets addicted to gambling and it's sort of like you know that's magic sort of dark thing i don't think it's the same for mod i think mods dark stuff is much darker than that",
+        "text": "Whereas Marge instantly gets addicted to gambling, and it's sort of like, you know, that's Marge's sort of dark thing. I don't think it's the same for Maude. I think Maude's dark stuff is much darker than that."
+      },
+      {
+        "speaker": "Brendan",
+        "from": [
+          1209,
+          0
+        ],
+        "toExclusive": [
+          1216,
+          6
+        ],
+        "source": "yeah so mod would be like mod would be running the gangsters running the casino right that would be the shake down for more you'd see she'd be the shady figure that's actually you know she's fat tony's she she's fine tony's silent partner",
+        "text": "Yeah, so Maude would be like—Maude would be running the gangsters running the casino, right? That would be the shakedown for Maude, you'd see. She'd be the shady figure that's actually, you know, she's Fat Tony's—she, she's Fat Tony's silent partner."
+      },
+      {
+        "speaker": "Nathan",
+        "from": [
+          1216,
+          6
+        ],
+        "toExclusive": [
+          1220,
+          0
+        ],
+        "source": "as we will find out in three seasons time she does have some some direct contact or ability to contact the yakuza",
+        "text": "As we will find out in three seasons' time, she does have some, some direct contact or ability to contact the Yakuza."
+      },
+      {
+        "speaker": "Brendan",
+        "from": [
+          1220,
+          0
+        ],
+        "toExclusive": [
+          1221,
+          0
+        ],
+        "source": "oh good lord",
+        "text": "Oh, good Lord."
+      },
+      {
+        "speaker": "Nathan",
+        "from": [
+          1221,
+          0
+        ],
+        "toExclusive": [
+          1226,
+          3
+        ],
+        "source": "the springfield yakuza not even the springfield yakuza just the just the yakuza full-on organization she has some underworld she has in the world some underworld connections",
+        "text": "The Springfield Yakuza—not even the Springfield Yakuza, just the, just the Yakuza full-on organisation. She has some underworld—she has in the world—some underworld connections."
+      },
+      {
+        "speaker": "Brendan",
+        "from": [
+          1226,
+          3
+        ],
+        "toExclusive": [
+          1235,
+          0
+        ],
+        "source": "yes oh moored i'll mod you with the death of us all and um anything you want to add before we leave those season five episodes now these aren't the only season five she pops up quite a lot right",
+        "text": "Yes. Oh, Maude. Oh, Maude, you're the death of us all. And, um, anything you want to add before we leave those Season Five episodes? Now, these aren't the only Season Five—she pops up quite a lot, right?"
+      },
+      {
+        "speaker": "Nathan",
+        "from": [
+          1235,
+          0
+        ],
+        "toExclusive": [
+          1240,
+          1
+        ],
+        "source": "yeah the next one's a biggie that she's in almost the last half she's pretty much present for quite a lot of it um and yeah i think with quite a few more",
+        "text": "Yeah, the next one's a biggie, that she's in almost the last half. She's pretty much present for quite a lot of it. Um, and yeah, I think with quite a few more."
+      },
+      {
+        "speaker": "Brendan",
+        "from": [
+          1240,
+          1
+        ],
+        "toExclusive": [
+          1245,
+          5
+        ],
+        "source": "yeah yeah these were these are probably the most lackluster bunch of clips we're going to look at but yeah we still turn uh we still turned those lemons into gold didn't we homemade lemon gold",
+        "text": "Yeah, yeah. These were—these are probably the most lacklustre bunch of clips we're going to look at. But yeah, we still turn, uh, we still turned those lemons into gold, didn't we? Homemade lemon gold."
+      },
+      {
+        "speaker": "Nathan",
+        "from": [
+          1245,
+          5
+        ],
+        "toExclusive": [
+          1247,
+          0
+        ],
+        "source": "homemade lemon gold",
+        "text": "Homemade lemon gold."
+      },
+      {
+        "speaker": "Brendan",
+        "from": [
+          1247,
+          0
+        ],
+        "toExclusive": [
+          1251,
+          0
+        ],
+        "source": "exactly so do you want to do a spectral speculations next or do you want to do you want to read a page from mordelin's diary",
+        "text": "Exactly. So do you want to do a Spectral Speculations next, or do you want to—do you want to read a page from Maudelyn's diary?"
+      },
+      {
+        "speaker": "Nathan",
+        "from": [
+          1251,
+          0
+        ],
+        "toExclusive": [
+          1252,
+          0
+        ],
+        "source": "uh we'll do the we'll speculate first",
+        "text": "Uh, we'll do the—we'll speculate first."
+      },
+      {
+        "speaker": "Brendan",
+        "from": [
+          1252,
+          0
+        ],
+        "toExclusive": [
+          1304,
+          0
+        ],
+        "source": "all right so let me give you a little bit of a recap full name modeling murray flanders knee goodman born fargo north dakota 1954. we don't know how far from the center or whether it was north south east west maybe we'll get into that one day mum marilyn goodman deceased sometime between seasons eight and eleven father francis estranged still alive not sure after an immaculate conception and or miracle birth mod's parents were led to religion maude was raised in a farming community near pretty but small house just like said fargo strict upbringing with no tv but she watched tv at the house of her best friend janice hubla a team lord at age 15 love jesus and praised him by decorating her garden with crucifix-themed wind chimes she left home in 1974 age 19 and married ned flanders age 35 her dad francis thought ned was an old slime ball and to this day has not made up with her that is why he did not attend her funeral father saw the dark side they moved into the house and evergreen terrorists in mid-1974 which they bought from the pass to jasper for a low price maternal grandparents magdalena mitchell turnbull of native american descent from a small logging town in washington state magdalena was missing a leg but somehow grew three mitchell lost an arm marilyn maude's mother had seven brothers including rex and some sisters unknown number marilyn acted as her mom's leg for the first seven years of her life uh tied together with thorny vines now those missing years the modsink years 1954 to 1973 we know very little about she was growing up 1973 to 2000 absolutely missing here's my here this is what we know so far nathan it's spotty at best but it's more than we had when we started",
+        "text": "All right, so let me give you a little bit of a recap. Full name Modeling Murray Flanders, née Goodman. Born Fargo, North Dakota, 1954. We don't know how far from the centre or whether it was north, south, east, west. Maybe we'll get into that one day. Mum Marilyn Goodman, deceased sometime between Seasons Eight and Eleven. Father Francis, estranged; still alive, not sure. After an immaculate conception and/or miracle birth, Maude's parents were led to religion. Maude was raised in a farming community near—pretty but small house, just like said Fargo. Strict upbringing with no TV, but she watched TV at the house of her best friend Janis Hooublah. A teen Maude at age 15 loved Jesus and praised him by decorating her garden with crucifix-themed wind chimes. She left home in 1974, age 19, and married Ned Flanders, age 35. Her dad Francis thought Ned was an old slimeball, and to this day has not made up with her. That is why he did not attend her funeral. Father saw the dark side. They moved into the house on Evergreen Terrace in mid-1974, which they bought from the pastor Jasper for a low price. Maternal grandparents Magdalena, Mitchell Turnbull, of Native American descent, from a small logging town in Washington State. Magdalena was missing a leg but somehow grew three. Mitchell lost an arm. Marilyn, Maude's mother, had seven brothers including Rex, and some sisters, unknown number. Marilyn acted as her mum's leg for the first seven years of her life, uh, tied together with thorny vines. Now those missing years, the modsink years, 1954 to 1973, we know very little about. She was growing up. 1973 to 2000, absolutely missing. Here's my—here, this is what we know so far, Nathan. It's spotty at best, but it's more than we had when we started."
+      },
+      {
+        "speaker": "Nathan",
+        "from": [
+          1304,
+          0
+        ],
+        "toExclusive": [
+          1304,
+          1
+        ],
+        "source": "yeah",
+        "text": "Yeah."
+      },
+      {
+        "speaker": "Brendan",
+        "from": [
+          1304,
+          1
+        ],
+        "toExclusive": [
+          1312,
+          0
+        ],
+        "source": "i'd like you to either i'm going to give you three three choices first european trip for maude a memory a precious memory of time with her sister laurie goodman before whatever horrific fate befell her or her best ever sandwich",
+        "text": "I'd like you to either—I'm going to give you three, three choices. First European trip for Maude; a memory, a precious memory of time with her sister Laurie Goodman before whatever horrific fate befell her; or her best ever sandwich."
+      },
+      {
+        "speaker": "Nathan",
+        "from": [
+          1312,
+          0
+        ],
+        "toExclusive": [
+          1345,
+          0
+        ],
+        "source": "um i'm gonna throw i'm going to put two and three together our friends say that maude we might as well stick with the theme while we saw laurie goodwin for the only time in the simpsons too um i think they got on just fine until maybe like we're gonna say yeah i'm going to agree that it's like a bat and lisa think that laurie is two years older than mod so she's got the big sister the vibe going on um i imagine they got on just fine until maybe like 12 and then they you know they were they just didn't get on for a while they didn't see eye to eye but eventually at 23 they came back laurie attended modern ned's wedding which started building the uh relationship back up and i think that at some point laurier paid a visit maybe this we're gonna say yeah on this day that she popped in to do the nuclear stuff she afterwards had dinner at the flanders house if you had to ever tell you my sister lives in springfield let's call round surprise visit hey sis that's great",
+        "text": "Um, I'm gonna throw—I'm going to put two and three together. Our friends say that Maude—we might as well stick with the theme while we saw Laurie Goodman for the only time in The Simpsons too. Um, I think they got on just fine until maybe, like—we're gonna say, yeah, I'm going to agree that it's like a Bart and Lisa thing, that Laurie is two years older than Maude, so she's got the big sister, the vibe going on. Um, I imagine they got on just fine until maybe like 12, and then they, you know, they were—they just didn't get on for a while. They didn't see eye to eye. But eventually, at 23, they came back. Laurie attended Maude and Ned's wedding, which started building the, uh, relationship back up. And I think that at some point Laurie paid a visit. Maybe this—we're gonna say, yeah, on this day that she popped in to do the nuclear stuff, she afterwards had dinner at the Flanders house. 'If you had to ever tell you, my sister lives in Springfield. Let's call round. Surprise visit! Hey, sis!' 'That's great.'"
+      },
+      {
+        "speaker": "Brendan",
+        "from": [
+          1345,
+          0
+        ],
+        "toExclusive": [
+          1346,
+          4
+        ],
+        "source": "um but also i'm your evil twin and i'm here to kill you",
+        "text": "Um, but also, I'm your evil twin and I'm here to kill you."
+      },
+      {
+        "speaker": "Nathan",
+        "from": [
+          1346,
+          4
+        ],
+        "toExclusive": [
+          1362,
+          4
+        ],
+        "source": "yeah yeah but they put that to us the side for now but something happens between them between this point and maude's death because she's not a funeral but for now they're okay and uh maude feels the pressure of a big sister visiting so she knows that she has to make a damn good club sandwich and the pressure combined with some kind of moxie and a special kind of bread that she found in this in the bin makes the uh the best sandwiches that she's ever made for her sister's visit",
+        "text": "Yeah, yeah, but they put that to us—the side for now. But something happens between them between this point and Maude's death, because she's not at her funeral. But for now they're okay, and, uh, Maude feels the pressure of a big sister visiting, so she knows that she has to make a damn good club sandwich. And the pressure, combined with some kind of moxie and a special kind of bread that she found in this—in the bin, makes the, uh, the best sandwiches that she's ever made for her sister's visit."
+      },
+      {
+        "speaker": "Brendan",
+        "from": [
+          1362,
+          4
+        ],
+        "toExclusive": [
+          1366,
+          0
+        ],
+        "source": "i gotta say i don't think maude's getting her bread out of the bin unless it's a bread bin well not usually",
+        "text": "I gotta say, I don't think Maude's getting her bread out of the bin unless it's a bread bin. Well, not usually."
+      },
+      {
+        "speaker": "Nathan",
+        "from": [
+          1366,
+          0
+        ],
+        "toExclusive": [
+          1367,
+          0
+        ],
+        "source": "that's what it was it was a bread bin",
+        "text": "That's what it was. It was a bread bin."
+      },
+      {
+        "speaker": "Brendan",
+        "from": [
+          1367,
+          0
+        ],
+        "toExclusive": [
+          1386,
+          0
+        ],
+        "source": "what what maybe one maybe one day we'll be able to dig into a little bit as to what led her to go into the garbage to get bread out um you've seen that seinfeld episode where george eats that cake from the bin maybe that's a great episode um maybe it's as funny as that i don't know i wha there's no time for this today because i think you did a good job there of explaining at least setting up some things that we can dig back into later but i think we're missing something from laurie because laurie aka maude flanders she whatever happened in those missing years there was a good chunk of time worth did",
+        "text": "What, what—maybe one, maybe one day we'll be able to dig into a little bit as to what led her to go into the garbage to get bread out. Um, you've seen that Seinfeld episode where George eats that cake from the bin? Maybe that's a great episode. Um, maybe it's as funny as that, I don't know. I, wha—there's no time for this today, because I think you did a good job there of explaining, at least setting up some things that we can dig back into later. But I think we're missing something from Laurie, because Laurie, aka Maude Flanders, she—whatever happened in those missing years, there was a good chunk of time worth—did—"
+      },
+      {
+        "speaker": "Nathan",
+        "from": [
+          1386,
+          0
+        ],
+        "toExclusive": [
+          1388,
+          0
+        ],
+        "source": "you mean terry did you mean flawed bandits",
+        "text": "You mean Terry? Did you mean Flawed Manders?"
+      },
+      {
+        "speaker": "Brendan",
+        "from": [
+          1388,
+          0
+        ],
+        "toExclusive": [
+          1435,
+          0
+        ],
+        "source": "goodman aka flawed mandus something happened there's there's some bad stuff in there that we're going to have to get to the bottom of some point but that's not for today for today just before we go into mods diary i'm going to read you a couple of letters now you know our biggest online troll grass f he's been on a bit of a journey of his own and he i wouldn't describe him as maud's biggest fan he still says he's still incredibly abusive in his youtube comments about our about what we're doing and he spent seems spent a lot of time investigating those i don't i don't know who he is but he's written a poem so he said like i have written you a poem about your [&nbsp;__&nbsp;] podcast here it is it's called maude's biggest effing fan ah it's mad stuff big effing menke you blow my head pie and chips and i'll have your creme chug chug modcast proper shite you could bunch of stuff pretend that they even know what she does she's dead and a cartoon do something else man get a [&nbsp;__&nbsp;] job or a hobby or something made chuff chuff um a lot of passion there from grazeff um i like that he's channeling that passion not just into abusive youtube comments but now there's a little bit of a illiterate vibe going on there i could feel a little bit of a john cooper clark vibe even there or maybe a little bit of shakespeare what do you make of of that he's definitely got some creative rage to expel go and be an angry young man graz f go do it",
+        "text": "Goodman, aka Flawed Manders. Something happened. There's, there's some bad stuff in there that we're going to have to get to the bottom of some point, but that's not for today. For today, just before we go into Maude's diary, I'm going to read you a couple of letters. Now, you know our biggest online troll, Grass F, he's been on a bit of a journey of his own. And he—I wouldn't describe him as Maude's biggest fan. He still says—he's still incredibly abusive in his YouTube comments about our—about what we're doing. And he spent—seems spent a lot of time investigating those. I don't—I don't know who he is, but he's written a poem. So he said, like, 'I have written you a poem about your [&nbsp;__&nbsp;] podcast. Here it is.' It's called 'Maude's Biggest Effing Fan.'\nAh, it's mad stuff, big effing menke. You blow my head, pie and chips and I'll have your creme. Chug chug. Maudecast proper shite, you could bunch of stuff. Pretend that they even know what she does. She's dead and a cartoon. Do something else, man, get a [&nbsp;__&nbsp;] job. Or a hobby or something made. Chuff chuff.\nUm, a lot of passion there from Grazeff. Um, I like that he's channelling that passion not just into abusive YouTube comments, but now there's a little bit of a illiterate vibe going on there. I could feel a little bit of a John Cooper Clarke vibe even there, or maybe a little bit of Shakespeare. What do you make of, of that? He's definitely got some creative rage to expel. Go and be an angry young man, Graz F. Go do it."
+      },
+      {
+        "speaker": "Nathan",
+        "from": [
+          1435,
+          0
+        ],
+        "toExclusive": [
+          1442,
+          0
+        ],
+        "source": "i think he's still quite novice at the whole poetry thing because it just sounded like a string of insults with no uh no real structure or uh meaning who am i to know i'm not a literacy professor maybe it's brilliant",
+        "text": "I think he's still quite novice at the whole poetry thing, because it just sounded like a string of insults with no, uh, no real structure or, uh, meaning. Who am I to know? I'm not a literacy professor. Maybe it's brilliant."
+      },
+      {
+        "speaker": "Brendan",
+        "from": [
+          1442,
+          0
+        ],
+        "toExclusive": [
+          1446,
+          0
+        ],
+        "source": "yeah definitely got rage though uh question from our fan rodney gruffther what's maude's favorite ethnic dish",
+        "text": "Yeah, definitely got rage though. Uh, question from our fan Rodney Gruffther: what's Maude's favourite ethnic dish?"
+      },
+      {
+        "speaker": "Nathan",
+        "from": [
+          1446,
+          0
+        ],
+        "toExclusive": [
+          1447,
+          2
+        ],
+        "source": "i don't think she messes with that kind of stuff",
+        "text": "I don't think she messes with that kind of stuff."
+      },
+      {
+        "speaker": "Brendan",
+        "from": [
+          1447,
+          2
+        ],
+        "toExclusive": [
+          1448,
+          0
+        ],
+        "source": "not even the odd falafel",
+        "text": "Not even the odd falafel?"
+      },
+      {
+        "speaker": "Nathan",
+        "from": [
+          1448,
+          0
+        ],
+        "toExclusive": [
+          1465,
+          1
+        ],
+        "source": "no and i can i can back that up for you all right when the peter run when the investor x needs something to invest in they pay a visit to peter van and maude asks what's tahini which implies that she has a lack of knowledge maybe it's just specifically this sort of food like the peters and stuff but she then buys it for the first time and she's kind of into it but i imagine before this point um a lot of the meals were you know like fish and bread i imagine the most effort you've got is some kind of alaskan salmon",
+        "text": "No, and I can, I can back that up for you. All right, when the Pita run—when the Investor X needs something to invest in, they pay a visit to Pita Van, and Maude asks, 'What's tahini?' Which implies that she has a lack of knowledge. Maybe it's just specifically this sort of food, like the pitas and stuff, but she then buys it for the first time and she's kind of into it. But I imagine before this point, um, a lot of the meals were, you know, like fish and bread. I imagine the most effort you've got is some kind of Alaskan salmon."
+      },
+      {
+        "speaker": "Brendan",
+        "from": [
+          1465,
+          1
+        ],
+        "toExclusive": [
+          1476,
+          0
+        ],
+        "source": "i i don't doubt you to be honest i think the rest of the world is a closed book for maude flanders but who knows she's a mysterious type tahini i have to be i have to admit i was i was probably moored's edge before i found out what tahini was and i think me and maud share a lot in our ignorance of the cuisine",
+        "text": "I, I don't doubt you, to be honest. I think the rest of the world is a closed book for Maude Flanders, but who knows? She's a mysterious type. Tahini, I have to be—I have to admit, I was—I was probably Maude's age before I found out what tahini was, and I think me and Maude share a lot in our ignorance of the cuisine."
+      },
+      {
+        "speaker": "Nathan",
+        "from": [
+          1476,
+          0
+        ],
+        "toExclusive": [
+          1480,
+          0
+        ],
+        "source": "i still don't know what it is isn't it isn't it sesame paste isn't tahini sesame paste or is that the other one",
+        "text": "I still don't know what it is. Isn't it—isn't it sesame paste? Isn't tahini sesame paste, or is that the other one?"
+      },
+      {
+        "speaker": "Brendan",
+        "from": [
+          1480,
+          0
+        ],
+        "toExclusive": [
+          1480,
+          3
+        ],
+        "source": "i know okay",
+        "text": "I know, okay."
+      },
+      {
+        "speaker": "Nathan",
+        "from": [
+          1480,
+          3
+        ],
+        "toExclusive": [
+          1484,
+          5
+        ],
+        "source": "i think they answered in the episode as well which is i can remember her stating her part but any other lines don't stay in the old brain",
+        "text": "I think they answered in the episode as well, which is—I can remember her stating her part, but any other lines don't stay in the old brain."
+      },
+      {
+        "speaker": "Brendan",
+        "from": [
+          1484,
+          5
+        ],
+        "toExclusive": [
+          1494,
+          0
+        ],
+        "source": "yeah it's it's a condiment made from toasted sesame many ingredients in hummus or baba the eastern mediterranean the south caucasus as well as parts of north africa a long long way from springfield or fargo north dakota nathan we're gonna have to wrap this bad boy up real soon",
+        "text": "Yeah, it's, it's a condiment made from toasted sesame, many ingredients in hummus or baba, the Eastern Mediterranean, the South Caucasus, as well as parts of North Africa. A long, long way from Springfield or Fargo, North Dakota. Nathan, we're gonna have to wrap this bad boy up real soon."
+      }
+    ],
+    "audit": {
+      "fragmentCount": 291,
+      "sourceWordPositions": 1729,
+      "exactOrderedSource": true,
+      "contiguous": true,
+      "namedTurns": 32,
+      "lexicalChanges": [
+        {
+          "turn": 1,
+          "changes": [
+            {
+              "source": "magic",
+              "reading": "marge's"
+            },
+            {
+              "source": "mod",
+              "reading": "maude"
+            },
+            {
+              "source": "mods",
+              "reading": "maude's"
+            }
+          ]
+        },
+        {
+          "turn": 2,
+          "changes": [
+            {
+              "source": "mod",
+              "reading": "maude"
+            },
+            {
+              "source": "mod",
+              "reading": "maude"
+            },
+            {
+              "source": "shake down",
+              "reading": "shakedown"
+            },
+            {
+              "source": "more",
+              "reading": "maude"
+            },
+            {
+              "source": "fine",
+              "reading": "fat"
+            }
+          ]
+        },
+        {
+          "turn": 3,
+          "changes": [
+            {
+              "source": "seasons",
+              "reading": "seasons'"
+            }
+          ]
+        },
+        {
+          "turn": 5,
+          "changes": [
+            {
+              "source": "organization",
+              "reading": "organisation"
+            }
+          ]
+        },
+        {
+          "turn": 6,
+          "changes": [
+            {
+              "source": "moored i'll mod you with",
+              "reading": "maude oh maude you're"
+            }
+          ]
+        },
+        {
+          "turn": 8,
+          "changes": [
+            {
+              "source": "lackluster",
+              "reading": "lacklustre"
+            }
+          ]
+        },
+        {
+          "turn": 10,
+          "changes": [
+            {
+              "source": "mordelin's",
+              "reading": "maudelyn's"
+            }
+          ]
+        },
+        {
+          "turn": 12,
+          "changes": [
+            {
+              "source": "knee",
+              "reading": "née"
+            },
+            {
+              "source": "center",
+              "reading": "centre"
+            },
+            {
+              "source": "mod's",
+              "reading": "maude's"
+            },
+            {
+              "source": "janice hubla",
+              "reading": "janis hooublah"
+            },
+            {
+              "source": "team lord",
+              "reading": "teen maude"
+            },
+            {
+              "source": "love",
+              "reading": "loved"
+            },
+            {
+              "source": "slime ball",
+              "reading": "slimeball"
+            },
+            {
+              "source": "and",
+              "reading": "on"
+            },
+            {
+              "source": "terrorists",
+              "reading": "terrace"
+            },
+            {
+              "source": "pass to",
+              "reading": "pastor"
+            },
+            {
+              "source": "mom's",
+              "reading": "mum's"
+            }
+          ]
+        },
+        {
+          "turn": 15,
+          "changes": [
+            {
+              "source": "goodwin",
+              "reading": "goodman"
+            },
+            {
+              "source": "bat",
+              "reading": "bart"
+            },
+            {
+              "source": "think",
+              "reading": "thing"
+            },
+            {
+              "source": "mod",
+              "reading": "maude"
+            },
+            {
+              "source": "modern",
+              "reading": "maude and"
+            },
+            {
+              "source": "laurier",
+              "reading": "laurie"
+            },
+            {
+              "source": "if",
+              "reading": "'if"
+            },
+            {
+              "source": "that's",
+              "reading": "' 'that's"
+            },
+            {
+              "source": "",
+              "reading": "'"
+            }
+          ]
+        },
+        {
+          "turn": 17,
+          "changes": [
+            {
+              "source": "a",
+              "reading": "at her"
+            }
+          ]
+        },
+        {
+          "turn": 21,
+          "changes": [
+            {
+              "source": "bandits",
+              "reading": "manders"
+            }
+          ]
+        },
+        {
+          "turn": 22,
+          "changes": [
+            {
+              "source": "mandus",
+              "reading": "manders"
+            },
+            {
+              "source": "mods",
+              "reading": "maude's"
+            },
+            {
+              "source": "maud's",
+              "reading": "maude's"
+            },
+            {
+              "source": "i",
+              "reading": "'i"
+            },
+            {
+              "source": "",
+              "reading": "'"
+            },
+            {
+              "source": "maude's",
+              "reading": "'maude's"
+            },
+            {
+              "source": "",
+              "reading": "'"
+            },
+            {
+              "source": "modcast",
+              "reading": "maudecast"
+            },
+            {
+              "source": "channeling",
+              "reading": "channelling"
+            },
+            {
+              "source": "clark",
+              "reading": "clarke"
+            }
+          ]
+        },
+        {
+          "turn": 24,
+          "changes": [
+            {
+              "source": "favorite",
+              "reading": "favourite"
+            }
+          ]
+        },
+        {
+          "turn": 27,
+          "changes": [
+            {
+              "source": "peter",
+              "reading": "pita"
+            },
+            {
+              "source": "peter",
+              "reading": "pita"
+            },
+            {
+              "source": "what's",
+              "reading": "'what's"
+            },
+            {
+              "source": "",
+              "reading": "'"
+            },
+            {
+              "source": "peters",
+              "reading": "pitas"
+            }
+          ]
+        },
+        {
+          "turn": 28,
+          "changes": [
+            {
+              "source": "moored's edge",
+              "reading": "maude's age"
+            },
+            {
+              "source": "maud",
+              "reading": "maude"
+            }
+          ]
+        }
+      ]
+    },
+    "flags": [
+      "All names and turn assignments remain provisional without audio; opening Nathan continues review 04. Join consecutive same-speaker turns across batches.",
+      "Editor challenged mixed-cue handovers 1216,1226,1240,1245,1304,1346,1362,1365,1447–49,1465,1480,1484; revised boundary candidates preserve source words. Exact rapid interjections remain uncertain.",
+      "Recognition unresolved: full middle name 'modeling murray', diary spelling, 'near pretty but small house just like said Fargo', 'pass to Jasper', 'modsink years', 'our friends say', 'if you had to ever tell you', 'time worth did', 'Terry', 'Grass F/Grazeff/Graz F', Rodney Gruffther, Pita run/Pita Van and tahini definition wording; source variants kept in each source field. Lexical differences listed as contextual changes, not audio-confirmed. Poem transcription uncertain; no censored words reconstructed; punctuation provisional.",
+      "Independent Editor agent retrieved actual governing repository documents and independently calculated 291 fragments and 1729 source-word positions; accepted contextual sweep only, rejected definitive attribution/publication absent audio. No independent human review."
+    ]
+  }
+}
